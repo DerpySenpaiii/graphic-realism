@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphic Realism · Four studies</title>
+<link rel="stylesheet" href="../assets/graphic-realism.css">
+<style>
+*{box-sizing:border-box}
+body,h1,h2,p,figure,dl,dd{margin:0}
+body{background:var(--ma-ink);color:var(--ma-bone);--nav:60px;--pad:clamp(20px,4.6vw,88px)}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none}
+button{border:none;background:none;padding:0}
+[hidden]{display:none!important}
+.toolbar{height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 2.4vw;border-bottom:1px solid #ffffff36;gap:12px;background:#101116;color:white}
+.toolbar strong{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:650;letter-spacing:-.04em}
+.toolbar .ma-disc{color:var(--ma-acid);font-size:23px}
+nav{display:flex;gap:6px;align-items:center}
+nav a,.filter button{font-size:14px;padding:8px 17px;font-weight:600;line-height:1.3}
+nav a:hover,.filter button:hover{background:#ffffff1a}
+nav a[aria-current],.filter button[aria-pressed=true]{color:var(--ma-ink);background:var(--ma-bone)}
+section{min-height:calc(100svh - var(--nav))}
+.micro{font-size:clamp(12px,.86vw,17px);font-weight:550;letter-spacing:.04em}
+.row{display:flex;align-items:center;gap:12px}
+.brand{font-weight:850;font-size:clamp(19px,1.8vw,32px);letter-spacing:-.05em;line-height:1}
+.wind{width:1.4em;height:1.1em;fill:currentColor;flex:none}
+#web{display:grid;grid-template-columns:47% 53%;color:var(--ma-ink);background:#eaeaea}
+.pitch{padding:clamp(25px,4vh,58px) 2.5vw clamp(22px,4vh,58px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:40px;position:relative;background:var(--ma-acid)}
+.pitch header,.pitch footer,.lab header,.lab footer,.catalogtop{display:flex;align-items:center;justify-content:space-between}
+.pitch footer{padding-top:12px;border-top:1px solid black}
+.pitch .ma-hatch{width:86px;height:16px}
+.pitch .ma-check{width:80px;height:16px}
+.pitch h1{font-size:min(10.3vw,16.5vh);margin:.23em 0;letter-spacing:-.064em;line-height:.84}
+.pitch p{max-width:31ch;font-size:clamp(17px,1.5vw,25px);line-height:1.28;letter-spacing:-.035em;font-weight:500}
+.goto{display:flex;justify-content:space-between;align-items:center;background:var(--ma-ink);color:var(--ma-acid);font-size:15px;font-weight:650;width:max-content;gap:35px;padding:13px 18px;margin-top:28px}
+.goto:hover{background:var(--ma-bone);color:var(--ma-ink)}
+.goto span{font-size:21px;line-height:1}
+.pack{position:relative;display:grid;place-items:center;isolation:isolate;background:#eaeaea;overflow:hidden}
+.pack img{width:min(50vw,calc(100svh - 160px));z-index:-1;display:block}
+.reg{position:absolute;inset:23px;display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto;pointer-events:none}
+.pack .ma-stripes{position:absolute;right:5%;bottom:7%;height:26px;width:15%}
+.pack .vert{position:absolute;writing-mode:vertical-rl;right:3.3%;top:15%;letter-spacing:.14em}
+#ui{background:#070914;color:#f1f3eb;padding:clamp(24px,5vh,80px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.lab header{padding-bottom:18px;border-bottom:1px solid #484e67}
+.lab .wind,.lab .ma-disc,.readout .value,.app-check{color:var(--ma-acid)}
+.lab .ma-disc{font-size:22px}
+.labgrid{display:grid;grid-template-columns:30% 1fr;gap:6vw;align-items:center}
+.stations h2,.overline{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#bcc2da;margin-bottom:16px}
+.stations button{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;width:100%;border-top:1px solid #40465f;padding:20px 16px}
+.stations button:last-child{border-bottom:1px solid #40465f}
+.stations button:hover{background:var(--ma-slate)}
+.stations button[aria-pressed=true]{background:var(--ma-acid);color:var(--ma-ink);border-color:transparent}
+.stations button b{font-size:clamp(18px,2.1vw,38px);letter-spacing:-.045em;line-height:1.12}
+.stations button span{width:100%;display:flex;justify-content:space-between}
+.stations button[aria-pressed=true] span:after{content:'✓'}
+.readout{min-width:0}
+.data{display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.value{font-size:clamp(78px,11vw,200px);font-variant-numeric:tabular-nums;line-height:1}
+.value small{font-size:.25em;letter-spacing:-.05em}
+.direction{padding-bottom:4px;text-align:right}
+.direction b{display:block;font-size:clamp(23px,3vw,54px);color:var(--ma-bone);margin-top:5px}
+.chart{position:relative;height:min(25vh,290px);margin:20px 0 8px;background:linear-gradient(90deg,#29324f 1px,transparent 1px) 0 0/12.5% 100%,linear-gradient(#29324f 1px,transparent 1px) 0 0/100% 25%;border-bottom:1px solid #5b627f}
+.chart svg{width:100%;height:100%;display:block}
+.ticks{display:flex;justify-content:space-between;color:#c1c6de}
+.lab footer{border-top:1px solid #484e67;padding-top:20px}
+.app-check{width:100px;height:16px}
+#game{position:relative;display:grid;background:#263332 center /cover no-repeat url(low-tide.png);overflow:hidden}
+.hud{padding:clamp(20px,3vw,54px);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:60px;position:relative;min-height:485px}
+.mission{background:#090b10f2;color:#fff;min-width:245px;padding:13px 19px 16px;border-left:5px solid var(--ma-acid)}
+.mission .micro{color:var(--ma-acid)}
+.mission h2{font-size:24px;letter-spacing:-.05em;margin-top:6px}
+.reticle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:42px;display:grid;place-items:center;filter:drop-shadow(0 1px 3px #000)}
+.reticle span{position:absolute;width:4px;height:4px;background:white}
+.reticle b{color:#fff;font-size:32px}
+.hud .target{position:absolute;left:79%;top:36%;display:flex;align-items:center;gap:8px;filter:drop-shadow(0 1px 4px #000);transform:translate(-50%,-50%)}
+.target i{background:var(--ma-acid);border:2px solid #141600;width:17px;height:17px;transform:rotate(45deg)}
+.target span{padding:5px 8px;color:white;background:var(--ma-ink)}
+.hudlow{display:flex;justify-content:space-between;align-items:end;width:100%;gap:16px}
+.scanner{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:55%}
+#scan{padding:14px 20px;font-weight:750;font-size:16px;display:flex;gap:14px;align-items:center}
+#scan:hover{background:var(--ma-bone)}
+#scan:before{content:'';height:14px;width:14px;background:currentColor;clip-path:polygon(0 0,40% 0,40% 20%,20% 20%,20% 80%,40% 80%,40% 100%,0 100%,0 0,100% 0,100% 100%,60% 100%,60% 80%,80% 80%,80% 20%,60% 20%,60% 0)}
+.status{background:#08090fea;padding:11px 14px;min-width:140px}
+.statusbar{display:flex;gap:3px;margin-top:8px}
+.statusbar i{height:9px;flex:1;background:var(--ma-acid)}
+.statusbar i:last-child{background:#555966}
+.hud.done .target i,.hud.done .reticle b{color:var(--ma-cyan)}
+.hud.done .target i{background:var(--ma-cyan)}
+.hud.done:before{content:'';position:absolute;left:0;right:0;height:3px;background:var(--ma-cyan);top:100%;animation:sweep .62s ease-out;pointer-events:none}
+@keyframes sweep{from{top:0}}
+@media(prefers-reduced-motion:reduce){.hud.done:before{animation:none}}
+#image{background:#191c23;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:15px 3vw 22px}
+#image img{width:100%;height:calc(100svh - 169px);min-height:270px;object-fit:contain;display:block}
+.filter{display:flex;gap:6px}
+#image .filter{flex-wrap:wrap;justify-content:center}
+@media(min-width:1600px){.micro{font-size:16px}}
+@media(max-width:780px){
+ body{--nav:86px}
+ .toolbar{padding:8px 16px;flex-direction:column;gap:6px;justify-content:center}
+ .toolbar strong{font-size:15px}
+ .toolbar .ma-disc{font-size:17px}
+ nav a,.filter button{font-size:13px;padding:8px 13px}
+ #web{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+ .pitch{padding:18px 22px;gap:24px}
+ .pitch h1{font-size:clamp(48px,13.3vw,96px);margin:12px 0}
+ .pitch h1 br{display:none}
+ .pitch p{max-width:37ch;font-size:16px}
+ .pitch footer{display:none}
+ .pack{min-height:290px}
+ .pack img{width:min(82vw,48svh);padding:14px 0}
+ .pack .vert{font-size:10px;right:4%}
+ .goto{margin-top:16px;padding:11px 16px;font-size:14px}
+ .reg{inset:13px}
+ .labgrid{grid-template-columns:1fr;gap:34px}
+ .stations{display:grid;grid-template-columns:repeat(3,1fr)}
+ .stations h2{grid-column:1/-1}
+ .stations button{padding:12px 8px;border-bottom:1px solid #40465f;gap:5px}
+ .stations button b{font-size:16px}
+ .stations button span{font-size:11px}
+ .value{font-size:clamp(74px,18vw,120px)}
+ .direction{font-size:12px}
+ .lab footer{gap:15px}
+ .app-check{width:56px;flex-shrink:0}
+ .chart{height:21svh}
+ #game{background-position:66% center}
+ .hud .target{left:77%;top:40%}
+ .mission{min-width:0}
+ .mission h2{font-size:21px}
+ .status{min-width:104px}
+ .hudlow{gap:8px}
+ #scan{font-size:14px;padding:14px 11px;gap:8px}
+ #image img{height:calc(100svh - 212px)}
+}
+@media(max-width:390px){.pitch h1{font-size:13.6vw}.stations button b{font-size:14px}.stations button span{font-size:10px}.direction{max-width:100px}.lab header .micro{font-size:10px}.hud{padding:15px}#scan:before{display:none}.filter button,nav a{padding:8px 10px}}
+
+.spill{position:absolute;width:clamp(68px,8.5vw,150px);top:62%;right:0;transform:translateX(46.66%);z-index:2;pointer-events:none}
+.pitch .ma-display{font-weight:770}
+.ma .value{letter-spacing:-.048em}
+.stations button{position:relative}
+.stations button[aria-pressed=true]:after{content:"";position:absolute;right:15px;bottom:19px;width:13%;max-width:52px;height:14px;background:repeating-linear-gradient(-32deg,currentColor 0 2px,transparent 2px 6px)}
+.ma .chart{margin-right:28px}
+.ticks{margin-right:28px}
+.scale{position:absolute;top:-.5em;bottom:-.5em;right:-28px;display:flex;flex-direction:column;justify-content:space-between;font-size:12px;color:#c1c6de}
+#phase .ma-hatch{height:12px;width:48px}
+.hud.done .mission{border-color:var(--ma-cyan)}
+.hud.done #phase{color:var(--ma-cyan)}
+@media(max-width:980px){
+ .stations button[aria-pressed=true]:after{display:none}
+}
+@media(max-width:780px){
+ .pitch{padding-block:clamp(20px,3.8vh,64px);gap:clamp(28px,5vh,68px)}
+ .pitch h1{margin:.28em 0}
+ .spill{top:auto;bottom:0;right:14%;transform:translateY(50%) rotate(90deg);width:74px}
+ .pack{min-height:320px}
+ .pack img{margin:34px 0 30px}
+ .lab .data{align-items:end}
+}
+@media(max-width:450px) and (min-height:970px){
+ .pitch h1{font-size:23vw}
+ .pitch h1 br{display:initial}
+ .pack img{width:90vw}
+}
+.pitch h1{letter-spacing:-.05em}
+@media(min-width:781px) and (max-width:920px){.pitch p{width:calc(100% - 34px)}}
+@media(max-width:390px){.spill{right:5%;width:52px}.pitch h1{font-size:13.05vw}nav{gap:1px}nav a{padding:9px 8px}}
+@media(max-width:335px){.pitch{padding-bottom:32px}.spill{right:7%}.stations button{padding-inline:6px}.direction{font-size:11px}}
+/* Title and play use different graphic densities. */
+.opening{background:#070910;color:var(--ma-acid);position:relative;display:grid;grid-template-columns:42% 54% 4%;padding:clamp(24px,6svh,85px) var(--pad);isolation:isolate;min-height:520px}
+.opening:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(#253052 1px, transparent 1px) left top/7px 7px;opacity:.38;mask-image:linear-gradient(180deg,black,transparent 58%,black)}
+.opening .copy{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:32px;position:relative;z-index:1}
+.opening .badge{height:20px;width:78px;background-color:var(--ma-acid);color:var(--ma-ink)}
+.opening h2{font-size:min(17vw,27svh);font-weight:780;line-height:.77;letter-spacing:-.08em;margin-left:-.043em}
+.opening .smallline{color:#f3f5ef;font-size:clamp(12px,1vw,18px);margin-top:24px;letter-spacing:.065em}
+.start{width:clamp(236px,22vw,420px);height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-weight:700;font-size:18px;position:relative}
+.start:hover{background:#fff}
+.start .ma-hatch{width:56px;height:24px;display:block}
+.start:after{content:'';background:var(--ma-pink);width:10px;height:100%;position:absolute;right:-16px;top:0}
+.sheet{position:relative;min-width:0;display:grid;grid-template-rows:1fr auto;row-gap:16px;align-items:stretch}
+.photo{position:relative;background:var(--ma-acid);overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 82%,8% 82%,8% 76%,0 76%)}
+.photo:before,.photo:after{content:'';position:absolute;inset:0}
+.photo:before{background:center right 17% /cover no-repeat url(low-tide.png);filter:grayscale(1) contrast(1.7);mix-blend-mode:multiply}
+.photo:after{background:linear-gradient(transparent 75%,rgba(9,11,16,.6) 75%) 0 0 / 4px 4px}
+.sheet .reg{z-index:1;color:white;inset:16px 16px 48px;mix-blend-mode:difference}
+.sheet .post{justify-content:space-between}
+.sheet .ma-stripes{width:19%;height:19px}
+.sheet .ma-check{width:23%;height:16px}
+.sheet .blast{position:absolute;top:6%;left:-7%;width:35%;color:var(--ma-pink)}
+.sheet .track{position:absolute;top:52%;right:-2%;height:12%;width:46%;background:var(--ma-blue);color:var(--ma-acid);padding:10px;display:flex;align-items:center;justify-content:space-between}
+.track .ma-disc{font-size:clamp(22px,3vw,48px)}
+.track .ma-hatch{width:54%;height:100%}
+.sidecode{writing-mode:vertical-rl;justify-self:end;align-self:start;display:flex;align-items:center;gap:14px}
+.sidecode i{height:7vh;width:12px;background:currentColor}
+.back{background:var(--ma-ink);color:var(--ma-bone);padding:10px 13px;font-size:13px;font-weight:650;position:absolute;right:3vw;top:3vw}
+.back:hover{background:var(--ma-bone);color:var(--ma-ink)}
+@media(max-width:780px){
+ .opening{grid-template-columns:1fr;grid-template-rows:auto minmax(270px,1fr);gap:24px;min-height:650px;padding-block:26px}
+ .opening .copy{gap:23px}
+ .opening h2{font-size:clamp(52px,19.5vw,120px);line-height:.91}
+ .opening h2 br{display:none}
+ .opening .smallline{margin-top:14px}
+ .opening .sheet{margin-left:4%}
+ .opening .track{right:-2%}
+ .sidecode{display:none}
+ .start{height:46px;font-size:16px}
+ .back{top:auto;bottom:88px;right:20px}
+}
+
+.filter .promptButton{color:var(--ma-acid)}
+#promptDialog{background:var(--ma-bone);color:var(--ma-ink);padding:clamp(20px,4vw,48px);width:min(720px,94vw);max-height:85svh;border:0}
+#promptDialog::backdrop{background:#040608c9}
+.promptHead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.promptHead h2{letter-spacing:-.04em;font-size:clamp(21px,4vw,32px)}
+#closePrompt{background:var(--ma-ink);color:var(--ma-acid);padding:10px 12px;font-size:14px;min-width:78px}
+#promptBody{line-height:1.55;white-space:pre-wrap;margin-top:20px}
+@media(max-width:420px){.filter button{padding:9px 7px;font-size:12px}.filter{gap:1px}}
+</style></head>
+<body class="ma">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wind" viewBox="0 0 42 32"><path d="M0 10 10 0H40L30 10H0M0 21l9-9h22l-9 9H0M0 32l9-9h14l-9 9H0"/></symbol></svg>
+<div class="toolbar">
+<strong><i class="ma-disc" aria-hidden="true"></i>Graphic Realism</strong>
+<nav aria-label="Visual studies"><a href="#web">Website</a><a href="#ui">App</a><a href="#game">Game</a><a href="#image">Images</a></nav></div>
+<main>
+<section id="web" aria-label="Website study">
+<div class="pitch">
+<svg class="spill" viewBox="0 0 120 96" aria-hidden="true"><path fill="currentColor" d="M56 0h8v8h-8zM64 8h16v16H64zM32 24h32v16H32zM80 24h16v16H80zM96 16h8v8h-8zM40 40h8v16h-8zM64 40h16v16H64zM48 56h16v16H48zM80 56h8v8h-8zM64 72h8v8h-8zM16 40h8v8h-8zM112 32h6v6h-6zM8 32h4v4H8zM88 80h4v4h-4z"/></svg>
+<header><div class="brand row"><svg class="wind" aria-hidden="true"><use href="#wind"/></svg>SQUALL</div><i class="ma-check" aria-hidden="true"></i></header>
+<div>
+<div class="micro ma-code row"><i class="ma-hatch" aria-hidden="true"></i>FIELD SERIES &nbsp;/&nbsp; 07</div>
+<h1 class="ma-display">WIND<br> TRACE</h1>
+<p>Record the sound of a storm, from the first gust to the last drop of rain.</p>
+<a class="goto" href="#ui">Open field monitor <span aria-hidden="true">↗</span></a>
+</div>
+<footer class="micro ma-code"><span>ACOUSTIC RECORDER</span><span>WX–07</span></footer>
+</div>
+<figure class="pack">
+<img src="recorder.png" alt="Off-white field recorder with a perforated microphone, yellow 07 plate and orange loop">
+<div class="reg" aria-hidden="true"><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i></div>
+<span class="micro vert ma-code">SQUALL INSTRUMENTS</span><i class="ma-stripes" aria-hidden="true"></i>
+</figure>
+</section>
+<section class="lab" id="ui" aria-label="Field monitor app study" hidden>
+<header><div class="brand row"><svg class="wind" aria-hidden="true"><use href="#wind"/></svg>SQUALL</div>
+<div class="micro ma-code row"><i class="ma-disc" aria-hidden="true"></i>FIELD MONITOR</div></header>
+<div class="labgrid">
+<div class="stations" role="group" aria-label="Wind stations">
+<h2 class="ma-code">Stations / 03</h2>
+<button aria-pressed="true"><span class="micro ma-code">WX–07</span><b>Salt Marsh</b></button>
+<button aria-pressed="false"><span class="micro ma-code">WX–12</span><b>North Pier</b></button>
+<button aria-pressed="false"><span class="micro ma-code">WX–18</span><b>Caldera</b></button>
+</div>
+<div class="readout" aria-live="polite">
+<div class="ma-code overline" id="report"></div>
+<div class="data">
+<div class="ma-display value"><span id="velocity"></span><small> m/s</small></div>
+<div class="ma-code micro direction">DIRECTION<b id="bearing"></b></div></div>
+<div class="chart"><div class="scale ma-code" aria-hidden="true"><span>28</span><span>21</span><span>14</span><span>07</span><span>00</span></div><svg viewBox="0 0 600 160" preserveAspectRatio="none" id="windchart" role="img"></svg></div>
+<div class="micro ticks ma-code"><span>12:00</span><span>12:15</span><span>12:30</span><span>12:45</span><span>13:00</span></div>
+</div>
+</div>
+<footer class="micro ma-code"><span>DEMO DATA &nbsp; / &nbsp; 1 HOUR &nbsp; / &nbsp; UTC</span><i class="ma-check app-check" aria-hidden="true"></i></footer>
+</section>
+<section id="game" aria-label="Game menu and HUD study" hidden>
+<div class="opening">
+ <div class="copy">
+ <div class="row ma-code micro"><i class="ma-hatch badge" aria-hidden="true"></i> SURVEY &nbsp; / &nbsp; 01</div>
+ <div><h2 class="ma-display">LOW<br> TIDE</h2><p class="ma-code smallline">TIDAL OBSERVATORY</p></div>
+ <button class="start ma-signal" id="start">Begin survey <i class="ma-hatch" aria-hidden="true"></i></button>
+ </div>
+ <figure class="sheet">
+ <div class="photo" role="img" aria-label="The moon framed by a circular opening in the observatory"></div>
+ <div class="reg" aria-hidden="true"><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i></div>
+ <svg class="blast" viewBox="0 0 180 72" aria-hidden="true"><path fill="currentColor" d="M0 16h72v24H0zM72 0h32v16H72zM104 16h16v16h-16zM72 40h16v16H72zM88 56h16v16H88zM136 24h8v8h-8zM164 14h4v4h-4z"/></svg>
+ <div class="track" aria-hidden="true"><i class="ma-disc"></i><i class="ma-hatch"></i></div>
+ <figcaption class="row post micro ma-code"><i class="ma-stripes" aria-hidden="true"></i> LT — 01 <i class="ma-check" aria-hidden="true"></i></figcaption>
+ </figure>
+ <div class="sidecode ma-code micro"><i></i> COASTAL RESEARCH &nbsp; // &nbsp; SECTOR 07</div>
+</div>
+<div class="hud" hidden>
+<button class="back" id="back">Menu</button>
+
+<div class="mission" role="status"><div class="ma-code micro row" id="phase"><i class="ma-hatch" aria-hidden="true"></i>01 &nbsp; / &nbsp; LOW TIDE</div><h2 id="objective">Scan the observatory</h2></div>
+<div class="reticle" aria-hidden="true"><b class="ma-disc"></b><span></span></div>
+<div class="target"><i></i><span id="distance" class="micro ma-code">41 M</span></div>
+<div class="hudlow">
+<div class="scanner"><button type="button" class="ma-signal" id="scan">Scan structure</button></div>
+<div class="status ma-code micro">O₂ &nbsp; 80%<div class="statusbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+</div>
+</section>
+<section id="image" aria-label="Artwork studies" hidden>
+<img id="art" src="squall.png" alt="SQUALL wind survey poster featuring a ceramic android with a moth inside its ear capsule">
+<div class="filter" role="group" aria-label="Select artwork">
+<button aria-pressed="true">Poster</button><button aria-pressed="false">Landscape</button><button aria-pressed="false">Product</button>
+<button type="button" class="promptButton">Prompt ↗</button>
+</div>
+</section>
+</main>
+<dialog id="promptDialog" aria-labelledby="promptTitle">
+<div class="promptHead"><h2 id="promptTitle">Image prompt</h2><button id="closePrompt">Close ✕</button></div>
+<p class="micro ma-code">BUILT-IN IMAGE GENERATION</p><p id="promptBody"></p>
+</dialog>
+<script>
+const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
+function switchView(){
+ const active=all('main section').find(s=>'#'+s.id===location.hash)||$('#web');
+ all('main section').forEach(s=>s.hidden=s!==active);
+ all('nav a').forEach(a=>a.hash==='#'+active.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',switchView);
+switchView();
+function select(group,index){all(group+' button[aria-pressed]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))}
+const sites=[['Salt Marsh','14.8','NW'],['North Pier','8.6','NNE'],['Caldera','21.3','WSW']];
+function station(index){
+ const [name,speed,bearing]=sites[index];
+ select('.stations',index);
+ $('#report').textContent=name+' / Wind speed';
+ $('#velocity').textContent=speed;
+ $('#bearing').textContent=bearing;
+ const chart=$('#windchart');
+ const values=Array.from({length:60},(_,i)=>Math.min(27,Math.max(1,Number(speed)+Math.sin(i*.27+index*4)*3.2+Math.cos(i*.75+index)*1.8+Math.sin(i*77)*2.1)));
+ values[59]=Number(speed);
+ chart.setAttribute('aria-label',name+' wind speed from '+Math.min(...values).toFixed(1)+' to '+Math.max(...values).toFixed(1)+' metres per second over the last hour.');
+ chart.innerHTML=values.map((v,i)=>'<rect x="'+(10*i+1)+'" width="7" y="'+(160-160/28*v)+'" height="'+(160/28*v)+'" fill="'+(i===59?'var(--ma-cyan)':'var(--ma-acid)')+'"/>').join('');
+}
+all('.stations button').forEach((b,i)=>b.onclick=()=>station(i));station(0);
+function toggleGame(running){
+ $('.opening').hidden=running;
+ $('.hud').hidden=!running;
+ const control=running?$('#scan'):$('#start');
+ control.focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+$('#start').onclick=()=>toggleGame(true);
+$('#back').onclick=()=>toggleGame(false);
+$('#scan').onclick=()=>{
+ const done=$('.hud').classList.toggle('done');
+ $('#objective').textContent=done?'Survey recorded':'Scan the observatory';
+ $('#scan').textContent=done?'Reset scan':'Scan structure';
+ $('#distance').textContent=done?'SAVED':'41 M';
+};
+const gallery=[['squall',$('#art').alt],['low-tide','Elevated red-orange tidal station with the moon framed by a circular opening over dark wetlands'],['recorder',$('.pack img').alt]];
+all('.filter button[aria-pressed]').forEach((b,i)=>b.onclick=()=>{select('.filter',i);$('#art').src=gallery[i][0]+'.png';$('#art').alt=gallery[i][1]});
+const prompts=["Use case: stylized-concept\nMake a finished vertical 4:5 sci-fi campaign poster, full bleed, for an original weather survey unit called SQUALL. Art direction inspired by modern Marathon graphic realism. Aim for the impact of a two-ink motorsport print with a physically convincing industrial design photograph inside it.\nComposition: a dead-flat fluorescent chartreuse field. Across the upper fifth, set “SQUALL” once in enormous tightly spaced black uppercase grotesk, all six letters legible, almost touching the side margins. A single atmospheric survey android fills the lower right, shown from shoulders up in crisp left profile, leaning into a headwind. Crop hard at the shoulder and right edge. Leave a wedge of bare chartreuse ahead of its face.\nDesign: an eerily serene, bone-white ceramic humanlike face with one fine dark seam below the eye. A dramatically oversized, smooth white rounded rectangular instrument housing forms the back of the skull. One smoked translucent ear cartridge reveals a delicate orange moth suspended inside. Two thin black wind vanes extend back. A black ribbed pressure seal compresses into a voluminous, windblown, ink-black ripstop storm collar. Low raking studio light catches a few rain beads and the weave. Minimize part count. Place a bold black “07” on the white housing with a short row of calibration ticks beneath it, printed in perspective. A small vermilion pull tab repeats the moth color.\nIn the open space on the lower left, set “WIND SURVEY” in compact black mono capitals with one simple black wind barb. Only the text “SQUALL”, “07” and “WIND SURVEY”. No other lettering, existing insignia, game characters, watermarks, weapons, HUD borders, neon glow, gradients in the backdrop or poster mockup.", "Use case: stylized-concept\nCreate a wide 16:9 desktop wallpaper of an abandoned tidal observatory at low tide, in the graphic realism of modern Marathon. Original setting. No title, words, numbers, logos or interface.\nSee it from ankle height across dark mirror-still water. A single monumental, vermilion-orange rectangular building on four slim black piers cantilevers into the frame from the right, with a startlingly large circular cutout all the way through its face, perfectly framing a pale moon in overcast daylight. Keep the whole circular opening visible. The structure occupies the middle-right, away from the top edge. The left third is almost empty pale celadon fog and faint layers of distant mountains for desktop icons. Its orange reflection fragments in pools of water. The foreground is dense with small claret-colored wet grasses and charcoal volcanic gravel.\nMake this read as a few bold shapes from a distance, with physically grounded finishes up close. Carefully aligned seams on broad painted precast panels, matte black inner lining in the circular aperture, rain runoff below a few seams, a fine maintenance stair and a tiny bone-white entry door for scale. Place a single short group of large white tide ticks directly on the nearest pier. Diffuse cool early morning light and deep occlusion under the building. Eerily quiet. A thin band of white pollen hangs perfectly level above the water. Cinematic environmental concept art with the precision of architectural photography. No people, lens flares, floating graphics or neon illumination.", "Use case: product-mockup\nMake a square, full-bleed studio product photograph of one original handheld storm recorder, a piece of expedition audio equipment, for a high-end industrial design website. Modern Marathon inspired graphic realism. Cut the silhouette cleanly against a perfectly even, very light neutral gray seamless studio field. A soft faint contact shadow beneath. The whole device is inside frame with 8% margin.\nA dramatic three-quarter view, like a floating design model rotated 22 degrees clockwise. Its long axis runs from lower left to upper right. Heroic scale. A thick off-white ceramic rectangular cassette body with rounded industrial corners. A fat black, perforated cylindrical wind microphone spans the top edge between two clean, oversize bone-white lugs. The front is dominated by a perfectly flat acid chartreuse yellow green replaceable plate with a large black industrial sans-serif number \"07\" screen printed on it, two tiny black registration crosses and a small cluster of abstract vertical barcode stripes. An offset black ridged thumb dial and a small oblong orange switch on the exposed flank. A short vivid orange woven wrist loop protrudes from the bottom. Smoked translucent graphite undercarriage with hints of circuitry. Crisp, believable part separations. Make it feel tactile, valuable and a little strange. Tight industrial design, unexpected proportions, no superfluous panels. Broad softbox lighting reveals matte shell, fine mesh, subtle highlights.\nOnly readable text is \"07\". No external typography, labels, logo, watermarks, props, hands, screens, scene, people, border, saturated colored light or glow."];
+$('.promptButton').onclick=()=>{
+ const selected=$('.filter button[aria-pressed="true"]');
+ $('#promptTitle').textContent=selected.textContent+' prompt';
+ $('#promptBody').textContent=prompts[all('.filter button[aria-pressed]').indexOf(selected)];
+ $('#promptDialog').showModal();
+ $('#promptDialog').scrollTop=0;
+};
+$('#closePrompt').onclick=()=>$('#promptDialog').close();
+</script></body></html>

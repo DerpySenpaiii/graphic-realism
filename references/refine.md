@@ -1,0 +1,11 @@
+# Visual comparison
+
+Use this for difficult matches or explicit hill climbing. Review actual artifacts. Keep trials outside deliverables.
+
+1. Choose the closest comparison and state the invariants. Separate the requested properties of a reference. For a shape match, compare contours, space and proportions. Judge color against the brand brief and intended background. Lock the requested words, content, camera, task and constraints as applicable.
+2. Keep the baseline. Compare it with the relevant part of the reference at thumbnail scale, delivery size and the smallest intended use. Use the same light, data, camera and viewport for each trial, unless testing that variable.
+3. Identify the largest visible difference. Look first at silhouette, empty space and the order things read. Then inspect color's job, type, assembly, light and the one surprising relationship. For a flat mark, look at joins and counters. For an interface, exercise the task.
+4. Predict what a change should improve. Alter one main relationship, render again and put both versions side by side. Keep the candidate only if it is closer and protects earlier wins. Reject changes that cost legibility, function, originality or adherence to the brief. If tied, keep the simpler version.
+5. Continue from the stronger version. After two stalled changes, try a genuinely different composition or underlying form. Stop when the target relationships survive real use or another structure also stops improving. Recheck all critical views. State what remains unverified.
+
+One useful note per trial is enough. For example, “At 24 px the gap closes. Open the joint. The counter now survives at 24 px but the shape loses weight. Keep the wider stem and move just the inner cut.” Avoid unsupported numerical similarity scores. If a render is unavailable, state that limit. Respect the user's time, budget and permissions.

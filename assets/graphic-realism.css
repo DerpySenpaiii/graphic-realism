@@ -1,0 +1,67 @@
+/* Optional, scoped design primitives. Put .ma on the project or component root.
+   Pair ink with lime and bone with ink. Check contrast after remapping. */
+.ma {
+  --ma-ink: #090b10;
+  --ma-bone: #eff0e8;
+  --ma-slate: #29324f;
+  --ma-acid: #c2fe0c;
+  --ma-orange: #ff5500;
+  --ma-pink: #ea027e;
+  --ma-blue: #3801f8;
+  --ma-cyan: #01ffff;
+  --ma-sans: Inter, "Adwaita Sans", "Helvetica Neue", Arial, sans-serif;
+  --ma-mono: "Mode Nine", "JetBrains Mono", "JetBrainsMono NF", "Liberation Mono", monospace;
+  --ma-signal: var(--ma-acid);
+  --ma-unit: 8px;
+  font-family: var(--ma-sans);
+}
+.ma .ma-display {
+  font-family: var(--ma-sans);
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: .9;
+}
+.ma .ma-code {
+  font-family: var(--ma-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .025em;
+  line-height: 1.24;
+}
+.ma .ma-signal { color: var(--ma-ink); background: var(--ma-signal); }
+.ma .ma-hatch {
+  background-image: repeating-linear-gradient(-32deg, currentColor 0 3px, transparent 3px 8px);
+}
+.ma .ma-check {
+  background-image: conic-gradient(currentColor 25%, transparent 0 50%, currentColor 0 75%, transparent 0);
+  background-size: calc(4 * var(--ma-unit)) calc(2 * var(--ma-unit));
+}
+.ma .ma-stripes {
+  background-image: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 3px,
+    currentColor 3px 4px, transparent 4px 7px, currentColor 7px 12px, transparent 12px 14px,
+    currentColor 14px 15px, transparent 15px 19px, currentColor 19px 22px, transparent 22px 24px);
+}
+.ma .ma-register {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  background: linear-gradient(currentColor 0 0) center/100% 1px no-repeat,
+              linear-gradient(currentColor 0 0) center/1px 100% no-repeat;
+}
+.ma .ma-disc {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  box-sizing: border-box;
+  background: conic-gradient(from 25deg, currentColor 0 68deg, transparent 68deg 86deg,
+    currentColor 86deg 213deg, transparent 213deg 226deg, currentColor 226deg 338deg, transparent 338deg);
+  mask-image: radial-gradient(circle, transparent 0 39%, #000 40%);
+}
+.ma :where(a,button,input,select,textarea,[tabindex]):focus-visible {
+  outline: 2px solid var(--ma-bone);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--ma-ink);
+}
+@media (forced-colors: active) {
+  .ma :focus-visible { outline: 3px solid Highlight; box-shadow: none; }
+}
