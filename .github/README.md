@@ -6,14 +6,7 @@ A single Codex skill for original logos, artwork, websites, app interfaces and g
 
 ## Install
 
-Clone this repository into your user skills folder.
-
-```sh
-mkdir -p ~/.agents/skills
-git clone https://github.com/DerpySenpaiii/graphic-realism.git ~/.agents/skills/graphic-realism
-```
-
-For a ZIP installation, place the folder containing `SKILL.md` at `~/.agents/skills/graphic-realism/`. Keep a single installed copy. Restart Codex if the skill has not appeared.
+Download the ZIP and extract it. Place the folder containing `SKILL.md` at `~/.agents/skills/graphic-realism/`. If you already have this skill installed, update the existing copy. Restart Codex if the skill has not appeared.
 
 ## Use
 
@@ -39,4 +32,14 @@ The skill opens the relevant local guide for each task. It treats shapes, letter
 
 Open [the preview](../references/preview.html) in a browser from your local copy to try the website, dashboard and game studies. Style references are local. Actual image generation and other tools depend on your setup.
 
-The original color studies include [an equipment marking](../references/rill.png), [laboratory packaging](../references/orra.png) and [a faction menu](../references/faction-menu.png). The separate [Marathon screenshot](../references/corporate-identities.png) is a reference for silhouettes and lettering. Its menu tint is specific to that view.
+The original color studies include [an equipment marking](../references/rill.png), [laboratory packaging](../references/orra.png) and [a faction menu](../references/faction-menu.png).
+
+## License and credits
+
+The [MIT License](../LICENSE) covers the skill's original instructions, code, documentation and visual examples to the extent the contributors hold rights in them. You can use, modify and redistribute the project, including commercially. Keep the copyright and permission notices with copies or substantial portions of the project.
+
+Some examples use AI-generated imagery. See the [production notes](../references/sources.md) for context. The license grants no rights in third-party material, including linked works, game assets or trademarks. References to *Marathon* identify an artistic influence. This independent project has no affiliation with Bungie.
+
+## Privacy
+
+The bundled HTML preview runs locally. It uses no analytics, cookies, external fonts or remote image requests. Opening an external citation visits the linked site. Using the skill with an AI service or publishing the preview online is separate and subject to the services you choose.

@@ -3,7 +3,7 @@
 Use the user's reference for the qualities they specify. Otherwise pick one local study for the task.
 
 - **New identity.** View the [six color identities](identity-color.png). Compare how the color can belong to a whole mark, one part or its ground. Derive the design from the new company’s brief.
-- **Shape comparison.** The [faction screenshot](corporate-identities.png) shows lettering, proportions and negative space. Its uniform menu tint carries no palette instruction.
+- **Shape comparison.** Compare the [original roster](faction-menu.png) with the [six identities](identity-color.png). Look at lettering, proportions and negative space at menu size. Check how a frame and check mark distinguish selection while each company keeps its colors.
 - **Applied brand.** Pick the [outdoor winch](rill.png) for an industrial casing or the [lab case](orra.png) for delicate printing at two sizes. Follow perspective, surface and available space.
 
 ## Construct the mark

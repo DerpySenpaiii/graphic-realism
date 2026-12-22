@@ -1,5 +1,6 @@
 ---
 name: graphic-realism
+license: MIT
 description: Create, critique or refine visual work in graphic realism or the style of Bungie’s modern Marathon. Use for artwork, campaign posters, synthetic characters, logos, design prompts, websites, app interfaces or original games when this art direction is requested.
 ---
 
