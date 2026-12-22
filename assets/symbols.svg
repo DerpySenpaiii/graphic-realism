@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 864 432" width="864" height="432">
+<title>Müller / Symbols</title>
+<g id="Wings">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(22 22) scale(1 1)" >
+<path d="M0 0H19L47 33V59H25L0 30ZM25 68H47V85L39 100H11V87ZM31 0H47V19H40Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M0 0H19L47 33V59H25L0 30ZM25 68H47V85L39 100H11V87ZM31 0H47V19H40Z" />
+</g>
+</g>
+</g>
+</g>
+<g id="Sense">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(166 22) scale(1 1)" >
+<path d="M6 57V45A44 44 0 0 1 94 45V62M21 83V45A29 29 0 0 1 79 45V82M36 94V45A14 14 0 0 1 64 45V94M50 46V99" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round"/>
+</g>
+</g>
+</g>
+<g id="Lens">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(310 22) scale(1 1)" >
+<path d="M0 50A50 50 0 1 0 100 50A50 50 0 1 0 0 50ZM17 50L50 17L83 50L50 83Z" fill-rule="evenodd"/>
+<circle cx="50" cy="50" r="12"/>
+</g>
+</g>
+</g>
+<g id="Switch">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(454 22) scale(1 1)" >
+<path d="M0 38H24V0H43V100H24V62H0Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M0 38H24V0H43V100H24V62H0Z" />
+</g>
+<rect x="0" y="0" width="15" height="20" rx="0"/>
+<rect x="85" y="0" width="15" height="20" rx="0"/>
+<rect x="0" y="80" width="15" height="20" rx="0"/>
+<rect x="85" y="80" width="15" height="20" rx="0"/>
+</g>
+</g>
+</g>
+<g id="Nest">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(598 22) scale(1 1)" >
+<path d="M0 14L18 0H46V25H25V75H46V100H18L0 86Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M0 14L18 0H46V25H25V75H46V100H18L0 86Z" />
+</g>
+<circle cx="50" cy="50" r="13"/>
+</g>
+</g>
+</g>
+<g id="Break">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(742 22) scale(1 1)" >
+<path d="M0 38H17L36 18L47 30L22 56V100H0ZM0 0H17V23H0Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M0 38H17L36 18L47 30L22 56V100H0ZM0 0H17V23H0Z" />
+</g>
+<path d="M39 54H61V100H39Z" />
+</g>
+</g>
+</g>
+<g id="Nips">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(22 166) scale(1 1)" >
+<path d="M39 4L38 32L49 43L40 58L27 52L24 26ZM38 52L49 61L29 98L8 92L20 67Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M39 4L38 32L49 43L40 58L27 52L24 26ZM38 52L49 61L29 98L8 92L20 67Z" />
+</g>
+<circle cx="50" cy="47" r="10" fill="none" stroke="currentColor" stroke-width="11"/>
+</g>
+</g>
+</g>
+<g id="Fit">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(166 166) scale(1 1)" >
+<path d="M0 37H16V15L38 38V62L16 85V63H0Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M0 37H16V15L38 38V62L16 85V63H0Z" />
+</g>
+<rect x="44" y="0" width="12" height="100" rx="0"/>
+</g>
+</g>
+</g>
+<g id="Up">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(310 166) scale(1 1)" >
+<path d="M0 25L22 2L44 25V41L31 31V77H14V31L0 41Z" />
+<g transform="translate(100 0) scale(-1 1)" >
+<path d="M0 25L22 2L44 25V41L31 31V77H14V31L0 41Z" />
+</g>
+<rect x="0" y="85" width="100" height="14" rx="0"/>
+</g>
+</g>
+</g>
+<g id="Warn">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(454 166) scale(1 1)" >
+<path d="M42 8Q50 -2 58 8L99 84Q103 96 90 96H10Q-3 96 1 84ZM41 31L44 62H56L59 31ZM42 69V83H58V69Z" fill-rule="evenodd"/>
+</g>
+</g>
+</g>
+<g id="Test">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(598 166) scale(1 1)" >
+<path d="M0 50A50 50 0 1 0 100 50A50 50 0 1 0 0 50ZM15 50A35 35 0 1 0 85 50A35 35 0 1 0 15 50Z" fill-rule="evenodd"/>
+<path d="M50 50V15A35 35 0 0 1 85 50ZM50 50V85A35 35 0 0 1 15 50Z" />
+</g>
+</g>
+</g>
+<g id="X">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(742 166) scale(1 1)" >
+<path d="M0 0H100V100H0ZM18 28L40 50L18 72L28 82L50 60L72 82L82 72L60 50L82 28L72 18L50 40L28 18Z" fill-rule="evenodd"/>
+</g>
+</g>
+</g>
+<g id="Four">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(22 310) scale(1 1)" >
+<g transform="rotate(0 50 50)" >
+<path d="M6 0H42V17H17V43H0V6Z" />
+</g>
+<g transform="rotate(90 50 50)" >
+<path d="M6 0H42V17H17V43H0V6Z" />
+</g>
+<g transform="rotate(180 50 50)" >
+<path d="M6 0H42V17H17V43H0V6Z" />
+</g>
+<g transform="rotate(270 50 50)" >
+<path d="M6 0H42V17H17V43H0V6Z" />
+</g>
+<rect x="32" y="45" width="36" height="10" rx="0"/>
+<rect x="45" y="32" width="10" height="36" rx="0"/>
+</g>
+</g>
+</g>
+<g id="Shell">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(166 310) scale(1 1)" >
+<g transform="translate(0 18) scale(0.5882352941176471 0.5882352941176471)" fill-rule="evenodd">
+<path d="M0 52C0 21.3 20 0 51 0C78 0 93 17 96 41L112 67H96V82Q96 100 78 100H49C20 100 0 81 0 52Z" />
+<g transform="translate(106 0)" >
+<path d="M-14 0C-3 10 2 22 5 38L22 66V74H6V82Q6 94 0 100H30Q48 100 48 82V67H64L48 41C45 17 30 0 3 0ZM20 43H46L42 50H20Z" />
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="Star">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(310 310) scale(1 1)" >
+<g transform="rotate(0 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(45 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(90 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(135 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(180 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(225 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(270 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<g transform="rotate(315 50 50)" >
+<rect x="42" y="0" width="16" height="42" rx="0"/>
+</g>
+<circle cx="50" cy="50" r="13"/>
+</g>
+</g>
+</g>
+<g id="Cross">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(454 310) scale(1 1)" >
+<rect x="0" y="38" width="100" height="24" rx="0"/>
+<rect x="38" y="0" width="24" height="100" rx="0"/>
+</g>
+</g>
+</g>
+<g id="Line">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(598 310) scale(1 1)" >
+<path d="M0 0L100 100M100 0L0 100" stroke="currentColor" stroke-width="10" fill="none" />
+</g>
+</g>
+</g>
+<g id="Grid">
+<g fill="#100d0d" color="#100d0d" opacity="1">
+<g transform="translate(742 310) scale(1 1)" >
+<rect x="0" y="0" width="21" height="21" rx="0"/>
+<rect x="26" y="0" width="21" height="21" rx="0"/>
+<rect x="52" y="0" width="21" height="21" rx="0"/>
+<rect x="78" y="0" width="21" height="21" rx="0"/>
+<rect x="0" y="26" width="21" height="21" rx="0"/>
+<rect x="26" y="26" width="21" height="21" rx="0"/>
+<rect x="52" y="26" width="21" height="21" rx="0"/>
+<rect x="78" y="26" width="21" height="21" rx="0"/>
+<rect x="0" y="52" width="21" height="21" rx="0"/>
+<rect x="26" y="52" width="21" height="21" rx="0"/>
+<rect x="52" y="52" width="21" height="21" rx="0"/>
+<rect x="78" y="52" width="21" height="21" rx="0"/>
+<rect x="0" y="78" width="21" height="21" rx="0"/>
+<rect x="26" y="78" width="21" height="21" rx="0"/>
+<rect x="52" y="78" width="21" height="21" rx="0"/>
+<rect x="78" y="78" width="21" height="21" rx="0"/>
+</g>
+</g>
+</g>
+</svg>

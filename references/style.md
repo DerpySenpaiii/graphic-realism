@@ -1,6 +1,6 @@
 # Graphic realism in practice
 
-Joseph Cross described graphic realism as a way to prioritize design decisions. Bungie's Brian Vinton and Jason Sussman also emphasize the unease of encountering strange technology that seems to work. Use these principles as a design method. Colors and examples here are working interpretations that can change with the brief.
+Joseph Cross described graphic realism as a way to prioritize design decisions. Bungie's Brian Vinton and Jason Sussman also emphasize the unease of encountering strange technology that seems to work. See [production sources](sources.md) for the designers’ accounts. Use these principles as a design method. Colors and examples here are working interpretations that can change with the brief.
 
 ## Three distances
 
@@ -36,7 +36,7 @@ Carry a recognizable relationship from the mark into the world. A network operat
 
 Give a plain grotesk and precise mono different jobs. A tightly set title can occupy a whole plane, while instructions need open spacing. Treat identifiers and numbers like instruments. A company can have its own drawing style, even sharp classical serifs.
 
-Start with a grid. Break one edge with an image, a shift of scale or an annotation. Use graduated bars for measurement, broken arcs for a state, hatching for a boundary, crosses for print registration. A patch of dots may be an image dissolving to halftone, a mesh vent or data arriving. Pick the process first. Delete any unexplained graphics that compete with the main read.
+Start with a grid. Break one edge with an image, a shift of scale or an annotation. Use graduated bars for measurement, broken arcs for a state, hatching for a boundary, crosses for print registration. A patch of dots may be an image dissolving to halftone, a mesh vent or data arriving. Pick the process first. An alignment mark can convey the location of a hidden fastener. Repeat it with the pitch of the panels. For a crowded print, use the [poster guide](posters.md) to separate marks that move with an object from graphics fixed to the page. Remove marks that compete with the main read.
 
 ## Nearby traditions and what to borrow
 
@@ -58,6 +58,10 @@ These are influences or analogies. They need not all appear in one piece.
 **Sterile catalog render** — add a credible action, trace of history or one unexplained relationship. Keep the primary form.
 
 **Busy industrial kit** — remove secondary panel lines until the major parts can be named. Put the surviving detail at a real interface.
+
+**A face looks like painted skin** — compare the lid, mouth opening and jaw edge with the [shell study](shell-study.jpg). Correct the construction before trying a new surface effect.
+
+**A composition echoes the reference too closely** — keep the useful relationship, such as a flat band cutting across a solid volume. Change what causes it, where it crosses and what the viewer discovers.
 
 **Decorated dashboard** — take away the lime and stripes. If the task is still generic, make the main graphic express a real measurement or change of state.
 

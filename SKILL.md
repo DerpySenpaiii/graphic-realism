@@ -1,30 +1,32 @@
 ---
 name: graphic-realism
-description: Create, implement, critique and refine work in the graphic realism style, including visual direction inspired by Bungie’s modern Marathon. Use when this look is requested for logos, brand identities, images, prompts, websites, app interfaces or original games.
+description: Create, critique or refine visual work in graphic realism or the style of Bungie’s modern Marathon. Use for artwork, campaign posters, synthetic characters, logos, design prompts, websites, app interfaces or original games when this art direction is requested.
 ---
 
 # Graphic Realism
 
-Preserve the brief, actual names, function and format. Work from supplied material and local studies. Routine design needs no online research. Modern Marathon is one visual reference. Invent original subjects, marks and compositions for the project.
-
-**Decide what reads at a glance and what convinces up close.** Simplify one strong shape. Give it believable purpose, scale and construction. Allow one unexpected relationship where appropriate. A landscape might frame the horizon through a cooling duct. A logo can make two letters share one void. In software, let an unusual graphic reveal real state.
+Keep the brief, exact names, function and format. Give the subject a clear silhouette, a few distinct color and material regions, and physical evidence of how it works. Aim for an immediate read at a distance and a second discovery up close. One unexpected relationship can make a familiar object feel strange.
 
 ## Choose a guide
 
-Read only the relevant local guide. For a mixed project combine the guides for the actual deliverables. Share a construction rule across surfaces and let color serve each surface's purpose.
+Read the relevant guide, combining rows when the task crosses media. Follow the same routes for prompts and critique.
 
-| Requested output | Guide | Priority |
+| Task | Guide | Key decision |
 | --- | --- | --- |
-| Company mark, even one shown inside a game | [Logos](references/logos.md) | Distinctive geometry, lettering and brand color |
-| Artwork, poster, image edit or prompt | [Still images](references/stills.md) | Flat color masses and physical evidence |
+| Poster, cover, campaign, printed graphics or more symbols | [Posters](references/posters.md) | How image, type and repeated marks share the print |
+| Artificial face, robot shell or synthetic character in any medium | [Shells](references/shells.md) | Which visible features are manufactured |
+| Other artwork, single images or image edits | [Stills](references/stills.md) | Silhouette, action, light and material |
+| Company mark, even one inside a game | [Logos](references/logos.md) | Distinctive geometry, lettering and brand color |
 | Public site, including a game launch page | [Websites](references/web.md) | Editorial crop and live type |
-| Task-driven app, including a web dashboard | [Interfaces](references/ui.md) | Real state and legible actions |
+| Task-driven app or dashboard | [Interfaces](references/ui.md) | Real state and legible actions |
 | Playable game, game asset, menu or HUD | [Games](references/game.md) | Spatial hierarchy in motion |
 
-Match the aspect the user points to. A shape reference informs geometry and spacing. Take colors from the brand and brief. Preserve explicit monochrome requests. Choose new colors to suit the subject when the palette is open. Leave example branding in the examples.
+## Direct the work
+
+- Inspect the user's references. Separate what each teaches about shape, fabrication, palette, composition, typography and finish. A cinematic still may guide the face while a fan poster guides ink and symbol density. Respect explicit color, simplicity and accessibility constraints.
+- For original work, translate the relationships into a new action, spatial arrangement and identity within the brief. Use a written description of those relationships when image conditioning would copy the layout. Keep example logos and characters out of the result. For revisions, hold approved choices fixed and change the requested layer.
+- Use [visual principles](references/style.md) for a difficult match. Optional studies show a [device](references/recorder.md), [landscape](references/low-tide.md) and [interactive layouts](references/preview.html) with [CSS](assets/graphic-realism.css). [Production sources](references/sources.md) distinguish documented choices from interpretation. Local studies suffice for routine design.
 
 ## Compare and refine
 
-For visual work, keep a baseline. Render and compare with the relevant reference at intended size. Correct the largest mismatch, render again under the same conditions and retain only improvements that preserve function and legibility. Repeat until it holds in use or a different approach also stalls. Check the assembled result and report any unresolved gap. For prompts or advice, review the text only.
-
-For difficult matches use [visual principles](references/style.md) or the [comparison procedure](references/refine.md). Optional studies include a [poster](references/squall.md), [device](references/recorder.md), [landscape](references/low-tide.md), [interactive preview](references/preview.html) and [CSS](assets/graphic-realism.css). Load only what helps.
+For visual work, keep a baseline. Compare same-size renders with the closest reference at thumbnail and actual use size. Fix the biggest visible mismatch first. Retain the better version only if it preserves function, originality, legibility and the brief. Repeat until the target holds in use or a different approach also stalls. Check the assembled export. For explicit hill climbing or persistent misses, use the [comparison procedure](references/refine.md). For prompts or advice, review the text only. State any unresolved gap.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Graphic Realism"
-  short_description: "Design identities, images, websites, apps and games"
-  default_prompt: "Use $graphic-realism to create three original logos for a polar freight company and refine them at small sizes."
+  short_description: "Design posters, identities, characters, sites, apps and games"
+  default_prompt: "Use $graphic-realism to create two original posters for a company that makes humanoid shells. Give each a distinct concept and refine the symbols at print size."

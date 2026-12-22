@@ -10,7 +10,7 @@ Example — A diver's emergency beacon rests on its side. A red float wraps a na
 
 ## Character
 
-Find a profession and a body action. Check anatomy, balance, hand access and sight line. Choose one landmark for recognition, such as an offset respirator. Block apparel around movement like race gear. Hard components bridge protected areas, flexible bellows or fabric take up motion. Track tension from straps to anchors. Follow a cut line with the livery and reserve fine detail for a joint. Introduce a biological or technical contradiction sparingly.
+For a humanoid shell or a face that reads too human, start with [manufactured faces](shells.md). Find a profession and a body action. Check anatomy, balance, hand access and sight line. Choose one landmark for recognition, such as an offset respirator. Block apparel around movement like race gear. Hard components bridge protected areas, flexible bellows or fabric take up motion. Track tension from straps to anchors. Follow a cut line with the livery and reserve fine detail for a joint. Introduce a biological or technical contradiction sparingly.
 
 Example — A glacier technician braces a pressure cuff with one hand. Their ribbed neck seal bows on the compressed side. A single colony of ice crystals grows inside the dry visor.
 
@@ -22,7 +22,7 @@ Example — A passenger dock hangs over a dry salt lake. A brilliant blue gangwa
 
 ## Print and key art
 
-Design the shape of the blank area first. Crop to make a silhouette intersect one large color or type plane. Decide where a small second rhythm belongs. Use genuine copy. Check exact spelling and hierarchy. A print can use two inks and simulated halftone if it keeps the forms and function intelligible. For a photograph-led layout, keep real light and believable material response inside the crop. Put body copy and controls in the editable layout.
+Use [Posters](posters.md) for a campaign or a graphic revision. For a photographic plate, reserve the space for type before rendering. Keep illumination and contact shadows believable when the image is cropped. A cover can share the same product and marks as the still while changing the crop, type scale and ink process.
 
 ## Brief and diagnosis
 

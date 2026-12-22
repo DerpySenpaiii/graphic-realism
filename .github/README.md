@@ -17,6 +17,10 @@ For a ZIP installation, place the folder containing `SKILL.md` at `~/.agents/ski
 
 ## Use
 
+> Use $graphic-realism to make two original posters for a company that manufactures humanoid bodies. Make the face look moulded and give each poster a distinct idea. Keep the technical labels editable.
+
+> Use $graphic-realism to refine this poster. Keep the image and headline fixed. Build a denser family of symbols around the grip and seal. Compare at thumbnail and print size.
+
 > Use $graphic-realism to create three distinct marks for a marine robotics company. Deliver editable SVGs and compare the symbols at 24 pixels.
 
 > Use $graphic-realism to build a launch page for a field camera. Preserve our navy and orange colors and test the layout on mobile.
@@ -24,6 +28,14 @@ For a ZIP installation, place the folder containing `SKILL.md` at `~/.agents/ski
 The skill opens the relevant local guide for each task. It treats shapes, lettering and palettes as independent design choices. For visual work it compares successive renders and keeps improvements that preserve function and legibility.
 
 ## Studies
+
+![First Touch before and after the symbol pass, and the assembly graphics of One to One](../references/print-study.jpg)
+
+[Poster workflow](../references/posters.md) covers composition, simulated ink and the placement of graphic details. The [symbol sheet](../assets/symbols.svg) contains 18 individually grouped vector marks. The illustrated examples are studies for making new work.
+
+![Original listening shell with recessed optics and an enamel mouth](../references/shell-study.jpg)
+
+[Manufactured faces](../references/shells.md) shows how a shell can hold an expression without skin texture. The [comparison procedure](../references/refine.md) covers visual testing. The [production sources](../references/sources.md) distinguish the original artists’ accounts from the specific choices made here.
 
 Open [the preview](../references/preview.html) in a browser from your local copy to try the website, dashboard and game studies. Style references are local. Actual image generation and other tools depend on your setup.
 
