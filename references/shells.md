@@ -1,27 +1,31 @@
-# Manufactured faces and humanoid shells
+# Synthetic faces and humanoid shells
 
-Use this route when a synthetic body should read as visibly fabricated. Preserve a brief that explicitly calls for a living person, lifelike skin or an indistinguishable double. For the stylized treatment, inspect the [listening shell study](shell-study.jpg) at face size. The eyelid rim occludes the glass, the thin mouth pieces catch different reflections and the dark edge separates plate from housing. Borrow the construction logic. Change the character, equipment, colors and camera for a new assignment.
+When the brief calls for a face like a human sculpture, preserve the anatomy and remove the living surface cues. Let the expression come first. Use the user's closest face reference to judge proportions, gaze, light and finish. The [local study](shell-study.jpg) shows one interpretation. Keep a different direction when the brief calls for lifelike skin, a visor or an overt machine.
 
-## Decide what stays human
+## Read the expression
 
-Keep adult proportions where appropriate, a coherent gaze, a clear weight shift and a readable emotion. Let posture, tilt or the size of an opening carry the expression. Give the body enough volume for joints and an internal support. Light and shade it like a real object. The surface can be as deliberately simplified as a piece of precision equipment.
+Identify the instant. What just drew their attention? Where do the eyes focus relative to the head turn? Check the tilt of the upper lids, the light under the nose, the opening between the lips and the angle from cheek to chin. These small relationships carry the emotion even when the surface has no skin detail.
 
-| Read | How to build it | Common drift |
-| --- | --- | --- |
-| Brow and cheek | A few broad moulded planes with selected radiused edges. A matte or satin coating holds a wide light shape. | Skin pores, blush, waxy translucency or arbitrary polygon facets |
-| Eyes | A precise aperture through a rigid lid. A dark inner rim casts a shadow over a recessed optic with one controlled catchlight. For closed eyes, use fitted shutters or a narrow cut. | Eyelashes on painted skin, a wet waterline or glowing dots without an assembly |
-| Nose and mouth | Preserve a legible bridge and profile. Simplify the underside into intake cuts. Use a hard-edged insert, two small rigid parts or a shadowed slit that follows the expression. | Natural lip creases, glossy makeup or a featureless visor that loses the face |
-| Edge and support | End the plate at the temple or jaw. Show wall thickness, a dark return, a hinge or a compressed flexible seal. A loose faceplate can show the inner lip and tabs. | A portrait with lines painted on it, or a busy wire nest |
-| Finish | Let the housing, optical insert and flex material reflect light differently. Set an inspection mark on a useful edge. | A single glossy shader, luminous trim or decals doing all the work |
+- **Eyes.** Preserve orbital depth, the turn of the globe and a small visible iris partly covered by a fine curved upper lid. A thin dark accent can sharpen its outer corner. Keep both eyes aimed at the same target. For a sleeping or unassembled face, a tapering curve follows the volume of each closed lid.
+- **Profile.** Let the brow flow into a shaped bridge, a rounded tip and a delicate nostril wing. Keep the small change of plane above the upper lip. Give both lips volume and let the expression determine the gap. A glimpse of color inside that gap can imply a synthetic interior.
+- **Surface.** Use a continuous, opaque matte finish. Simplify pores, lashes, wrinkles, blush and lip texture while keeping the modelling of the cheeks and mouth. Leave broad areas quiet. A shallow hairline at the temple or a tiny transfer below the eye may be enough.
+- **Light and framing.** Cast a directional shadow across part of the face. Let bounced light reveal the far eye. A dark textile under the jaw, a hard projecting brim or a colored collar can carry the engineering. Keep the equipment subordinate to the expression. On a detached mask, a thin cut edge or mounting tabs can do that job.
 
-Choose features appropriate to the view. A profile may need only a cut lid, a short wedge of light on the cheek and a jaw ending over a dark collar. A detached mask needs convincing edges even without a head behind it. Keep soft returns between large planes to avoid a low-poly toy. Change the shape of the eye and mouth before adding seams.
+## Correct the right layer
+
+| Symptom | Next edit |
+| --- | --- |
+| A person wearing white makeup | Keep the gesture and profile. Simplify the complexion, group highlights into larger shapes and let the white material continue across the lips. |
+| A toy or a blank appliance | Restore the orbital hollows, lid arcs, nose wings, lip bow and tapered chin. Move hardware clear of the features. Remove oversized ear pods, eye slots, vents in place of nostrils and segmented metal lips unless specifically requested. |
+| An empty stare | Pick an off-camera point of interest. Set the pupils and lid tension together. Adjust how much air shows between the lips. |
+| The graphic pass flattened the expression | Compare the bare image against the final crop. Keep dot gain and overprints clear of the iris, lid edge and mouth gap. |
 
 ## Example direction
 
-> An adult maintenance shell pauses to listen, gaze lifted slightly. A continuous opaque cheek turns beneath a rigid brow. Dark recessed glass sits behind a narrow, bevelled opening. The mouth is a pair of thin enamel inserts separated by air. The edge of the moulding ends above compressed black knit. A large replaceable acoustic housing catches a different highlight. Side light reveals the thickness of the eye cut and the shadow under the jaw. Keep the face clear of surface noise.
+> A rescue worker catches a faint signal. Their chin dips while their eyes stay fixed beyond the frame. A narrow shadow from the brim crosses a smooth white cheek. The upper lid cuts gently across the iris. Pale sculpted lips part over a sliver of dark blue. A small calibration mark follows the temple. The lower jaw settles into a knitted collar.
 
-## Check the bare face
+## Compare
 
-Hide type, decals and screening when the layers allow it. Inspect the eye and mouth region without the helmet. Can the viewer still tell how the face was made? A human portrait in white paint needs a different sculpt. A dead appliance needs gaze, posture or a more expressive gap. Check both again at the actual crop.
+Inspect reference and candidate at matched face height. Temporarily ignore costume, markings and backdrop. Can you tell what the character is attending to? Check the profile and mouth again at delivery size. A poster with closed eyes should retain a recognizably relaxed expression.
 
-When the user likes the composition but finds a face too real, lock head angle, crop, expression, contact points, palette and existing typography. Revise the face locally if possible. Reapply the same print treatment and compare. Keep the fix only if it preserves the rest of the design. For body action and material response see [Stills](stills.md).
+For a face-only correction, preserve the approved pose, crop, light, palette, symbols and typography. If the tool supports visual references, give the original composition and the face study distinct roles. Recheck the surrounding shapes and part labels after editing. For posture and material response see [Stills](stills.md).

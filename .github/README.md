@@ -33,9 +33,9 @@ The skill opens the relevant local guide for each task. It treats shapes, letter
 
 [Poster workflow](../references/posters.md) covers composition, simulated ink and the placement of graphic details. The [symbol sheet](../assets/symbols.svg) contains 18 individually grouped vector marks. The illustrated examples are studies for making new work.
 
-![Original listening shell with recessed optics and an enamel mouth](../references/shell-study.jpg)
+![Original rescue shell with a focused gaze and pale sculpted features](../references/shell-study.jpg)
 
-[Manufactured faces](../references/shells.md) shows how a shell can hold an expression without skin texture. The [comparison procedure](../references/refine.md) covers visual testing. The [production sources](../references/sources.md) distinguish the original artists’ accounts from the specific choices made here.
+[Synthetic faces](../references/shells.md) shows how a shell can hold an expression without skin texture. The [comparison procedure](../references/refine.md) covers visual testing. The [production sources](../references/sources.md) distinguish the original artists’ accounts from the specific choices made here.
 
 Open [the preview](../references/preview.html) in a browser from your local copy to try the website, dashboard and game studies. Style references are local. Actual image generation and other tools depend on your setup.
 

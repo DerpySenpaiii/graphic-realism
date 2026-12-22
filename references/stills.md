@@ -10,7 +10,7 @@ Example — A diver's emergency beacon rests on its side. A red float wraps a na
 
 ## Character
 
-For a humanoid shell or a face that reads too human, start with [manufactured faces](shells.md). Find a profession and a body action. Check anatomy, balance, hand access and sight line. Choose one landmark for recognition, such as an offset respirator. Block apparel around movement like race gear. Hard components bridge protected areas, flexible bellows or fabric take up motion. Track tension from straps to anchors. Follow a cut line with the livery and reserve fine detail for a joint. Introduce a biological or technical contradiction sparingly.
+For a humanoid shell or a face that reads too human, start with [synthetic faces](shells.md). Find a profession and a body action. Check anatomy, balance, hand access and sight line. Choose one landmark for recognition, such as an offset respirator. Block apparel around movement like race gear. Hard components bridge protected areas, flexible bellows or fabric take up motion. Track tension from straps to anchors. Follow a cut line with the livery and reserve fine detail for a joint. Introduce a biological or technical contradiction sparingly.
 
 Example — A glacier technician braces a pressure cuff with one hand. Their ribbed neck seal bows on the compressed side. A single colony of ice crystals grows inside the dry visor.
 

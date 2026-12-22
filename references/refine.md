@@ -14,8 +14,8 @@ Use this for difficult matches or explicit hill climbing. Review actual artifact
 | --- | --- | --- |
 | The poster feels like an ordinary catalogue ad | Hide the copy. Change a passive pose into an action that proves the claim. | The promise is visible without a caption. |
 | More symbols only made the page busier | Compare identical plates with small marks alone, then with one large recurring shape and tight groups of smaller marks. | The rhythm is visible from afar, the action is still first and the small group explains something. |
-| A synthetic face reads as skin | Inspect the eyes, mouth and profile without the surface graphics. Change the construction under the same light. | The expression survives and the part reads as replaceable. |
-| A manufactured face turned into a toy | Soften unnecessary facets. Keep the precise edge at the lens, seal or jaw. | A broad light moves across the surface without obliterating the joint. |
+| A synthetic face reads as skin | Inspect the eyes, mouth and profile without the surface graphics. Reduce skin detail under the same light. | The expression survives and the material reads as synthetic. |
+| A manufactured face turned into a toy | Restore the eyelid curves and lip volume. Move the hardware to the headgear. | The gaze and expression survive when the equipment is hidden. |
 | Two variants feel identical | Cover the names and compare silhouettes in grayscale. Change the story, camera and placement of type on one. | The scenes are distinct and the company is still recognizable. |
 
 For a requested local change, stay within the approved composition. Vary the form or grouping inside that area. Keep a clean copy of the previous winner. If an edit shifts a protected area, reject it or isolate the layer and composite it back with the original.

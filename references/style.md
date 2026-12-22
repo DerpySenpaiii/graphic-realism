@@ -59,7 +59,7 @@ These are influences or analogies. They need not all appear in one piece.
 
 **Busy industrial kit** — remove secondary panel lines until the major parts can be named. Put the surviving detail at a real interface.
 
-**A face looks like painted skin** — compare the lid, mouth opening and jaw edge with the [shell study](shell-study.jpg). Correct the construction before trying a new surface effect.
+**A face looks like painted skin** — compare the lid, mouth opening and jaw edge with the [shell study](shell-study.jpg). Preserve the facial anatomy and simplify the surface. If the eyes and mouth have become hardware, restore the gesture using the [face guide](shells.md).
 
 **A composition echoes the reference too closely** — keep the useful relationship, such as a flat band cutting across a solid volume. Change what causes it, where it crosses and what the viewer discovers.
 

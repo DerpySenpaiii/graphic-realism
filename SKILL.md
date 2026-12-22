@@ -14,7 +14,7 @@ Read the relevant guide, combining rows when the task crosses media. Follow the 
 | Task | Guide | Key decision |
 | --- | --- | --- |
 | Poster, cover, campaign, printed graphics or more symbols | [Posters](references/posters.md) | How image, type and repeated marks share the print |
-| Artificial face, robot shell or synthetic character in any medium | [Shells](references/shells.md) | Which visible features are manufactured |
+| Artificial face, robot shell or synthetic character in any medium | [Shells](references/shells.md) | Expression, facial structure and surface finish |
 | Other artwork, single images or image edits | [Stills](references/stills.md) | Silhouette, action, light and material |
 | Company mark, even one inside a game | [Logos](references/logos.md) | Distinctive geometry, lettering and brand color |
 | Public site, including a game launch page | [Websites](references/web.md) | Editorial crop and live type |

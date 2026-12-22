@@ -1,6 +1,6 @@
 # Campaign posters and printed graphics
 
-For an open-ended Marathon-style poster, start with a bold type plane, a convincing physical event and grouped symbols at several scales. Look at the [density comparison](print-study.jpg) before deciding how much detail to add. Read left to right. The first two panels reuse the same art. The final panel changes both the product story and the layout. Use the last panel for its assembly marks only. Its natural lashes and lips read as a human cast. For a manufactured expression, use [Shells](shells.md).
+For an open-ended Marathon-style poster, start with a bold type plane, a convincing physical event and grouped symbols at several scales. Look at the [density comparison](print-study.jpg) before deciding how much detail to add. Read left to right. The first two panels reuse the same art. The final panel changes both the product story and the layout. The mask retains softly curved, closed lids and a hint of ink inside the pale mouth. For character direction see [Shells](shells.md).
 
 When the brief calls for restraint, skip the symbol pass and see [SQUALL](squall.md) for a quieter composition. Follow any exclusions on lettering, labels or texture. A cinematic still, a catalogue, a company mark and an interactive screen can all use graphic realism without paper grain or a dense perimeter.
 
