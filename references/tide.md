@@ -53,7 +53,7 @@ Give another old unit one immaculate part. In a portrait check that its own sens
 
 **Who is following whom?** The first decoy danced above an upturned face. Now a small black instrument flies low under a spread pink hand. The planted front foot, line of the shoulders and low gaze move together. A small lime sensor repeats the sliver of light under each lid. A huge hook print swells over one sleeve and returns in pink under the pocket. The collar bunches above a forearm of parallel fibers.
 
-The first redesign still looked like a person in sportswear. For this Black runner, [Triage](runners.md#triage) suggested treating the face, jaw support and crown as separately made parts. Follow the stepped crown over the temple, then the fine grain on the matte lips and the heavier strands behind the jaw. [Switch between silk, knit and plates](tide.html#materials) on the same features. [Silk under light](silk.html) isolates the lid, cheek and lips and includes a movable light. See [the material study](materials.md) for what changes with distance.
+The first redesign still looked like a person in sportswear. For this Black runner, [Triage](runners.md#triage) suggested treating the face, jaw support and crown as separately made parts. Follow the stepped crown over the temple, then the fine grain below the cheek print and the heavier strands behind the jaw. [Switch between silk, knit and plates](tide.html#materials) on Lure, then compare the courier’s plastic, Hush’s ceramic and Shear’s cords. [Silk under light](silk.html) isolates the lid, cheek, nose and lips. Move the light on the separate swatch to see [how the grain appears](materials.md#the-soft-facial-finish).
 
 ## Suture
 

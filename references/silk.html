@@ -63,7 +63,7 @@ footer{border-bottom:0}
 }
 @media(max-width:460px){
  :root{font-size:16px;--mono:600 12px/1.3 "Liberation Mono",monospace}
- .keys button{padding-inline:7px;flex:1}
+ .keys button{padding-inline:5px;flex:1}
  #caption{min-height:6.9em}
  body{padding:14px}
 }
@@ -78,9 +78,9 @@ footer{border-bottom:0}
 <main>
 <div class="intro row">
   <h1>Silk under light</h1>
-  <p>Look at Lure from a distance, then move in. The face stays smooth. A patch of fine lines appears where the cheek turns into shadow.</p>
+  <p>One soft finish runs from lid to lip. The fine grain is easiest to see where the cheek turns into shadow. Compare the same features in three still renders.</p>
 </div>
-<section class="study" aria-label="Compare the two portraits">
+<section class="study" aria-label="Compare the three portraits">
   <figure>
     <img id="finished" src="tide/lure-face.jpg" width="1536" height="1024" alt="Lure in profile with a matte plum eyelid, luminous lime arcs and a pale cheek slash">
     <img id="early" src="tide/lure-lid.jpg" width="1536" height="1024" alt="Earlier render with a lash edge and sharper vertical lines on the lip" hidden>
@@ -92,6 +92,7 @@ footer{border-bottom:0}
       <button data-spot="face" aria-pressed="true">Face</button>
       <button data-spot="lid" aria-pressed="false">Lid</button>
       <button data-spot="cheek" aria-pressed="false">Cheek</button>
+      <button data-spot="nose" aria-pressed="false">Nose</button>
       <button data-spot="lip" aria-pressed="false">Lips</button>
     </div>
     <p id="caption" aria-live="polite">Try Earlier, Glare and Silk. The first face still has lashes. The second catches sharp streaks of light. On the last, more of the face falls into soft, even color.</p>
@@ -111,7 +112,7 @@ footer{border-bottom:0}
     <p>This separate, simulated swatch shows one way to get the effect. Move the light across the form. Look for a small patch of regular lines near the edge of the light. Pull back until it disappears.</p>
   </div>
   <div class="demo">
-    <canvas aria-label="A plum satin surface with a directional sheen. The controls change light angle and viewing distance." width="1225" height="500"></canvas>
+    <canvas aria-label="Fine parallel lines on a soft blue-green surface. The controls change light angle and simulated distance." width="1225" height="500"></canvas>
     <div class="controls">
       <label>Light <input id="angle" type="range" min="-65" max="65" value="-6"><output for="angle">−6°</output></label>
       <label>Distance <input id="distance" type="range" min="0" max="100" value="6"><output for="distance">6%</output></label>
@@ -162,7 +163,7 @@ function paintSilk(canvas, angle, distance) {
       const along = .53 * x + .85 * y, across = .8 * x - .56 * y
       const field = Math.exp(-10 * (along - .07) ** 2 - 23 * (across - .34) ** 2 - 18 * (light - .695) ** 2)
       const phase = freq * (across + .05 * x * y + .09 * y * y)
-      const lines = grain * field * Math.sin(phase)
+      const lines = -.5 * grain * field * (1 - Math.cos(phase))
       rgb[i++] = 7 + cover * (125 * shade * shade + 12 * shade + lines)
       rgb[i++] = 13 + cover * (160 * shade + lines)
       rgb[i++] = 22 + cover * (168 * shade - 35 * shade * shade + lines)
@@ -175,9 +176,10 @@ function paintSilk(canvas, angle, distance) {
 const select = selector => document.querySelector(selector)
 const shots = {
   face: [1, 0.5, 0.5, select('#caption').textContent],
-  lid: [3.8, 0.411, 0.305, 'Watch the area just above the lime arc. The earlier lid has a hard fold and separate lashes. Glare removes them but puts a bright spot on the lid. Silk lets the light spread out along the curve.'],
+  lid: [3.8, 0.411, 0.305, 'Watch the area just above the lime arc. Glare puts a bright spot on the lid. Silk lets the light spread along the curve. For a closer match to a fibrous lid, let a short run of fine grain fade into the fold.'],
   cheek: [3.25, 0.425, 0.441, 'The cheek is the easiest place to see direction. Glare makes the lines flash like scratches. In Silk, look for a quiet patch of darker lines where the lit plane begins to turn away.'],
-  lip: [3.7, 0.348, 0.632, 'Follow the lower lip into shadow. Earlier shows individual ridges. Glare groups them into a reflection. In Silk the shape comes from the two planes of the mouth and the dark gap between them.']
+  nose: [3.9, 0.318, 0.483, 'Trace the bridge down to the nostril wing. In Glare, light catches the tip and wing separately. In Silk the grain nearly disappears on the tip. The nostril shadow stays distinct.'],
+  lip: [3.7, 0.348, 0.632, 'Earlier shows ridges and Glare catches a bright band. Lure’s final lips are quite matte. A soft patch of light can turn the lower lip without picking out individual lines. Keep the mouth gap sharp.']
 }
 function bindGroup(key, change) {
   const buttons = Array.from(document.querySelectorAll('[data-' + key + ']'))

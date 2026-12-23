@@ -1,30 +1,46 @@
-# Silk, strands, weave and plates
+# Synthetic skin, silk, plastic, ceramic and plates
 
-Choose a body part that moves and a part that holds its shape. Draw the join before you pick a color. For a face, decide what can stretch over the bridge of the nose, what can slide at the jaw and what keeps a fixed distance from the eye. For a cast, vary those answers. A row of polished masks can look like one product in several colors.
+Choose a body part that moves and a part that holds its shape. Draw the join before you pick a color. A **plate** describes a separate part. **Ceramic**, **plastic** and **alloy** describe what a part could be made of. **Matte**, **satin** and **gloss** describe finishes. A smooth white cheek alone tells you very little about its construction.
+
+## Choose a surface
+
+Open [the six examples](tide.html#materials) and use **Detail**. The first three show versions of Lure. The others show different subjects and lighting. These are art directions for original work. The names describe the intended appearance. A still cannot identify a shader or prove what a part is made of.
+
+| Direction | What to see up close | What happens when it moves |
+| --- | --- | --- |
+| [Silk or “string” skin](silk.html) | A continuous face. Minute parallel lines appear in the turn of a cheek or lid. Each line is too soft to cast a distinct shadow. | A blink shortens the visible patch. The grain travels with the skin while light picks out different parts of it. |
+| [Fine knit](tide/lure-knit.jpg) | Tiny repeating stitches wrap the nose and continue into shade. A printed stroke sits on the loops. | Bunch rows inside a bend and spread them over the outside. |
+| [Exposed cords](tide/shear-face.jpg) | Individual bundles overlap, pass under a clamp and throw shadows onto one another. | Follow two anchors. Pull the outside taut and let slack collect where the distance shortens. |
+| [Molded plastic](backlook.jpg) | On the red courier, rounded lid rims, cheek, nose and lip bow carry one pigmented surface. A fine texture softens the reflection. The rim turns back toward a dark cap. | For a rigid mask keep the rim fixed and move the globe inside it. For flexible skin, specify a soft elastomer and let the reflected shape narrow with the smile. |
+| [Ceramic](tide/hush-face.jpg) | On Hush, a lavender plane turns into a precise eye opening. Light gathers on the nose. Try a glazed face with a soft reflection of the lamp or a dry, unglazed finish with a much broader response. | Keep the fired part rigid. For a moving lid or mouth, end it clear of the fold and reveal a flexible insert or a separate part beneath. |
+| [Fitted plates](tide/lure-plates.jpg) | On Lure, a raised cheek edge interrupts the light. The fine brushing and long highlight belong to this alloy version. | Give each piece a seat and clearance. Its edge holds its shape as the jaw opens. Its shadow can change width. |
+
+**Separate the choices.** Imagine the same pair of cheek plates in one color under one lamp. Keep the overlap and swap the finish. A molded return lip and a tooling line suggest plastic. A glaze ending at a dry, exposed rim suggests fired clay. Fine brushing can stretch a reflection across alloy. Now hold the finish fixed and remove the overlap. If the plate still reads as a separate piece, find the remaining clue. A painted stripe can change gloss without casting a shadow.
 
 ## The soft facial finish
 
-Open [Silk under light](silk.html). Choose **Lid**, **Cheek** or **Lips** and compare **Earlier**, **Glare** and **Silk**. The middle pass shows why smoothing the features alone can leave a face looking like polished steel. A strong streak of reflected light on each curve makes even a smooth surface look hard. Move the light across the separate swatch below the portraits. The fine pattern stays anchored as the area of visible grain moves. Increase the distance. The swatch simulates a change in the projected spacing of the lines and fades their contrast to keep the surface quiet. The portraits are separate still renders.
+Open [Silk under light](silk.html). Compare **Earlier**, **Glare** and **Silk** at the lid, cheek, nose and lips. These are still renders. The controls below them move the light and simulate distance on a separate swatch.
 
 ![Lure with faint grain below the eye and soft matte lips](tide/lure-face.jpg)
 
-**Let the face absorb light.** In this use of “silk” the surface looks matte, almost powder soft. A large diffuse source describes the shape. Give the cheeks, lids, nose and lips a continuous base. Save the sharp glints for a different material. Before adding detail, check whether you can already see a stripe of reflected light on the cheek or brow. Widen the source and lower the specular response until that streak disappears.
+**Read the reference.** In the cool close-up with luminous square pupils, the fine lines are easiest to see on the lit cheek beside the nose and over the upper lid on the shadowed side. They also appear at the outer turn of the face. The nose and lips are much softer. A little light pools on the lower lip. The still gives much less evidence for individual fibers there. Lure interprets this with a quieter lid, a more matte mouth and a more isolated cheek patch.
 
-**Place the grain in a midtone.** Follow the lit cheek into shadow. Within a small part of that transition a set of very fine parallel lines comes into focus. They bend gently together and dissolve at both ends. The lines are darker versions of the surrounding tone. Keep the brightest and darkest planes quiet. One small patch on the cheek can carry most of the effect. Give the upper lid a shorter pass, let the nose keep a smooth roll and turn the grain over the lip into its curve.
+**Carry one finish across the face.** Start with a smooth form and a broad, soft reflection. Imagine a fine grain continuing beneath the surface. Let a few areas resolve where light turns into shade. The lines bend together, stay close to the local color and dissolve at both ends. Follow each plane instead of stamping identical stripes across the face. A darker lip pigment can share the same finish.
 
-| Landmark | What changed between the [close-ups](silk.html) | What to keep |
+| Landmark | What to direct | What to preserve |
 | --- | --- | --- |
-| Upper lid | The lash fringe and separate fold gave way to a continuous curve. The glossy trial still put a spot of light above the iris. In the final the whole lid turns into the dark socket. | The upper edge still hides part of each lime crescent. Check the far eye against the background. |
-| Nose and cheek | The strongest lines sit just below the white print. The side of the nose shows a much finer trace of grain. | The light should roll over the bridge and nostril wing without an outline. Keep the printed edge clear. |
-| Mouth | The early vertical grooves softened, then the bright band that replaced them also went away. A trace of grain follows the curve. | Preserve the lip bow, the thin dark opening and the corners. The lips share the surrounding finish even where the angle changes. |
+| Upper lid | Carry short, almost invisible strokes over the curved lid toward its rim. Let the fold swallow them. | The opaque rim occludes the iris. Reserve the bright point for the eye inside. |
+| Cheek | Let a closely spaced run resolve beside the nose, shorten toward the eye and soften toward the jaw. | A soft, uninterrupted contour. Keep print sharp enough to distinguish it from the grain. |
+| Nose | Compress the grain around the bridge and let it nearly disappear on the round tip and nostril wing. | The small shadow inside the nostril and the plane above the mouth. |
+| Lips | Turn the same finish over the bow and lower lip. Allow one soft reflected patch. Remove vertical cuts, individual wet streaks and a bright outline. | The mouth gap, corners and change of angle between the two lips. |
 
-**In an image brief**, try this direction. “Light the continuous matte face through a ceiling of diffusion. Where the cheek begins to turn away, let a small patch of very fine parallel lines darken the local color. Feather the patch into the surrounding smooth surface. Keep the mouth velvety, the eye opening precise and the cheek print sharp.” Asking for a face made of strings gave deep channels. Asking for a satin highlight gave brushed metal. The [portrait prompts](tide-prompts.md#lure) record the edits.
+**In an image brief**, try “A soft, continuous synthetic skin. Hairline parallel grain briefly comes into focus beside the nose and across the turned upper lid. It fades over the nose wing. Soft color rolls over the lips with one dim reflection on the lower curve. Keep the eye opening, mouth gap and cheek print precise.” The [portrait prompts](tide-prompts.md#lure) include discarded experiments with engraved lines and bright highlights. Use the finished image to judge their effect.
 
-**In a renderer**, start with a diffuse, nonmetallic base, low specular response and a tangent field that follows the face. Modulate the local value very slightly using a single family of lines. Weight their contrast by a soft area mask and a midtone mask. Keep the normals smooth. The swatch varies projected pitch and contrast without cutting grooves. Filter out the variation as the lines approach the pixel scale. Keep it attached to the face when the camera moves. Check for shimmer on a slow turn. This is a way to approximate the appearance. The stills do not establish the original shader.
+**In a renderer**, start with a nonmetallic surface. Keep the reflection and soften it with roughness. If the shot allows, broaden the source. Fix the grain to the deforming surface using UVs or rest coordinates. Vary local color slightly along one family of lines and keep the normals smooth. For the stylized swatch, a soft midtone mask controls visibility while the pattern stays in place. Filter out the grain as its spacing approaches a pixel. Test a slow turn for shimmer or lines sliding over the face.
+
+Bare ceramic, plastic and soft polymer can all use a dielectric base. Use finish, thickness and construction to separate them. Set metalness for the exposed material. A bright reflection alone is poor evidence of metal. See [Filament on roughness and reflectance](https://google.github.io/filament/main/materials.html) and [Adobe’s OpenPBR guide](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/openpbr/openpbr-overview) for the rendering controls.
 
 **At delivery size**, squint or reduce the image to a thumbnail. The smooth cheek and the direction of the glance should survive. At full size the lines should emerge locally. If the lines look like wrinkles, reduce contrast and depth. If the skin looks pebbled, replace random bumps with a much more orderly, directional pattern. If it looks like a fabric hood, remove the crossing threads. Keep edge detail elsewhere in focus.
-
-[Switch between three surfaces](tide.html#materials). Choose **Detail** and compare the [silk](tide/lure-face.jpg), [knit](tide/lure-knit.jpg) and [plated](tide/lure-plates.jpg) variants. In the knit, the repeat persists across light and shadow. On the plated face a formed edge casts a shadow and the reflection starts again below it. The three portraits are separate renders. Expect small changes in features, symbols and light.
 
 ## Woven surfaces and exposed strands
 
