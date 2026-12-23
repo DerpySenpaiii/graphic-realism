@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet / Field · Graphic Realism</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --paper:#f6f5f0;
+  --ink:#101317;
+  --signal:#ff582b;
+  --mono:ui-monospace,"Liberation Mono",monospace;
+  --gap:clamp(10px,1.3vw,24px);
+  background:var(--paper);
+  color:var(--ink);
+  font:16px/1.35 "Helvetica Neue",Arial,sans-serif;
+  --bar:66px;
+}
+body{max-width:1760px;margin:auto;padding:0 clamp(14px,3vw,54px)}
+header,nav,footer,.index,.modes,.note,a{display:flex;align-items:center}
+header,nav,footer,.note{justify-content:space-between;gap:var(--gap);flex-wrap:wrap}
+header{padding:clamp(22px,3vw,54px) 0}
+h1,h2,p{margin:0}
+h1{display:flex;align-items:center;gap:.22em;font-size:clamp(36px,8.5vw,154px);line-height:1;letter-spacing:-.065em}
+h1 svg{width:1.04em;fill:var(--signal)}
+header p{max-width:31ch;font-size:clamp(15px,1.25vw,20px);letter-spacing:-.02em}
+strong{display:block}
+nav{position:sticky;top:0;background:var(--paper);border-block:2px solid;padding:9px 0;z-index:1}
+[hidden]{display:none}
+button,select{border:1px solid currentColor;color:inherit;background:var(--paper);height:44px;padding:0 clamp(12px,1.5vw,28px);cursor:pointer;font:700 14px/1 var(--mono)}
+button+button{border-left:0}
+.index button{width:46px;padding:0;font:24px/1 Arial,sans-serif}
+select{border-inline:0;padding:0 10px;width:210px}
+button:hover,select:hover{background:#e5e3dd}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+button[aria-pressed=true]::before{content:"";display:inline-block;width:.6em;height:.6em;background:var(--signal);margin-right:.5em}
+:focus-visible{outline:2px solid white;box-shadow:0 0 0 5px #003aea;position:relative;z-index:2}
+section{scroll-margin-top:var(--bar);padding:clamp(15px,1.5vw,26px) 0 clamp(26px,3.8vw,66px);border-bottom:2px solid}
+section:last-child{min-height:calc(100vh - var(--bar) - 48px)}
+.note{margin-bottom:var(--gap)}
+h2{display:flex;align-items:center;gap:.45em;font-size:clamp(28px,2.7vw,46px);letter-spacing:-.055em;line-height:1}
+h2 span,footer,a{font:600 13px/1.25 var(--mono);letter-spacing:0}
+h2 span{background:var(--signal);color:var(--ink);padding:4px 6px}
+.note p{max-width:59ch;font-size:clamp(15px,1.15vw,19px);letter-spacing:-.015em}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:#8f2d00}
+.pair a{flex-direction:column;align-items:stretch;text-decoration:none;cursor:zoom-in}
+.pair a span{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid}
+.pair a span::before{content:"";width:20px;height:10px;border:1px solid}
+.pair a+a span::before{background:repeating-linear-gradient(-60deg,currentColor 0 3px,transparent 3px 6px)}
+.pair a span::after{content:"↗";margin-left:auto;font:18px/1 sans-serif}
+.pair a:hover span{box-shadow:inset 0 3px var(--signal)}
+img{display:block;width:100%;height:auto;background:#e2e1da}
+[data-view] .pair{display:block;margin:auto;max-width:1280px}
+[data-view] .portrait{max-width:740px}
+[data-view] .square{max-width:950px}
+[data-view=quiet] .pair a:last-child,[data-view=field] .pair a:first-child{display:none}
+footer{padding:20px 0}
+@media(max-width:680px){
+  :root{--bar:110px}
+  nav{gap:6px;padding:6px 0}
+  .index,.modes{width:100%}
+  select{flex:1;min-width:0}
+  .modes button{flex:1;padding:0 3px}
+  .pair{grid-template-columns:1fr}
+  header p{max-width:none}
+  strong{display:inline}
+  .note{display:block}
+  .note p{margin-top:7px}
+}
+@media print{
+  nav,footer{display:none}
+  .pair,[data-view] .pair{display:grid;grid-template-columns:1fr 1fr}
+  main[data-view] .pair a{display:flex}
+  section{break-inside:avoid}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <h1>Quiet<svg viewBox="0 0 104 80" aria-label="/" role="img"><path d="M0 78 39 2h13L13 78zm21 0L60 2h22L43 78zm30 0L90 2h13L64 78zM1 1h16v6H7v10H1zm102 78H87v-6h10V63h6z"/></svg>Field</h1>
+  <p><strong>Nine studies in symbolism.</strong> Compare the original with its denser edition. Open either image at full size.</p>
+</header>
+<nav aria-label="Compare editions" hidden>
+  <div class="index">
+    <button id="prev" aria-label="Previous study">←</button>
+    <select aria-label="Jump to study"></select>
+    <button id="next" aria-label="Next study">→</button>
+  </div>
+  <div class="modes" role="group" aria-label="Visible editions">
+    <button value="quiet" aria-pressed="false">Quiet</button>
+    <button value="" aria-pressed="true">Pair</button>
+    <button value="field" aria-pressed="false">Field</button>
+  </div>
+</nav>
+<main>
+<section id="shell">
+  <div class="note"><h2><span>01</span>Rescue shell</h2><p>Follow the little diamond in the eye out into the air.</p></div>
+  <div class="pair">
+    <a href="shell-study.jpg"><span>Quiet</span><img src="shell-study.jpg" width="1152" height="768" alt="Blue shadow cuts across a rescue worker’s face against an offshore platform."></a>
+    <a href="shell-field.jpg"><span>Field</span><img src="shell-field.jpg" width="1536" height="1024" alt="A white helmet emblem, cheek marks and orange pupil share the scene with a blurred diamond."></a>
+  </div>
+</section>
+<section id="squall">
+  <div class="note"><h2><span>02</span>SQUALL</h2><p>A wind barb grows to the width of the storm collar.</p></div>
+  <div class="pair portrait">
+    <a href="squall.png"><span>Quiet</span><img src="squall.png" width="1122" height="1402" alt="An android in profile with an orange moth under glass on a chartreuse poster."></a>
+    <a href="squall-field.jpg"><span>Field</span><img src="squall-field.jpg" width="1122" height="1402" alt="Black instrument markings around 07 and a broad white wind barb broken by folds of fabric."></a>
+  </div>
+</section>
+<section id="recorder">
+  <div class="note"><h2><span>03</span>Storm recorder</h2><p>The smaller signs frame the number and lead to the dial.</p></div>
+  <div class="pair square">
+    <a href="recorder.png"><span>Quiet</span><img src="recorder.png" width="1254" height="1254" alt="Handheld microphone with a fluorescent 07 panel and a short orange cord."></a>
+    <a href="recorder-field.jpg"><span>Field</span><img src="recorder-field.jpg" width="1254" height="1254" alt="Black pennants, a graduated row of dots and tiny care symbols along the edges of the plate."></a>
+  </div>
+</section>
+<section id="low-tide">
+  <div class="note"><h2><span>04</span>Low Tide</h2><p>The aperture becomes part of a building-sized gauge.</p></div>
+  <div class="pair">
+    <a href="low-tide.png"><span>Quiet</span><img src="low-tide.png" width="1672" height="941" loading="lazy" alt="The moon framed by a circular opening in an orange observatory on stilts."></a>
+    <a href="low-tide-field.jpg"><span>Field</span><img src="low-tide-field.jpg" width="1671" height="941" loading="lazy" alt="A segmented crescent hugs the aperture and dark waves stretch above the door."></a>
+  </div>
+</section>
+<section id="rill">
+  <div class="note"><h2><span>05</span>Rill</h2><p>Three strokes sweep from the name down to the wet ground.</p></div>
+  <div class="pair">
+    <a href="rill.png"><span>Quiet</span><img src="rill.png" width="1672" height="941" loading="lazy" alt="White Rill lettering on a blue coastal winch with orange cable."></a>
+    <a href="rill-field.jpg"><span>Field</span><img src="rill-field.jpg" width="1672" height="941" loading="lazy" alt="Sweeping blue bands on the case, a side diagram and a vertical load marking on the support."></a>
+  </div>
+</section>
+<section id="orra">
+  <div class="note"><h2><span>06</span>Orra</h2><p>The twin ovals reappear in relief and as fine red engraving.</p></div>
+  <div class="pair">
+    <a href="orra.png"><span>Quiet</span><img src="orra.png" width="1536" height="1024" loading="lazy" alt="Cream Orra case beside two sample vials, one holding a red fern."></a>
+    <a href="orra-field.jpg"><span>Field</span><img src="orra-field.jpg" width="1536" height="1024" loading="lazy" alt="Embossed paired ovals, cursive strokes and a finely printed fern around the paper seal."></a>
+  </div>
+</section>
+<section id="courier">
+  <div class="note"><h2><span>07</span>Courier</h2><p>A rosette opens across the thigh while small signs follow the straps.</p></div>
+  <div class="pair portrait">
+    <a href="courier.jpg"><span>Quiet</span><img src="courier.jpg" width="1024" height="1536" loading="lazy" alt="A courier on spring heels climbing a stair under the weight of a yellow pack."></a>
+    <a href="courier-field.jpg"><span>Field</span><img src="courier-field.jpg" width="1024" height="1536" loading="lazy" alt="White radial print across navy fabric, blue tape lettering and black pictograms on the pack."></a>
+  </div>
+</section>
+<section id="pollinator">
+  <div class="note"><h2><span>08</span>Pollinator</h2><p>Count the bars on the horn. Follow the print around its lip.</p></div>
+  <div class="pair">
+    <a href="pollinator.jpg"><span>Quiet</span><img src="pollinator.jpg" width="1536" height="1024" loading="lazy" alt="Red mechanical bell on four articulated legs with two white bars on its side."></a>
+    <a href="pollinator-field.jpg"><span>Field</span><img src="pollinator-field.jpg" width="1536" height="1024" loading="lazy" alt="Three staggered bars on the red horn, a ring of fine symbols and a rosette on the pipe."></a>
+  </div>
+</section>
+<section id="exchange">
+  <div class="note"><h2><span>09</span>Bay 3</h2><p>The courier’s rosette now spans the wall above the exit.</p></div>
+  <div class="pair">
+    <a href="exchange.jpg"><span>Quiet</span><img src="exchange.jpg" width="1670" height="941" loading="lazy" alt="A walkway past red flowers and amber filters leads to a yellow bay door marked 3."></a>
+    <a href="exchange-field.jpg"><span>Field</span><img src="exchange-field.jpg" width="1670" height="941" loading="lazy" alt="Petals on the filter and the far blue wall repeat at very different scales beside the number 3."></a>
+  </div>
+</section>
+</main>
+<footer><a href="#top">Back to top ↑</a><a href="tide.html">Nine original characters ↗</a></footer>
+<script>
+const main = document.querySelector('main')
+const nav = document.querySelector('nav')
+const menu = nav.querySelector('select')
+const studies = [...main.querySelectorAll('section')]
+const modes = nav.querySelectorAll('.modes button')
+studies.forEach(section => {
+  const title = section.querySelector('h2')
+  menu.add(new Option(title.firstChild.textContent + '  ' + title.lastChild.textContent, section.id))
+})
+nav.hidden = false
+
+function current() {
+  const edge = nav.getBoundingClientRect().bottom + 10
+  const i = studies.findIndex(section => section.getBoundingClientRect().bottom > edge)
+  return i === -1 ? studies.length - 1 : i
+}
+function jump(index) {
+  const study = studies[(index + studies.length) % studies.length]
+  location.hash = study.id
+  study.scrollIntoView()
+  menu.value = study.id
+}
+menu.onchange = () => jump(menu.selectedIndex)
+nav.querySelector('#prev').onclick = () => jump(current() - 1)
+nav.querySelector('#next').onclick = () => jump(current() + 1)
+window.addEventListener('scroll', () => {
+  if (document.activeElement !== menu) menu.selectedIndex = current()
+}, {passive:true})
+menu.onblur = () => { menu.selectedIndex = current() }
+modes.forEach(button => button.onclick = () => {
+  const subject = studies[current()]
+  const atTop = nav.getBoundingClientRect().top > 0
+  if (button.value) main.dataset.view = button.value
+  else delete main.dataset.view
+  modes.forEach(mode => mode.setAttribute('aria-pressed', mode === button))
+  if (!atTop) subject.scrollIntoView()
+})
+</script>
+</body>
+</html>

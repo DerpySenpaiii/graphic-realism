@@ -1,8 +1,14 @@
 # Squall 07
 
-[View the product image](recorder.png) or [see how it fits on a website](preview.html#web). The perforated mesh describes the purpose immediately. The plate, dial and wrist strap separate by material and color. The number gives the designer a recurring motif for the site and monitoring app.
+[View the quiet product image](recorder.png) or [see how it fits on a website](preview.html#web). The perforated mesh describes the purpose immediately. The plate, dial and wrist strap separate by material and color. The number gives the designer a recurring motif for the site and monitoring app.
 
-## Prompt used with built-in image generation
+## Field edition
+
+[Open the new image](recorder-field.jpg) · [Compare both](field.html#recorder) · [Edit prompt](field-prompts.md#recorder)
+
+Use the flags, rows of dots and tiny care symbols to frame the 07. The dial gets a finer interval than the grip. Inspect [the product page](preview.html#web) to see how another graphic can leave the casing and cross the page.
+
+## Quiet edition prompt for built-in image generation
 
 ```text
 Use case: product-mockup

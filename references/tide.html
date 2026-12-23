@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After the Tide · Graphic Realism</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --paper:#f6f5f0;
+  --ink:#101317;
+  --hot:#ff582b;
+  --pad:clamp(14px,3vw,48px);
+  --gutter:clamp(9px,1.3vw,22px);
+  --mono:ui-monospace,"Liberation Mono",monospace;
+  color:var(--ink);
+  background:var(--paper);
+  font:16px/1.35 "Helvetica Neue",Arial,sans-serif;
+  scroll-padding-top:82px;
+}
+body,h1,h2,p{margin:0}
+a,button{color:inherit;text-decoration:none}
+button{
+  font:700 14px/1 var(--mono);
+  background:none;
+  min-height:42px;
+  padding:0 clamp(10px,1.4vw,24px);
+  border:1px solid currentColor;
+  cursor:pointer;
+}
+button:hover{background:#e2e0d9}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+button[aria-pressed=true]::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--hot);margin-right:.48em}
+:focus-visible{outline:2px solid white;box-shadow:0 0 0 5px #003aea;position:relative;z-index:2}
+[hidden]{display:none!important}
+main{width:min(100%,1490px);padding:var(--pad);margin:auto}
+header,footer,.tools,.group,.caption,.pager,.title,.identity{display:flex;align-items:center}
+header,footer,.tools,.caption{justify-content:space-between}
+header{gap:16px;flex-wrap:wrap;margin-bottom:clamp(18px,2.4vw,38px)}
+.title{gap:clamp(9px,1.35vw,22px);font-size:clamp(32px,8.2vw,126px);line-height:.92}
+.title svg{width:1.04em;fill:var(--hot)}
+h1{font-size:inherit;letter-spacing:-.06em}
+header p{max-width:31ch;font-size:clamp(14px,1.2vw,18px);letter-spacing:-.018em}
+header strong{display:block;margin-bottom:2px}
+.tools{gap:8px;flex-wrap:wrap}
+main>.tools{position:sticky;top:0;background:var(--paper);border-top:2px solid;z-index:3;padding:10px 0}
+nav .group button{width:clamp(68px,10vw,106px);padding:0 3px}
+.group button+button{border-left:0}
+#small{display:flex;align-items:center;gap:8px}
+#small::before{display:none}
+#small svg{fill:currentColor;width:18px}
+#small[aria-pressed=true] svg{fill:var(--hot)}
+#sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(1.7 * var(--gutter)) var(--gutter);margin:auto}
+#sheet a{display:block;cursor:zoom-in}
+#sheet img{display:none;object-fit:contain;aspect-ratio:2/3;width:100%;background:#dfded8}
+#sheet img.face{aspect-ratio:3/2}
+#sheet[data-mode=final] .final,#sheet[data-mode=first] .first,#sheet[data-mode=face] .face{display:block}
+.caption{padding:10px 0 9px;border-bottom:1px solid;gap:6px;flex-wrap:wrap}
+.caption b{font-size:clamp(20px,2vw,32px);letter-spacing:-.055em;line-height:1}
+.caption small,.caption span,footer,.meter{font:600 13px/1.3 var(--mono)}
+.caption small{background:var(--ink);color:var(--paper);padding:3px 6px}
+.caption span{margin-left:auto}
+.caption svg{width:18px;height:18px;margin-left:4px}
+#sheet a:is(:hover,:focus-visible) .caption{box-shadow:0 3px 0 0 var(--hot)}
+#sheet a:is(:hover,:focus-visible) small{background:var(--hot);color:var(--ink)}
+#sheet.compact{gap:10px clamp(4px,.5vw,9px);grid-template-columns:repeat(9,minmax(0,1fr))}
+.compact .caption{justify-content:center;padding:6px 0}
+.compact .caption b{font-size:clamp(14px,1.4vw,20px)}
+.compact .caption :is(small,span,svg){display:none}
+footer{padding-top:18px;gap:8px;flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:3px}
+footer a:hover{color:#883200}
+#timing{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);align-items:center;margin-top:var(--pad);padding:var(--pad) 0;border-block:2px solid}
+#print{background:var(--ink);display:grid;width:min(100%,50vh);margin:auto}
+#print img{width:100%;height:auto;grid-area:1/1}
+#timing article{max-width:39ch}
+#timing p{margin-block:20px;text-wrap:pretty}
+#timing h2{font-size:clamp(36px,5.6vw,90px);line-height:.95}
+#timing .group button{padding:0 clamp(9px,1vw,18px)}
+#timing .files{display:flex;gap:14px;flex-wrap:wrap;font:600 13px/1.3 var(--mono);text-decoration:underline;text-underline-offset:3px}
+.to-print{display:inline-block;margin-top:7px;text-decoration:underline;text-underline-offset:3px}
+.to-print:hover,.files a:hover{color:#883200}
+@media(max-width:740px){
+  #timing{grid-template-columns:1fr}
+  #timing article{margin:auto;max-width:50ch}
+  #print{width:min(100%,39vh)}
+  #timing p{margin-block:12px}
+}
+body:has(dialog[open]){overflow:hidden}
+dialog{
+  border:none;
+  margin:0;
+  padding:clamp(12px,2vh,28px) var(--pad);
+  width:100%;
+  max-width:none;
+  height:100%;
+  max-height:none;
+  background:var(--paper);
+  color:var(--ink);
+}
+dialog[open]{display:grid;grid-template-rows:auto minmax(150px,1fr) auto;gap:12px}
+dialog .tools{border-bottom:1px solid;padding-bottom:12px;display:grid;grid-template-columns:1fr auto 1fr}
+#close{justify-self:start}
+.identity{gap:12px;justify-content:center}
+h2{font-size:clamp(24px,3vw,46px);letter-spacing:-.055em;line-height:1}
+#source{font-size:14px}
+.pager{justify-self:end;gap:6px}
+.pager button{font:22px/1 Arial,sans-serif;min-width:44px;padding:0 10px}
+.meter{margin-right:8px}
+#stage{min-height:0;display:flex;gap:var(--gutter);justify-content:center}
+#stage a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-width:0;cursor:zoom-in}
+#stage img{max-width:100%;max-height:calc(100% - 34px);object-fit:contain;min-height:0}
+#stage span{font:600 13px/1.3 var(--mono);text-decoration:underline;text-underline-offset:3px}
+#stage a:hover span{background:var(--hot)}
+dialog>.group{justify-content:center;border-top:1px solid;padding-top:12px}
+dialog>.group button{min-width:94px}
+@media(max-width:980px){
+  header p{max-width:65ch}
+  header strong{display:inline}
+  .caption span{order:4;flex-basis:100%}
+  .caption b{margin-right:auto}
+  .compact .caption b{margin:auto}
+  #sheet.compact{grid-template-columns:repeat(3,minmax(0,1fr));max-width:max(340px,51vh)}
+  #sheet.compact[data-mode=face]{max-width:max(340px,98vh)}
+  .identity{flex-direction:column;gap:4px}
+}
+@media(max-width:620px){
+  .title{font-size:11.5vw}
+  #sheet{grid-template-columns:1fr;row-gap:22px}
+  .caption span{order:0;flex-basis:auto}
+  .caption b{font-size:25px}
+  button{font-size:13px;padding:0 9px}
+  dialog>.group button{flex:1;min-width:0;padding:0 4px}
+  dialog .tools{grid-template-columns:auto 1fr;gap:12px}
+  .identity{grid-column:1/-1;grid-row:2;flex-direction:row;gap:8px;justify-content:space-between}
+  h2{font-size:29px}
+  #source{font-size:13px;text-align:right}
+  .meter{margin-right:2px}
+  #stage span{font-size:12px}
+  .compact .caption b{font-size:15px}
+  #sheet.compact .caption{padding:5px 0}
+}
+@media(max-width:385px){
+  #small svg{display:none}
+  #small[aria-pressed=true]{border-bottom:3px solid var(--hot)}
+  nav .group button{width:63px}
+}
+@media(max-height:500px){
+  dialog[open]{gap:6px;padding-block:6px}
+  dialog .tools{padding-bottom:6px}
+  dialog>.group{padding-top:6px}
+  .identity{flex-direction:row}
+  #source{display:none}
+  main>.tools{position:static}
+}
+@media(forced-colors:active){
+  button[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-4px}
+  :focus-visible{outline:3px solid Highlight}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="title">
+    <svg viewBox="0 0 100 80" aria-hidden="true">
+      <path d="M10 40a40 40 0 0 1 80 0H63a13 13 0 0 0-26 0ZM0 45h100v8H0zM10 58h80v6H10zM23 69h54v4H23zM37 78h26v2H37z"/>
+    </svg>
+    <h1>After the Tide</h1>
+  </div>
+  <p><strong>Nine workers on a vanished sea.</strong> Original characters inspired by the Runner shells in Bungie’s <i>Marathon</i>.<br><a class="to-print" href="#timing">Explore the print layers ↓</a></p>
+</header>
+<nav class="tools" aria-label="Gallery">
+  <div class="group" role="group" aria-label="Show all">
+    <button id="first" data-view="first" aria-pressed="false">First</button>
+    <button id="final" data-view="final" aria-pressed="true">Final</button>
+    <button id="faces" data-view="face" aria-pressed="false">Faces</button>
+  </div>
+  <button id="small" aria-pressed="false">
+    <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 0h5v5H0zM7 0h4v5H7zM13 0h5v5h-5zM0 7h5v4H0zM7 7h4v4H7zM13 7h5v4h-5zM0 13h5v5H0zM7 13h4v5H7zM13 13h5v5h-5z"/></svg>
+    Lineup
+  </button>
+</nav>
+<svg style="display:none" aria-hidden="true">
+  <symbol id="expand" viewBox="0 0 18 18"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 7V1H7M11 1H17V7M17 11V17H11M7 17H1V11"/></symbol>
+</svg>
+<div id="sheet" data-mode="final">
+  <a id="hush" href="tide/hush.jpg" aria-haspopup="dialog" aria-label="Inspect Hush, inspired by Assassin">
+    <img class="final" src="tide/hush.jpg" alt="Hush, full figure">
+    <img class="first" id="hush-first" src="tide/hush-first.jpg" alt="Hush, first render">
+    <img class="face" id="hush-face" src="tide/hush-face.jpg" alt="Hush, portrait">
+    <div class="caption" id="hush-pair"><small>01</small><b>Hush</b><span>Assassin</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="breaker" href="tide/breaker.jpg" aria-haspopup="dialog" aria-label="Inspect Breaker, inspired by Destroyer">
+    <img class="final" src="tide/breaker.jpg" alt="Breaker, full figure">
+    <img class="first" id="breaker-first" src="tide/breaker-first.jpg" alt="Breaker, first render">
+    <img class="face" id="breaker-face" src="tide/breaker-face.jpg" alt="Breaker, portrait">
+    <div class="caption" id="breaker-pair"><small>02</small><b>Breaker</b><span>Destroyer</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="parallax" href="tide/parallax.jpg" aria-haspopup="dialog" aria-label="Inspect Parallax, inspired by Recon">
+    <img class="final" src="tide/parallax.jpg" alt="Parallax, full figure">
+    <img class="first" id="parallax-first" src="tide/parallax-first.jpg" alt="Parallax, first render">
+    <img class="face" id="parallax-face" src="tide/parallax-face.jpg" alt="Parallax, portrait">
+    <div class="caption" id="parallax-pair"><small>03</small><b>Parallax</b><span>Recon</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="pip" href="tide/pip.jpg" aria-haspopup="dialog" aria-label="Inspect Pip, inspired by Rook">
+    <img class="final" src="tide/pip.jpg" alt="Pip, full figure">
+    <img class="first" id="pip-first" src="tide/pip-first.jpg" alt="Pip, first render">
+    <img class="face" id="pip-face" src="tide/pip-face.jpg" alt="Pip, portrait">
+    <div class="caption" id="pip-pair"><small>04</small><b>Pip</b><span>Rook</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="lure" href="tide/lure.jpg" aria-haspopup="dialog" aria-label="Inspect Lure, inspired by Thief">
+    <img class="final" src="tide/lure.jpg" alt="Lure, full figure">
+    <img class="first" id="lure-first" src="tide/lure-first.jpg" alt="Lure, first render">
+    <img class="face" id="lure-face" src="tide/lure-face.jpg" alt="Lure, portrait">
+    <div class="caption" id="lure-pair"><small>05</small><b>Lure</b><span>Thief</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="suture" href="tide/suture.jpg" aria-haspopup="dialog" aria-label="Inspect Suture, inspired by Triage">
+    <img class="final" src="tide/suture.jpg" alt="Suture, full figure">
+    <img class="first" id="suture-first" src="tide/suture-first.jpg" alt="Suture, first render">
+    <img class="face" id="suture-face" src="tide/suture-face.jpg" alt="Suture, portrait">
+    <div class="caption" id="suture-pair"><small>06</small><b>Suture</b><span>Triage</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="kick" href="tide/kick.jpg" aria-haspopup="dialog" aria-label="Inspect Kick, inspired by Vandal">
+    <img class="final" src="tide/kick.jpg" alt="Kick, full figure">
+    <img class="first" id="kick-first" src="tide/kick-first.jpg" alt="Kick, first render">
+    <img class="face" id="kick-face" src="tide/kick-face.jpg" alt="Kick, portrait">
+    <div class="caption" id="kick-pair"><small>07</small><b>Kick</b><span>Vandal</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="moor" href="tide/moor.jpg" aria-haspopup="dialog" aria-label="Inspect Moor, inspired by Sentinel">
+    <img class="final" src="tide/moor.jpg" alt="Moor, full figure">
+    <img class="first" id="moor-first" src="tide/moor-first.jpg" alt="Moor, first render">
+    <img class="face" id="moor-face" src="tide/moor-face.jpg" alt="Moor, portrait">
+    <div class="caption" id="moor-pair"><small>08</small><b>Moor</b><span>Sentinel</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+  <a id="shear" href="tide/shear.jpg" aria-haspopup="dialog" aria-label="Inspect Shear, inspired by Bishop">
+    <img class="final" src="tide/shear.jpg" alt="Shear, full figure">
+    <img class="first" id="shear-first" src="tide/shear-first.jpg" alt="Shear, first render">
+    <img class="face" id="shear-face" src="tide/shear-face.jpg" alt="Shear, portrait">
+    <div class="caption" id="shear-pair"><small>09</small><b>Shear</b><span>Bishop</span><svg aria-hidden="true"><use href="#expand"/></svg></div>
+  </a>
+</div>
+<section id="timing" aria-labelledby="turn-title">
+  <div id="print">
+    <img id="photo" width="1024" height="1536" src="tide/turn.jpg" alt="Kick skims a salt flat, one hand touching down. Burgundy tiles repeat from cheek to wrist.">
+    <img id="ink" width="1024" height="1536" src="../assets/tide.svg" alt="Orange timing symbols and lines of broken script cross the arm. A white marker picks out the glove.">
+  </div>
+  <article>
+    <h2 id="turn-title">Into the turn</h2>
+    <p>Follow the tiles on Kick’s cheek down to her glove. They bend with every fold. The timing marks cut straight across her body and the salt.</p>
+    <div class="group" role="group" aria-label="Print layers">
+      <button data-layer="photo" aria-pressed="false">Skater</button>
+      <button data-layer="both" aria-pressed="true">Full print</button>
+      <button data-layer="ink" aria-pressed="false">Marks</button>
+    </div>
+    <p id="legend" aria-live="polite">A white sight meets the planted hand. The nearest diamonds fall out of focus.</p>
+    <div class="files"><a href="tide/turn.jpg">Photo ↗</a><a href="tide/timed.jpg">Print ↗</a><a href="../assets/tide.svg">Editable SVG ↗</a></div>
+  </article>
+</section>
+<footer><a href="#final">All nine ↑</a><a href="field.html">Quiet / Field ↗</a><a href="exchange.html#eyes">Eye experiments ↗</a></footer>
+</main>
+<dialog aria-labelledby="name" aria-describedby="source">
+  <div class="tools">
+    <button id="close" autofocus>← All nine</button>
+    <div class="identity" aria-live="polite">
+      <h2 id="name"></h2>
+      <span id="source"></span>
+    </div>
+    <div class="pager">
+      <span class="meter"></span>
+      <button id="prev" aria-label="Previous character" aria-keyshortcuts="ArrowLeft">←</button>
+      <button id="next" aria-label="Next character" aria-keyshortcuts="ArrowRight">→</button>
+    </div>
+  </div>
+  <div id="stage">
+    <a target="_blank" rel="noopener"><img alt=""><span></span></a>
+    <a target="_blank" rel="noopener" hidden><img alt=""><span></span></a>
+  </div>
+  <div class="group" role="group" aria-label="Compare renders">
+    <button data-view="first">First</button>
+    <button data-view="final">Final</button>
+    <button data-view="pair">Pair</button>
+    <button data-view="face">Face</button>
+  </div>
+</dialog>
+<script>
+const find = s => document.querySelector(s)
+const sheet = find('#sheet')
+const cards = [...sheet.querySelectorAll('a')]
+const detail = find('dialog')
+const small = find('#small')
+const labels = {first:'First', final:'Final', face:'Face'}
+const legend = {
+  both:find('#legend').textContent,
+  photo:'Small signs turn with the chrome forearm. Bigger ones stretch over the jacket and trail into two ribbons.',
+  ink:'Look for the split diamond at three sizes. A short passage of invented lettering repeats upside down.'
+}
+const layers = [...document.querySelectorAll('#timing button')]
+layers.forEach(button => button.onclick = () => {
+  const layer = button.dataset.layer
+  for (const option of layers) option.setAttribute('aria-pressed', String(option === button))
+  find('#photo').hidden = layer === 'ink'
+  find('#ink').hidden = layer === 'photo'
+  find('#legend').textContent = legend[layer]
+})
+let current, view
+function setPressed(container, mode) {
+  container.querySelectorAll('[data-view]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.view === mode))
+  })
+}
+function showSheet(mode) {
+  sheet.dataset.mode = mode
+  setPressed(find('nav'), mode)
+  cards.forEach(card => {
+    card.href = card.querySelector('.'+mode).src
+  })
+}
+function showStudy(card, mode) {
+  current = card
+  view = mode
+  setPressed(detail, mode)
+  const name = card.querySelector('b').textContent
+  find('#name').textContent = name
+  find('#source').textContent = 'Inspired by ' + card.querySelector('span').textContent
+  find('.meter').textContent = card.querySelector('small').textContent + ' / 09'
+  const images = mode === 'pair' ? ['first', 'final'] : [mode]
+  find('#stage').querySelectorAll('a').forEach((link, index) => {
+    const key = images[index]
+    link.hidden = !key
+    if (!key) return
+    const source = card.querySelector('.'+key)
+    const image = link.querySelector('img')
+    link.href = image.src = source.src
+    image.alt = source.alt
+    link.querySelector('span').textContent = labels[key] + ' · Full size ↗'
+  })
+  if (!detail.open) detail.showModal()
+}
+function openStudy(card, mode, push = false) {
+  const id = mode === 'final' ? card.id : card.id + '-' + mode
+  if (push) history.pushState({fromGrid:true}, '', '#' + id)
+  else history.replaceState(history.state, '', '#' + id)
+  showStudy(card, mode)
+}
+function move(step) {
+  const index = (cards.indexOf(current) + step + cards.length) % cards.length
+  openStudy(cards[index], view)
+}
+function closeStudy() {
+  if (history.state?.fromGrid) history.back()
+  else {
+    history.replaceState(null, '', '#' + find('nav [aria-pressed=true]').id)
+    route()
+  }
+}
+function route() {
+  const [id, mode] = location.hash.slice(1).split('-')
+  const card = cards.find(c => c.id === id)
+  if (card) {
+    showStudy(card, ['face','first','pair'].includes(mode) ? mode : 'final')
+    return
+  }
+  showSheet(id === 'faces' ? 'face' : id === 'first' ? 'first' : 'final')
+  if (detail.open) {
+    detail.close()
+    current.focus({preventScroll:true})
+    current.scrollIntoView({block:'nearest'})
+  }
+}
+cards.forEach(card => card.onclick = event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  openStudy(card, sheet.dataset.mode, true)
+})
+find('nav .group').onclick = event => {
+  const button = event.target
+  if (!button.dataset.view) return
+  history.replaceState(null, '', '#' + button.id)
+  showSheet(button.dataset.view)
+}
+small.onclick = () => {
+  small.setAttribute('aria-pressed', String(sheet.classList.toggle('compact')))
+}
+detail.querySelector('.group').onclick = event => {
+  if (event.target.dataset.view) openStudy(current, event.target.dataset.view)
+}
+find('#prev').onclick = () => move(-1)
+find('#next').onclick = () => move(1)
+find('#close').onclick = closeStudy
+detail.oncancel = event => {
+  event.preventDefault()
+  closeStudy()
+}
+detail.onkeydown = event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return
+  if (event.key === 'ArrowLeft') move(-1)
+  if (event.key === 'ArrowRight') move(1)
+}
+window.addEventListener('hashchange', route)
+route()
+</script>
+</body>
+</html>

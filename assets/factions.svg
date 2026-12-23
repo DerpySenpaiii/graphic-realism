@@ -1,0 +1,446 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1890" viewBox="0 0 1680 1890">
+<title>Harbor exchange / partner screen and six sets of product markings</title>
+<desc>Six identities on a shared dark interface. Keel is selected, Orra has focus and Feno is under the pointer. The lower sheet shows each company's distinctive printed signs.</desc>
+<defs>
+<g id="rill">
+ <path fill="#FF631A" d="M0 0H17V17H0Z"/>
+ <path d="M0 22H16V72Q16 90 27 93H17Q0 93 0 73ZM21 22H37V72Q37 90 49 93H39Q21 93 21 73ZM42 22H59V68Q59 81 70 81H76V93H65Q42 93 42 73Z"/>
+ <path fill-rule="evenodd" d="M84 22H115Q134 22 134 41Q134 53 123 57L137 76H119L108 60H99V76H84ZM99 35V47H113Q119 47 119 41Q119 35 113 35ZM140 22H155V76H140ZM161 22H176V63H202V76H161ZM205 22H220V63H246V76H205Z"/>
+</g>
+<g id="vector">
+ <path d="M0 0H48V21H25V37L0 62ZM58 0H120V48H99V25H83ZM120 58V120H72V99H95V83ZM62 120H0V72H21V95H37Z"/>
+ <path fill="#FF8626" d="M28 67 67 28V51H92L53 90V67Z"/>
+</g>
+<g id="orra">
+ <path fill-rule="evenodd" d="M49 4C20 -16 -12 42 4 63Q22 86 49 60Q76 86 94 63C110 42 78 -16 49 4ZM49 4Q27 22 49 60Q71 22 49 4Z"/>
+ <path fill-rule="evenodd" d="M136 10C99 10 99 64 136 64C174 64 174 10 136 10ZM135 12C111 12 111 62 137 62C161 62 161 12 135 12Z"/>
+ <path id="letter-r" d="M166 63V61Q172 61 172 57V38Q172 33 166 33V31L178 28V36C184 25 194 26 194 31C194 36 190 36 187 33Q183 30 179 39V57Q179 61 186 61V63Z"/>
+ <use href="#letter-r" x="30"/>
+ <path fill-rule="evenodd" d="M226 39C227 23 252 25 252 38V54Q252 63 258 58L259 59Q252 69 246 58C232 73 215 58 230 48Q236 45 245 42V37C245 28 233 28 232 37Q232 43 226 39ZM245 44C224 50 235 68 245 55Z"/>
+</g>
+<g id="keel">
+ <path d="M0 0H148L124 20H24ZM0 12L70 48V80L25 57ZM148 12L78 48V80L123 57Z"/>
+ <path d="M2 97H8V109L18 97H26L14 111L26 126H18L8 114V126H2ZM45 97H65V102H51V109H62V114H51V121H65V126H45ZM86 97H106V102H92V109H103V114H92V121H106V126H86ZM128 97H134V121H148V126H128Z"/>
+</g>
+<g id="feno">
+ <path d="M12 86V46H2V31H12V24Q12 1 36 1H51V17H43Q31 17 31 27V31H48V46H31V86ZM112 86V29H130V36Q136 28 148 28Q166 28 166 48V86H147V53Q147 43 139 43Q131 43 131 53V86Z"/>
+ <path fill-rule="evenodd" d="M108 62H68Q71 78 89 68H107C100 97 48 94 48 58C48 17 112 18 108 62ZM68 51H89Q79 32 68 51ZM201 28C160 28 160 88 201 88C243 88 243 28 201 28ZM201 44C186 44 186 73 201 73C216 73 216 44 201 44Z"/>
+ <path d="M215 4H231V20H215Z" fill="#FF429B"/>
+</g>
+<g id="axle">
+ <path fill-rule="evenodd" d="M48 0H72V23L85 10H107V22L80 48H120V72H97L110 85V107H98L72 80V120H48V97L35 110H13V98L40 72H0V48H23L10 35V13H22L48 40ZM55 55H65V65H55Z"/>
+</g>
+<g id="cross"><path d="M-9 -1H-1V-9H1V-1H9V1H1V9H-1V1H-9Z"/></g>
+<g id="harbor"><path d="M0 0H15L27 12 39 0H54L27 27ZM0 21H13L27 35 41 21H54L27 48Z"/></g>
+<g id="cursor"><path fill="#fff" stroke="#11141a" stroke-width="2" d="M0 0 26 19 14 20 21 34 15 37 8 23 0 31Z"/></g>
+<path id="rill-1" fill-rule="evenodd" d="M0 4H10V25Q10 38 24 38H46V48H24Q0 48 0 25ZM16 4H26V21Q26 23 29 23H46V32H29Q16 32 16 21Z"/>
+<path id="rill-2" fill-rule="evenodd" d="M0 20H14V0H21V48H14V28H0ZM27 0H34V20H48V28H34V48H27Z"/>
+<path id="rill-3" fill-rule="evenodd" d="M0 21H8V41H40V21H48V48H0ZM10 15L24 0 38 15H29V34H19V15Z"/>
+<g id="rill-run">
+<use href="#rill-1" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#rill-2" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#rill-2" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#rill-1" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#rill-3" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#rill-2" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="vector-1" fill-rule="evenodd" d="M0 0H48L33 15H15V33L0 48ZM48 20V48H20Z"/>
+<path id="vector-2" fill-rule="evenodd" d="M0 0H15L33 18V0H48V48H33L15 30V48H0Z"/>
+<path id="vector-3" fill-rule="evenodd" d="M0 0H26L0 26ZM48 48H22L48 22ZM0 36 36 0H48V12L12 48H0Z"/>
+<g id="vector-run">
+<use href="#vector-2" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#vector-1" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#vector-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#vector-1" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#vector-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#vector-3" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="orra-1" fill-rule="evenodd" d="M23 46V23Q19 2 0 1Q0 22 21 24V46ZM25 46V17Q29 4 48 4Q46 18 28 19V46ZM27 37Q29 24 47 21Q46 36 27 39Z"/>
+<path id="orra-2" fill-rule="evenodd" d="M0 20Q0 0 20 0Q20 20 0 20ZM27 0Q48 0 48 20Q27 20 27 0ZM0 28Q20 28 20 48Q0 48 0 28ZM27 48Q27 28 48 28Q48 48 27 48ZM24 16Q12 24 24 32Q36 24 24 16Z"/>
+<path id="orra-3" fill-rule="evenodd" d="M24 0C11 12 -5 39 24 48C53 39 37 12 24 0ZM24 12C29 20 34 33 24 40Z"/>
+<g id="orra-run">
+<use href="#orra-1" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#orra-3" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#orra-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#orra-2" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#orra-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#orra-2" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="keel-1" fill-rule="evenodd" d="M0 0H48L37 9H11ZM0 14H48L37 23H11ZM0 28L24 36 48 28 38 42 24 48 10 42Z"/>
+<path id="keel-2" fill-rule="evenodd" d="M0 36L24 0V36ZM28 12L48 36H28ZM0 40H48L38 48H10Z"/>
+<path id="keel-3" fill-rule="evenodd" d="M15 0H33L29 8H19ZM19 12H29L34 29H14ZM0 32H48L40 40H8ZM7 44H41V48H7Z"/>
+<g id="keel-run">
+<use href="#keel-3" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#keel-2" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#keel-2" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#keel-1" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#keel-2" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#keel-1" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="feno-1" fill-rule="evenodd" d="M0 18H9V30H0ZM13 7H22V41H13ZM26 0H35V48H26ZM39 13H48V35H39Z"/>
+<path id="feno-2" fill-rule="evenodd" d="M0 24A24 24 0 1 0 48 24A24 24 0 1 0 0 24ZM12 24A12 12 0 1 0 36 24A12 12 0 1 0 12 24ZM20 20H28V28H20Z"/>
+<path id="feno-3" fill-rule="evenodd" d="M0 12Q0 0 12 0H38Q48 0 48 12V24Q48 36 38 36H24L12 48V36Q0 36 0 24ZM10 13V23H19V13ZM28 13V23H37V13Z"/>
+<g id="feno-run">
+<use href="#feno-2" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#feno-2" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#feno-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#feno-3" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#feno-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#feno-3" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="axle-1" fill-rule="evenodd" d="M0 14 14 0H34L48 14V34L34 48H14L0 34ZM14 14V34H34V14Z"/>
+<path id="axle-2" fill-rule="evenodd" d="M0 16H13V0H35V16H48V32H35V48H13V32H0ZM20 19V29H28V19Z"/>
+<path id="axle-3" fill-rule="evenodd" d="M0 12H10V0H16V12H22V0H28V12H34V0H40V12H48V36H40V48H34V36H28V48H22V36H16V48H10V36H0Z"/>
+<g id="axle-run">
+<use href="#axle-2" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#axle-1" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#axle-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#axle-2" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#axle-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#axle-1" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+</defs>
+<g id="menu" transform="translate(0 0)">
+<rect x="0" y="0" width="1680" height="945" fill="#101216"/>
+<use href="#harbor" transform="translate(48 43) scale(0.86)" fill="#D1FD44"/>
+<text x="111" y="77" font-family="Liberation Mono,monospace" font-size="24" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">HARBOR EXCHANGE</text>
+<text x="388" y="78" font-family="Liberation Mono,monospace" font-size="23" fill="#B9C1C3" font-weight="700" letter-spacing="0" text-anchor="start">/    CONTRACTS</text>
+<text x="1632" y="77" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="end">SOUTH QUAY    /    06 PARTNERS</text>
+<rect x="48" y="108" width="1584" height="1" fill="#73787B"/>
+<text x="46" y="195" font-family="Liberation Sans,sans-serif" font-size="77" fill="#F8F8F0" font-weight="700" letter-spacing="-4" text-anchor="start">Select a partner</text>
+<text x="1134" y="190" font-family="Liberation Mono,monospace" font-size="20" fill="#B9C1C3" font-weight="700" letter-spacing="0" text-anchor="end">STEP 01  /  02</text>
+<g id="card-rill" transform="translate(48 236)">
+<rect x="0" y="0" width="350" height="271" fill="#182442"/>
+<clipPath id="crop-rill"><rect x="0" y="0" width="350" height="271" fill="black"/>
+</clipPath>
+<g clip-path="url(#crop-rill)" opacity=".094"><use href="#rill-1" transform="translate(254 -58) scale(2.1)" fill="#88B5FF"/>
+<use href="#rill-2" transform="translate(292 -16) scale(2.1)" fill="#88B5FF"/>
+<use href="#rill-3" transform="translate(330 26) scale(2.1)" fill="#88B5FF"/>
+</g><text x="18" y="33" font-family="Liberation Mono,monospace" font-size="19" fill="#88B5FF" font-weight="700" letter-spacing="0" text-anchor="start">01</text>
+<rect x="55" y="20" width="1" height="13" fill="#88B5FF"/>
+<g fill="#88B5FF" color="#88B5FF"><use href="#rill-run" transform="translate(70 21) scale(0.78)"/>
+</g><use href="#rill" transform="translate(68 92) scale(0.87)" fill="#88B5FF"/>
+<rect x="18" y="214" width="314" height="1" fill="#88B5FF"/>
+<text x="18" y="252" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">RILL</text>
+<use href="#rill-1" transform="translate(247 233) scale(0.41)" fill="#88B5FF"/>
+<use href="#rill-2" transform="translate(280 233) scale(0.41)" fill="#88B5FF"/>
+<use href="#rill-3" transform="translate(313 233) scale(0.41)" fill="#88B5FF"/>
+</g>
+<g id="card-vector" transform="translate(418 236)">
+<rect x="0" y="0" width="350" height="271" fill="#272423"/>
+<clipPath id="crop-vector"><rect x="0" y="0" width="350" height="271" fill="black"/>
+</clipPath>
+<g clip-path="url(#crop-vector)" opacity=".094"><use href="#vector-2" transform="translate(254 -58) scale(2.1)" fill="#F6E82D"/>
+<use href="#vector-3" transform="translate(292 -16) scale(2.1)" fill="#F6E82D"/>
+<use href="#vector-1" transform="translate(330 26) scale(2.1)" fill="#F6E82D"/>
+</g><text x="18" y="33" font-family="Liberation Mono,monospace" font-size="19" fill="#F6E82D" font-weight="700" letter-spacing="0" text-anchor="start">02</text>
+<rect x="55" y="20" width="1" height="13" fill="#F6E82D"/>
+<g fill="#F6E82D" color="#F6E82D"><use href="#vector-run" transform="translate(70 21) scale(0.78)"/>
+</g><use href="#vector" transform="translate(118 75) scale(0.95)" fill="#F6E82D"/>
+<rect x="18" y="214" width="314" height="1" fill="#F6E82D"/>
+<text x="18" y="252" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">VECTOR GRID</text>
+<use href="#vector-1" transform="translate(247 233) scale(0.41)" fill="#F6E82D"/>
+<use href="#vector-2" transform="translate(280 233) scale(0.41)" fill="#F6E82D"/>
+<use href="#vector-3" transform="translate(313 233) scale(0.41)" fill="#F6E82D"/>
+</g>
+<g id="card-orra" transform="translate(788 236)">
+<rect x="0" y="0" width="350" height="271" fill="#331F23"/>
+<clipPath id="crop-orra"><rect x="0" y="0" width="350" height="271" fill="black"/>
+</clipPath>
+<g clip-path="url(#crop-orra)" opacity=".094"><use href="#orra-3" transform="translate(254 -58) scale(2.1)" fill="#FF8269"/>
+<use href="#orra-1" transform="translate(292 -16) scale(2.1)" fill="#FF8269"/>
+<use href="#orra-2" transform="translate(330 26) scale(2.1)" fill="#FF8269"/>
+</g><text x="18" y="33" font-family="Liberation Mono,monospace" font-size="19" fill="#FF8269" font-weight="700" letter-spacing="0" text-anchor="start">03</text>
+<rect x="55" y="20" width="1" height="13" fill="#FF8269"/>
+<g fill="#FF8269" color="#FF8269"><use href="#orra-run" transform="translate(70 21) scale(0.78)"/>
+</g><use href="#orra" transform="translate(64 100) scale(0.86)" fill="#FF8269"/>
+<rect x="18" y="214" width="314" height="1" fill="#FF8269"/>
+<text x="18" y="252" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">ORRA</text>
+<use href="#orra-1" transform="translate(247 233) scale(0.41)" fill="#FF8269"/>
+<use href="#orra-2" transform="translate(280 233) scale(0.41)" fill="#FF8269"/>
+<use href="#orra-3" transform="translate(313 233) scale(0.41)" fill="#FF8269"/>
+<path d="M-5 27V-5H27M323 -5H355V27M-5 244V276H27M323 276H355V244" stroke="white" fill="none" stroke-width="4"/></g>
+<g id="card-keel" transform="translate(48 527)">
+<rect x="0" y="0" width="350" height="271" fill="#103735"/>
+<clipPath id="crop-keel"><rect x="0" y="0" width="350" height="271" fill="black"/>
+</clipPath>
+<g clip-path="url(#crop-keel)" opacity=".094"><use href="#keel-1" transform="translate(254 -58) scale(2.1)" fill="#60F2D1"/>
+<use href="#keel-2" transform="translate(292 -16) scale(2.1)" fill="#60F2D1"/>
+<use href="#keel-3" transform="translate(330 26) scale(2.1)" fill="#60F2D1"/>
+</g><text x="18" y="33" font-family="Liberation Mono,monospace" font-size="19" fill="#60F2D1" font-weight="700" letter-spacing="0" text-anchor="start">04</text>
+<rect x="55" y="20" width="1" height="13" fill="#60F2D1"/>
+<g fill="#60F2D1" color="#60F2D1"><use href="#keel-run" transform="translate(70 21) scale(0.78)"/>
+</g><use href="#keel" transform="translate(111 78) scale(0.86)" fill="#60F2D1"/>
+<rect x="18" y="214" width="314" height="1" fill="#60F2D1"/>
+<text x="18" y="252" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">KEEL</text>
+<use href="#keel-1" transform="translate(247 233) scale(0.41)" fill="#60F2D1"/>
+<use href="#keel-2" transform="translate(280 233) scale(0.41)" fill="#60F2D1"/>
+<use href="#keel-3" transform="translate(313 233) scale(0.41)" fill="#60F2D1"/>
+<path d="M-3 -3H353V274H-3Z" fill="none" stroke="#D1FD44" stroke-width="5"/><rect x="301" y="0" width="49" height="44" fill="#D1FD44"/>
+<path d="M310 21 315 16 323 24 337 9 342 14 323 34Z" fill="#101216"/></g>
+<g id="card-feno" transform="translate(418 527)">
+<rect x="0" y="0" width="350" height="271" fill="#2C203F"/>
+<clipPath id="crop-feno"><rect x="0" y="0" width="350" height="271" fill="black"/>
+</clipPath>
+<g clip-path="url(#crop-feno)" opacity=".094"><use href="#feno-2" transform="translate(254 -58) scale(2.1)" fill="#C6A7FF"/>
+<use href="#feno-3" transform="translate(292 -16) scale(2.1)" fill="#C6A7FF"/>
+<use href="#feno-1" transform="translate(330 26) scale(2.1)" fill="#C6A7FF"/>
+</g><text x="18" y="33" font-family="Liberation Mono,monospace" font-size="19" fill="#C6A7FF" font-weight="700" letter-spacing="0" text-anchor="start">05</text>
+<rect x="55" y="20" width="1" height="13" fill="#C6A7FF"/>
+<g fill="#C6A7FF" color="#C6A7FF"><use href="#feno-run" transform="translate(70 21) scale(0.78)"/>
+</g><use href="#feno" transform="translate(74 94) scale(0.87)" fill="#C6A7FF"/>
+<rect x="18" y="214" width="314" height="1" fill="#C6A7FF"/>
+<text x="18" y="252" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">FENO</text>
+<use href="#feno-1" transform="translate(247 233) scale(0.41)" fill="#C6A7FF"/>
+<use href="#feno-2" transform="translate(280 233) scale(0.41)" fill="#C6A7FF"/>
+<use href="#feno-3" transform="translate(313 233) scale(0.41)" fill="#C6A7FF"/>
+<rect x="17" y="257" width="55" height="2" fill="white"/>
+<use href="#cursor" transform="translate(90 228) scale(1)"/>
+</g>
+<g id="card-axle" transform="translate(788 527)">
+<rect x="0" y="0" width="350" height="271" fill="#34211C"/>
+<clipPath id="crop-axle"><rect x="0" y="0" width="350" height="271" fill="black"/>
+</clipPath>
+<g clip-path="url(#crop-axle)" opacity=".094"><use href="#axle-3" transform="translate(254 -58) scale(2.1)" fill="#FF8248"/>
+<use href="#axle-1" transform="translate(292 -16) scale(2.1)" fill="#FF8248"/>
+<use href="#axle-2" transform="translate(330 26) scale(2.1)" fill="#FF8248"/>
+</g><text x="18" y="33" font-family="Liberation Mono,monospace" font-size="19" fill="#FF8248" font-weight="700" letter-spacing="0" text-anchor="start">06</text>
+<rect x="55" y="20" width="1" height="13" fill="#FF8248"/>
+<g fill="#FF8248" color="#FF8248"><use href="#axle-run" transform="translate(70 21) scale(0.78)"/>
+</g><use href="#axle" transform="translate(121 78) scale(0.9)" fill="#FF8248"/>
+<rect x="18" y="214" width="314" height="1" fill="#FF8248"/>
+<text x="18" y="252" font-family="Liberation Mono,monospace" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">AXLE</text>
+<use href="#axle-1" transform="translate(247 233) scale(0.41)" fill="#FF8248"/>
+<use href="#axle-2" transform="translate(280 233) scale(0.41)" fill="#FF8248"/>
+<use href="#axle-3" transform="translate(313 233) scale(0.41)" fill="#FF8248"/>
+</g>
+<g id="brief-keel" transform="translate(1178 149)">
+<rect x="0" y="0" width="454" height="649" fill="#68F2D2"/>
+<text x="24" y="36" font-family="Liberation Mono,monospace" font-size="19" fill="#062C30" font-weight="700" letter-spacing="0" text-anchor="start">04    KEEL</text>
+<text x="430" y="36" font-family="Liberation Mono,monospace" font-size="18" fill="#062C30" font-weight="700" letter-spacing="0" text-anchor="end">RECOVERY</text>
+<rect x="24" y="54" width="406" height="2" fill="#062C30"/>
+<text x="21" y="133" font-family="Liberation Sans,sans-serif" font-size="67" fill="#062C30" font-weight="700" letter-spacing="-3" text-anchor="start">Dry dock</text>
+<use href="#keel-1" transform="translate(378 83) scale(1.05)" fill="#062C30"/>
+<g fill="#062C30" color="#062C30"><use href="#keel-run" transform="translate(25 150) scale(1)"/>
+<use href="#keel-run" transform="translate(109 150) scale(1)"/>
+<use href="#keel-run" transform="translate(193 150) scale(1)"/>
+</g>
+<text x="430" y="164" font-family="Liberation Mono,monospace" font-size="18" fill="#062C30" font-weight="700" letter-spacing="0" text-anchor="end">K–044</text>
+<g fill="#F8FFD7"><circle cx="295" cy="292" r="99"/></g><path d="M0 356 44 322 98 344 168 310 258 370 318 354 387 305 454 331V441H0Z" fill="#3BC3AE"/><path d="M0 381 113 364 244 403 342 351 385 355 454 343V438H0Z" fill="#128F86"/><rect x="0" y="392" width="454" height="49" fill="#52DFBC"/>
+<path d="M0 418H84L123 411H179L188 418H326L372 409H454V444H0Z" fill="#062C30"/><path d="M0 206H73L354 269V276L0 225Z" fill="#062C30"/><g fill="none" stroke="#062C30" stroke-width="4"><path d="M26 208V190H71L308 260M18 224V420M58 224V420M18 401L58 361 18 321 58 281 18 241M58 401L18 361 58 321 18 281 58 241M0 395H116V404"/></g><rect x="8" y="245" width="65" height="21" fill="#062C30"/>
+<rect x="45" y="235" width="42" height="19" fill="#062C30"/>
+<rect x="64" y="239" width="16" height="10" fill="#68F2D2"/>
+<rect x="130" y="234" width="3" height="121" fill="#062C30"/>
+<rect x="145" y="236" width="3" height="120" fill="#062C30"/>
+<rect x="116" y="319" width="43" height="9" fill="#062C30"/>
+<rect x="125" y="328" width="26" height="10" fill="#062C30"/>
+<path d="M102 355H286L268 383H125Z" fill="#062C30"/><rect x="146" y="339" width="64" height="16" fill="#062C30"/>
+<rect x="182" y="305" width="5" height="39" fill="#062C30"/>
+<rect x="164" y="325" width="41" height="4" fill="#062C30"/>
+<path d="M143 379V416H134L126 416 138 379ZM252 379H257L269 416H252Z" fill="#062C30"/><rect x="167" y="344" width="12" height="7" fill="#68F2D2"/>
+<rect x="184" y="344" width="12" height="7" fill="#68F2D2"/>
+<use href="#keel" transform="translate(230 360) scale(0.11)" fill="#68F2D2"/>
+<rect x="332" y="267" width="3" height="73" fill="#062C30"/>
+<rect x="344" y="267" width="3" height="73" fill="#062C30"/>
+<path d="M316 328H362L349 345H329ZM331 346H348L363 370H316Z" fill="#062C30"/><rect x="315" y="370" width="49" height="8" fill="#FF531E"/>
+<rect x="324" y="365" width="31" height="4" fill="#68F2D2"/>
+<rect x="330" y="333" width="17" height="4" fill="#FF531E"/>
+<path d="M304 329V315H318M360 315H374V329M304 375V389H318M360 389H374V375" fill="none" stroke="#062C30" stroke-width="3"/><path d="M36 233H48V250H36ZM39 264H56V269H39Z" fill="#FF531E"/><rect x="23" y="405" width="105" height="4" fill="#20A492"/>
+<rect x="204" y="389" width="39" height="3" fill="#F8F8F0"/>
+<rect x="228" y="397" width="95" height="2" fill="#F8F8F0"/>
+<rect x="407" y="401" width="36" height="3" fill="#F8F8F0"/>
+<rect x="0" y="444" width="454" height="205" fill="#EAF5E8"/>
+<text x="22" y="487" font-family="Liberation Mono,monospace" font-size="19" fill="#101216" font-weight="700" letter-spacing="0" text-anchor="start">SOUTH QUAY   /   PIER 04</text>
+<text x="23" y="533" font-family="Liberation Sans,sans-serif" font-size="25" fill="#101216" font-weight="700" letter-spacing="-0.5" text-anchor="start">Recover the signal buoy</text>
+<text x="23" y="562" font-family="Liberation Sans,sans-serif" font-size="25" fill="#101216" font-weight="700" letter-spacing="-0.5" text-anchor="start">before the tide turns.</text>
+<rect x="24" y="587" width="406" height="1" fill="#062C30"/>
+<text x="23" y="627" font-family="Liberation Mono,monospace" font-size="20" fill="#062C30" font-weight="700" letter-spacing="0" text-anchor="start">PAYMENT</text>
+<text x="430" y="627" font-family="Liberation Mono,monospace" font-size="24" fill="#062C30" font-weight="700" letter-spacing="0" text-anchor="end">2 400 CR</text>
+</g>
+<rect x="48" y="836" width="1584" height="1" fill="#73787B"/>
+<rect x="48" y="867" width="61" height="37" fill="#45484B"/>
+<text x="58" y="893" font-family="Liberation Mono,monospace" font-size="21" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">ESC</text>
+<text x="127" y="894" font-family="Liberation Sans,sans-serif" font-size="22" fill="#F8F8F0" font-weight="700" letter-spacing="0" text-anchor="start">Back</text>
+<text x="1138" y="894" font-family="Liberation Mono,monospace" font-size="20" fill="#D1FD44" font-weight="700" letter-spacing="0" text-anchor="end">KEEL   /   SELECTED</text>
+<rect x="1178" y="855" width="454" height="60" fill="#D1FD44"/>
+<rect x="1193" y="867" width="88" height="36" fill="#101216"/>
+<text x="1206" y="893" font-family="Liberation Mono,monospace" font-size="20" fill="#D1FD44" font-weight="700" letter-spacing="0" text-anchor="start">ENTER</text>
+<text x="1300" y="894" font-family="Liberation Sans,sans-serif" font-size="25" fill="#101216" font-weight="700" letter-spacing="-0.5" text-anchor="start">View contract</text>
+<path d="M1573 882H1596L1585 871H1594L1609 885L1594 899H1585L1596 888H1573Z" fill="#101216"/></g>
+<g id="tags" transform="translate(0 945)">
+<rect x="0" y="0" width="1680" height="945" fill="#F3EFE0"/>
+<use href="#harbor" transform="translate(38 35) scale(0.76)" fill="#101216"/>
+<text x="94" y="63" font-family="Liberation Mono,monospace" font-size="23" fill="#101216" font-weight="700" letter-spacing="0" text-anchor="start">HARBOR EXCHANGE</text>
+<text x="387" y="63" font-family="Liberation Mono,monospace" font-size="23" fill="#101216" font-weight="700" letter-spacing="0" text-anchor="start">/    EQUIPMENT MARKS</text>
+<text x="1642" y="63" font-family="Liberation Mono,monospace" font-size="21" fill="#101216" font-weight="700" letter-spacing="0" text-anchor="end">SOUTH QUAY    /    06 PARTNERS</text>
+<rect x="38" y="92" width="1604" height="2" fill="#101216"/>
+<g id="rill-tag" transform="translate(38 122)">
+<rect x="0" y="0" width="524" height="373" fill="#1532C2"/>
+<clipPath id="window-rill"><rect x="0" y="0" width="524" height="373" fill="black"/>
+</clipPath>
+<g clip-path="url(#window-rill)" color="#FFFBE5" fill="#FFFBE5">
+<use href="#rill" transform="translate(22 21) scale(0.98)"/>
+<path d="M23 148H231V175H23Z" fill="#FF5C1F"/><text x="32" y="169" font-family="Liberation Mono,monospace" font-size="20" fill="#101216" font-weight="700" letter-spacing="0" text-anchor="start">07  /  LIFT CABLE</text>
+<path fill="none" stroke="#FFFBE5" stroke-width="18" d="M342 -10V160Q342 282 477 282H535"/><path fill="none" stroke="#FFFBE5" stroke-width="18" d="M372 -10V160Q372 252 477 252H535"/><path fill="none" stroke="#FFFBE5" stroke-width="18" d="M402 -10V160Q402 222 477 222H535"/><circle cx="494" cy="145" r="22"/><path d="M472 145A22 22 0 0 0 516 145Z" fill="#FF5C1F"/><g id="rill-band" transform="translate(24 198) scale(1)" fill="#FFFBE5" color="#FFFBE5">
+<use href="#rill-run" transform="translate(0 0) scale(1)"/>
+<use href="#rill-run" transform="translate(82 0) scale(1)"/>
+<use href="#rill-run" transform="translate(0 20) scale(0.62)"/>
+<use href="#rill-run" transform="translate(54 20) scale(0.62)"/>
+<use href="#rill-run" transform="translate(107 20) scale(0.62)"/>
+</g>
+<use href="#rill-1" transform="translate(26 258) scale(1.26)"/>
+<use href="#rill-2" transform="translate(100 258) scale(1.26)"/>
+<use href="#rill-3" transform="translate(174 258) scale(1.26)"/>
+<use href="#rill-3" transform="translate(366 308) scale(0.76)" fill="#FF5C1F"/>
+<use href="#rill-3" transform="translate(416 308) scale(0.76)" fill="#FF5C1F"/>
+<use href="#rill-3" transform="translate(466 308) scale(0.76)" fill="#FF5C1F"/>
+<rect x="22" y="336" width="300" height="2" fill="#FFFBE5"/>
+<rect x="22" y="341" width="146" height="6" fill="#FFFBE5"/>
+</g></g>
+<g id="vector-tag" transform="translate(578 122)">
+<rect x="0" y="0" width="524" height="373" fill="#211D20"/>
+<clipPath id="window-vector"><rect x="0" y="0" width="524" height="373" fill="black"/>
+</clipPath>
+<g clip-path="url(#window-vector)" color="#F5EB25" fill="#F5EB25">
+<use href="#vector" transform="translate(22 22) scale(1.18)"/>
+<text x="191" y="55" font-family="Liberation Mono,monospace" font-size="26" fill="#F5EB25" font-weight="700" letter-spacing="0" text-anchor="start">VECTOR GRID</text>
+<text x="191" y="87" font-family="Liberation Mono,monospace" font-size="20" fill="#F5EB25" font-weight="700" letter-spacing="0" text-anchor="start">RELAY UNIT   [ B ]</text>
+<g id="vector-band" transform="translate(193 113) scale(1)" fill="#F5EB25" color="#F5EB25">
+<use href="#vector-run" transform="translate(0 0) scale(1)"/>
+<use href="#vector-run" transform="translate(82 0) scale(1)"/>
+<use href="#vector-run" transform="translate(0 20) scale(0.62)"/>
+<use href="#vector-run" transform="translate(54 20) scale(0.62)"/>
+<use href="#vector-run" transform="translate(107 20) scale(0.62)"/>
+</g>
+<use href="#vector-1" transform="translate(385 101) scale(1.57)" fill="#F5EB25"/>
+<use href="#vector-1" transform="translate(429 145) scale(1.57)" fill="#F5EB25"/>
+<use href="#vector-1" transform="translate(473 189) scale(1.57)" fill="#F5EB25"/>
+<path d="M524 0H448L524 76Z" fill="#FF8626"/><use href="#vector-1" transform="translate(27 199) scale(0.95)"/>
+<use href="#vector-2" transform="translate(86 199) scale(0.95)"/>
+<use href="#vector-3" transform="translate(145 199) scale(0.95)"/>
+<path d="M260 196H288L270 247H242ZM297 196H309L291 247H279ZM316 196H328L310 247H298ZM335 196H347L329 247H317Z" fill="#FF8626"/><rect x="0" y="269" width="524" height="104" fill="#F5EB25"/>
+<text x="20" y="328" font-family="Liberation Sans,sans-serif" font-size="40" fill="#211D20" font-weight="700" letter-spacing="-2" text-anchor="start">REVERSE FEED</text>
+<rect x="23" y="341" width="276" height="4" fill="#211D20"/>
+<use href="#vector-3" transform="translate(449 294) scale(1.14)" fill="#211D20"/>
+<use href="#vector-3" transform="translate(383 294) scale(1.14)" fill="#211D20"/>
+</g></g>
+<g id="orra-tag" transform="translate(1118 122)">
+<rect x="0" y="0" width="524" height="373" fill="#FAF3DD"/>
+<clipPath id="window-orra"><rect x="0" y="0" width="524" height="373" fill="black"/>
+</clipPath>
+<g clip-path="url(#window-orra)" color="#7B131B" fill="#7B131B">
+<use href="#orra" transform="translate(25 24) scale(0.82)"/>
+<text x="26" y="158" font-family="Liberation Serif,serif" font-size="51" fill="#7B131B" font-weight="400" letter-spacing="-1" text-anchor="start">Seed pair</text>
+<text x="29" y="205" font-family="Liberation Serif,serif" font-size="20" fill="#7B131B" font-weight="400" letter-spacing="1.5" text-anchor="start">Keep paired</text>
+<g id="orra-band" transform="translate(31 234) scale(0.88)" fill="#E32110" color="#E32110">
+<use href="#orra-run" transform="translate(0 0) scale(1)"/>
+<use href="#orra-run" transform="translate(82 0) scale(1)"/>
+<use href="#orra-run" transform="translate(0 20) scale(0.62)"/>
+<use href="#orra-run" transform="translate(54 20) scale(0.62)"/>
+<use href="#orra-run" transform="translate(107 20) scale(0.62)"/>
+</g>
+<g fill="#E32110" transform="translate(392 140) scale(4.99) translate(-24 -24)"><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(0.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(36.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(72.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(108.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(144.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(180.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(216.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(252.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(288.0 24 24)"/><path d="M24 24C15 9 23 0 24 0Q30 9 24 24Z" transform="rotate(324.0 24 24)"/></g><g transform="translate(392 140) scale(3.2) translate(-24 -24)"><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(0.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(36.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(72.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(108.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(144.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(180.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(216.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(252.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(288.0 24 24)"/><path d="M24 24C17 10 21 0 24 0Q29 9 24 24Z" transform="rotate(324.0 24 24)"/></g><use href="#orra-1" transform="translate(360 108) scale(1.33)" fill="#FAF3DD"/>
+<rect x="27" y="293" width="468" height="1" fill="#7B131B"/>
+<rect x="27" y="298" width="468" height="1" fill="#7B131B"/>
+<use href="#orra-1" transform="translate(29 314) scale(0.8)"/>
+<use href="#orra-2" transform="translate(81 314) scale(0.8)"/>
+<use href="#orra-3" transform="translate(133 314) scale(0.8)"/>
+<text x="495" y="339" font-family="Liberation Serif,serif" font-size="17" fill="#7B131B" font-weight="400" letter-spacing="0.5" text-anchor="end">FOLIO   IV     /     2 OF 2</text>
+</g></g>
+<g id="keel-tag" transform="translate(38 512)">
+<rect x="0" y="0" width="524" height="373" fill="#65F0CB"/>
+<clipPath id="window-keel"><rect x="0" y="0" width="524" height="373" fill="black"/>
+</clipPath>
+<g clip-path="url(#window-keel)" color="#042E24" fill="#042E24">
+<use href="#keel" transform="translate(25 24) scale(0.98)"/>
+<use href="#keel-1" transform="translate(218 22) scale(0.86)"/>
+<use href="#keel-1" transform="translate(265 22) scale(0.86)"/>
+<use href="#keel-1" transform="translate(312 22) scale(0.86)"/>
+<use href="#keel-1" transform="translate(359 22) scale(0.86)"/>
+<use href="#keel-1" transform="translate(406 22) scale(0.86)"/>
+<use href="#keel-1" transform="translate(453 22) scale(0.86)"/>
+<use href="#keel-1" transform="translate(500 22) scale(0.86)"/>
+<rect x="218" y="74" width="306" height="4" fill="#042E24"/>
+<text x="218" y="112" font-family="Liberation Mono,monospace" font-size="24" fill="#042E24" font-weight="700" letter-spacing="0" text-anchor="start">HULL PLATE</text>
+<text x="218" y="145" font-family="Liberation Mono,monospace" font-size="24" fill="#042E24" font-weight="700" letter-spacing="0" text-anchor="start">K–044</text>
+<g id="keel-band" transform="translate(23 190) scale(1)" fill="#042E24" color="#042E24">
+<use href="#keel-run" transform="translate(0 0) scale(1)"/>
+<use href="#keel-run" transform="translate(82 0) scale(1)"/>
+<use href="#keel-run" transform="translate(0 20) scale(0.62)"/>
+<use href="#keel-run" transform="translate(54 20) scale(0.62)"/>
+<use href="#keel-run" transform="translate(107 20) scale(0.62)"/>
+</g>
+<rect x="0" y="248" width="524" height="125" fill="#042E24"/>
+<use href="#keel-2" transform="translate(220 172) scale(3.8)" fill="#042E24"/>
+<g clip-path="url(#keel-shape)"><clipPath id="keel-shape"><rect x="0" y="248" width="524" height="125" fill="white"/>
+</clipPath><use href="#keel-2" transform="translate(220 172) scale(3.8)" fill="#65F0CB"/>
+</g><use href="#keel-3" transform="translate(430 279) scale(1.23)" fill="#65F0CB"/>
+<use href="#keel-2" transform="translate(24 276) scale(1.4)" fill="#65F0CB"/>
+<text x="111" y="304" font-family="Liberation Mono,monospace" font-size="18" fill="#65F0CB" font-weight="700" letter-spacing="0" text-anchor="start">PORT</text>
+<text x="111" y="329" font-family="Liberation Mono,monospace" font-size="18" fill="#65F0CB" font-weight="700" letter-spacing="0" text-anchor="start">SIDE</text>
+</g></g>
+<g id="feno-tag" transform="translate(578 512)">
+<rect x="0" y="0" width="524" height="373" fill="#E6D9FF"/>
+<clipPath id="window-feno"><rect x="0" y="0" width="524" height="373" fill="black"/>
+</clipPath>
+<g clip-path="url(#window-feno)" color="#5115CC" fill="#5115CC">
+<use href="#feno" transform="translate(20 24) scale(1.12)"/>
+<text x="26" y="167" font-family="Liberation Sans,sans-serif" font-size="23" fill="#5115CC" font-weight="700" letter-spacing="0" text-anchor="start">voice coil</text>
+<rect x="26" y="188" width="198" height="1" fill="#5115CC"/>
+<g id="feno-band" transform="translate(25 211) scale(1.15)" fill="#5115CC" color="#5115CC">
+<use href="#feno-run" transform="translate(0 0) scale(1)"/>
+<use href="#feno-run" transform="translate(82 0) scale(1)"/>
+<use href="#feno-run" transform="translate(0 20) scale(0.62)"/>
+<use href="#feno-run" transform="translate(54 20) scale(0.62)"/>
+<use href="#feno-run" transform="translate(107 20) scale(0.62)"/>
+</g>
+<use href="#feno-1" transform="translate(25 287) scale(1.13)"/>
+<use href="#feno-2" transform="translate(97 287) scale(1.13)"/>
+<use href="#feno-3" transform="translate(169 287) scale(1.13)"/>
+<circle cx="439" cy="176" r="46" fill="none" stroke="#5115CC" stroke-width="4"/><circle cx="439" cy="176" r="63" fill="none" stroke="#5115CC" stroke-width="5"/><circle cx="439" cy="176" r="80" fill="none" stroke="#5115CC" stroke-width="6"/><circle cx="439" cy="176" r="97" fill="none" stroke="#5115CC" stroke-width="7"/><circle cx="439" cy="176" r="114" fill="none" stroke="#5115CC" stroke-width="8"/><circle cx="439" cy="176" r="131" fill="none" stroke="#5115CC" stroke-width="9"/><circle cx="439" cy="176" r="148" fill="none" stroke="#5115CC" stroke-width="10"/><rect x="414" y="151" width="50" height="50" fill="#FC2685"/>
+<rect x="292" y="278" width="232" height="95" fill="#FC2685"/>
+<text x="316" y="332" font-family="Liberation Sans,sans-serif" font-size="26" fill="#101216" font-weight="700" letter-spacing="-0.5" text-anchor="start">sound check</text>
+</g></g>
+<g id="axle-tag" transform="translate(1118 512)">
+<rect x="0" y="0" width="524" height="373" fill="#F8642B"/>
+<clipPath id="window-axle"><rect x="0" y="0" width="524" height="373" fill="black"/>
+</clipPath>
+<g clip-path="url(#window-axle)" color="#231319" fill="#231319">
+<use href="#axle" transform="translate(18 25) scale(0.92)"/>
+<text x="160" y="78" font-family="Liberation Sans,sans-serif" font-size="52" fill="#231319" font-weight="700" letter-spacing="-3" text-anchor="start">AXLE</text>
+<text x="162" y="122" font-family="Liberation Mono,monospace" font-size="22" fill="#231319" font-weight="700" letter-spacing="0" text-anchor="start">DRIVE PIN</text>
+<g transform="translate(519 364) scale(11.4) translate(-24 -24)"><path d="M23 0H25V5H23Z" transform="rotate(0.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(10.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(20.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(30.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(40.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(50.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(60.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(70.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(80.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(90.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(100.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(110.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(120.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(130.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(140.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(150.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(160.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(170.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(180.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(190.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(200.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(210.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(220.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(230.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(240.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(250.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(260.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(270.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(280.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(290.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(300.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(310.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(320.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(330.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(340.0 24 24)"/><path d="M23 0H25V5H23Z" transform="rotate(350.0 24 24)"/></g><g transform="translate(519 364) scale(8.1) translate(-24 -24)"><path d="M23 0H25V10H23Z" transform="rotate(0.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(20.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(40.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(60.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(80.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(100.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(120.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(140.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(160.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(180.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(200.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(220.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(240.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(260.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(280.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(300.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(320.0 24 24)"/><path d="M23 0H25V10H23Z" transform="rotate(340.0 24 24)"/></g><use href="#axle" transform="translate(444 289) scale(1.25)"/>
+<g id="axle-band" transform="translate(24 160) scale(1.04)" fill="#231319" color="#231319">
+<use href="#axle-run" transform="translate(0 0) scale(1)"/>
+<use href="#axle-run" transform="translate(82 0) scale(1)"/>
+<use href="#axle-run" transform="translate(0 20) scale(0.62)"/>
+<use href="#axle-run" transform="translate(54 20) scale(0.62)"/>
+<use href="#axle-run" transform="translate(107 20) scale(0.62)"/>
+</g>
+<use href="#axle-1" transform="translate(24 228) scale(1.12)"/>
+<use href="#axle-2" transform="translate(92 228) scale(1.12)"/>
+<use href="#axle-3" transform="translate(160 228) scale(1.12)"/>
+<rect x="23" y="303" width="197" height="47" fill="#231319"/>
+<text x="120" y="334" font-family="Liberation Mono,monospace" font-size="22" fill="#F8642B" font-weight="700" letter-spacing="0" text-anchor="middle">SET TO ZERO</text>
+</g></g>
+<rect x="38" y="910" width="1604" height="2" fill="#101216"/>
+</g>
+</svg>

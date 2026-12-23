@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1512" height="510" viewBox="0 0 1512 510" role="img" aria-labelledby="title description">
+<title id="title">Span Nine</title>
+<desc id="description">Section through an ash canyon at noon, during an eclipse and in a dust surge. A worker crosses on a low bridge, follows lamps to a hatch as the sky darkens or rides a cable car above a retracted crossing.</desc>
+<defs>
+  <clipPath id="frame"><path d="M0 0h496v424H0z"/></clipPath>
+  <linearGradient id="noon" x2="0" y2="1"><stop stop-color="#90b5bc"/><stop offset=".7" stop-color="#f8eaca"/></linearGradient>
+  <linearGradient id="night" x2="0" y2="1"><stop stop-color="#101634"/><stop offset=".7" stop-color="#534e92"/></linearGradient>
+  <linearGradient id="dust" x2=".2" y2="1"><stop stop-color="#c95443"/><stop offset=".7" stop-color="#f9aa76"/></linearGradient>
+  <path id="ridge" d="M0 155L52 126l41 2 32 23 14 1 4 5 19 1 3 19 16 6 6 12 33 4 6 3 36-9 10-19 9 2 3-10 26 1 8-7 14-1 8-24 13-7 7-14 3-1 3 18 2-1 4-24 15-3 10-11h99v330H0Z"/>
+  <path id="near" d="M0 189l101 12 13 3 2 22 34 4 14 23 6-7 18 6 15-6 8 8 28 1 2-12 15 1 1-27 4 7 3-24 6 3 4 27 31-4 18-22 31-19 34-7 47 6h61v249H0Z"/>
+  <path id="edge" d="M0 316l114-8 9 15 21 5 2 24 11 8 3 19 18 13 5 38H0ZM496 288h-85l-35 47-49 14-5 17-12 3-2 12-15 24-4 30h207z"/>
+  <g id="cable">
+    <path d="M-10 42H63Q273 77 512 42" stroke-width="2.5" fill="none" stroke="currentColor"/>
+    <path d="M-10 31H65Q273 64 512 31 M92 29 Q105 95 84 127" stroke-width="1" fill="none" stroke="currentColor"/>
+  </g>
+  <pattern id="notches" width="7" height="9" patternUnits="userSpaceOnUse"><path d="M0 0h4v7H0z" fill="#060911"/></pattern>
+  <pattern id="vents" width="4" height="3" patternUnits="userSpaceOnUse"><path d="M0 0h4v1H0z" fill="#050810"/></pattern>
+  <pattern id="dustfall" width="81" height="49" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)">
+    <path d="M4 10h13m23 7h3m12 13h8m-43-4h3m8 17h17" stroke="#ffe1a0" stroke-width=".8" opacity=".8"/>
+    <path d="M0 5h4m18 13h4m24 13h2m-43 9h6m54-25h9" stroke="#680b20" opacity=".39"/>
+  </pattern>
+  <radialGradient id="luma"><stop stop-color="#ff9e50" stop-opacity=".5"/><stop offset="1" stop-color="#ff842a" stop-opacity="0"/></radialGradient>
+  <g id="tower">
+    <path d="M0 0h56l49 28v49l-20 20-7 144-24 62H0Z"/>
+    <path d="M0 80h71v185H0z" fill="#060d17" opacity=".66"/>
+    <path d="M0 74h71v91H0zM0 126h114v18H0ZM22 259l58 57H56l-56-57Z"/>
+    <path d="M88 52v34l-19 24M72 87v174M98 142v123L71 305" fill="none" stroke="currentColor" stroke-width="3"/>
+    <path d="M0 305h95l-2 8-93 30z"/>
+    <path d="M380 0v65h29v62h-40v67h22v127h105V0Z"/>
+    <path d="M330 129h86v88h-53l-22-20v-54h-11z"/>
+    <path d="M369 217h127v104H369Z" fill="#060d17" opacity=".61"/>
+    <path d="M333 304h163v21H333Z"/>
+    <path d="M354 41h142v21H354ZM427 96h69v58h-69z" fill="#060d17" opacity=".8"/>
+  </g>
+  <g id="paint">
+    <path d="M0 0h45l57 33v39H0ZM385 0h111v36H385ZM347 161h149v53H365l-18-18zM64 160h23v76H64z"/>
+    <path d="M432 26h45v4h-45z M45 29h14v2H45Z" fill="#08111d"/>
+    <path d="M351 166h19v4h-19zM368 258h56v46h-56ZM409 85h34v42h-34ZM18 90h33v39H18Z" fill="#051224"/>
+    <path d="M27 5V71M60 17V71M346 186H407M405 160v54M422 0v34M427 0v34" stroke="#061021" opacity=".5" stroke-width=".8" fill="none"/>
+    <path d="M0 37h27v32H0zM64 161h22v36H64zM463 107h33v33h-33z" fill="url(#vents)"/>
+    <path d="M350 178h39v6h-39zM434 8h43v9h-43zM358 52h24v10h-24z" fill="url(#notches)"/>
+    <path d="M32 36h17l8 13h-8l-1-3h-7l-1 3h-8l7-10h-7ZM71 65h24V48H83v2h4V57H71Z" fill="#111729"/>
+    <path d="M58 107h4V76h7v36H58zM10 252h55v4H10zM379 140h72v8h-72zM421 79h18v4h-18Z"/>
+    <path d="M13 120v-20h-.9v20h1Z" fill="#0b1017"/>
+    <path d="M46 239h8v-56h-8zM420 218h27v18h-27z" fill="#101426"/>
+    <path d="M367 144h28v-3h-28ZM389 239h14v2h-14zM91 165h7v44h-7z"/>
+    <path d="M13 259v6h61v-6ZM8 140h91v2H8ZM353 132h22v3h-22z" fill="#070e19"/>
+    <path d="M90 73c13 24-30 36-8 55M96 48l-4 33-15 17-3 30M79 211c7 22-18 25-16 39M361 140v18M389 60v59h11v9M391 61v54h10v13M379 212v28q0 11 11 11h20q20 0 20 24v29M458 80v38l-8 9v20" stroke="#0a1120" stroke-width="1.5" fill="none"/>
+    <path d="M379 56v70M383 56v70M387 56v70M103 115v11m0-6H82M334 120h51v9h-51zM333 305v-10h34v9m-19-9v8m-7-8v8m14-8v8" stroke="#0b1224" stroke-width="1.2" fill="none"/>
+    <path d="M393 222h22v7h-22zM448 292h16v6h-16zM22 86h26v2H22Z" opacity=".66"/>
+    <text x="426" y="207" font-family="Liberation Sans, Arial, sans-serif" font-weight="700" font-size="54" letter-spacing="-2" fill="#051224">09</text>
+  </g>
+  <g id="bridge">
+    <path d="M44 305h322v8H44zM109 311h12l-18 25h-12zM334 311h14l10 39h-14z"/>
+    <path d="M152 313Q235 348 305 313M264 313Q294 329 322 313" fill="none" stroke="#131529" stroke-width="1.5"/>
+  </g>
+  <radialGradient id="eclipse"><stop stop-color="#9f81fa"/><stop offset="1" stop-color="#8576fa" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wash" x1="1" x2="0"><stop stop-color="#ffe3a1"/><stop offset="1" stop-color="#ff7535" stop-opacity="0"/></linearGradient>
+  <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#ffd78c" stop-opacity="0"/><stop offset="1" stop-color="#ffb170"/></linearGradient>
+  <linearGradient id="surge" x2="0" y2="1"><stop stop-color="#ffe7ce" stop-opacity="0"/><stop offset=".76" stop-color="#ffe7ce"/><stop offset="1" stop-color="#faa276"/></linearGradient>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#fbddaf" stop-opacity="0"/><stop offset="1" stop-color="#ffdfae"/></linearGradient>
+  <g id="person">
+    <circle cx="0" cy="-22" r="3.3"/>
+    <path d="M-4-18l7-1 2 6-4 4 4 4 1 5H3L1-5l-3-2-5 7h-4l5-8z"/>
+    <path d="M-5-17h-2v7h2M3-17l2 5 5-1" fill="none" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <g id="cab">
+    <path d="M-23-4h46v10h-9l-3 15 13 3h4v11h-56V24h5l12-3-3-15h-9Z"/>
+    <rect x="-32" y="23" width="64" height="53" rx="8"/>
+    <path d="M-26 30h52v29h-52Z" fill="#0b101e"/>
+    <path d="M-24 34h12v19h-12ZM-9 34h6v19h-6ZM5 34h18v19H5z" fill="currentColor"/>
+    <path d="M-28 60h56v2h-56zM-28 66h10v2h-10zM15 66h10v2H15z" fill="currentColor"/>
+    <path d="M-9 73h19v6H-9zM-6 28H4v38H-6Z" fill="#121324"/>
+    <path d="M-27 4h13M10 4h17M4 28h20" stroke="#11142b" stroke-width="2"/>
+    <circle cx="-16" r="4" fill="currentColor"/><circle cx="16" r="4" fill="currentColor"/>
+  </g>
+</defs>
+<path fill="#f3f1e8" d="M0 0h1512v510H0z"/>
+<g clip-path="url(#frame)">
+  <path fill="url(#noon)" d="M0 0h496v424H0z"/>
+  <circle cx="259" cy="129" r="28" opacity=".9" fill="#fff9cd"/>
+  <use xlink:href="#ridge" fill="#bea385"/>
+  <use xlink:href="#near" fill="#8a6e57"/>
+  <path d="M0 174h496v250H0z" fill="url(#mist)"/>
+  <use xlink:href="#edge" fill="#282c33"/>
+  <use xlink:href="#cable" color="#0e162a"/>
+  <use xlink:href="#tower" fill="#202c42" color="#163047"/>
+  <use xlink:href="#paint" fill="#406eff"/>
+  <use xlink:href="#bridge" fill="#0a1123"/>
+  <path d="M47 307H339" stroke="#f8ce35" stroke-width="5"/>
+  <use xlink:href="#person" x="200" y="305" fill="#061023" color="#061023"/>
+  <use xlink:href="#cab" x="136" y="52" fill="#163048" color="#63728b"/>
+</g>
+<g transform="translate(508 0)" clip-path="url(#frame)">
+  <path fill="url(#night)" d="M0 0h496v424H0z"/>
+  <circle cx="259" cy="127" r="77" opacity=".69" fill="url(#eclipse)"/>
+  <circle cx="259" cy="129" r="28" fill="#b3a5fe"/>
+  <circle cx="259" cy="126" r="30" fill="#201e48"/>
+  <use xlink:href="#ridge" fill="#2a2a57"/>
+  <use xlink:href="#near" fill="#1e2141"/>
+  <use xlink:href="#edge" fill="#111126"/>
+  <use xlink:href="#cable" color="#0a0c1a"/>
+  <use xlink:href="#tower" fill="#070e19" color="#0c101c"/>
+  <use xlink:href="#paint" fill="#0f234e"/>
+  <path d="M290 180h195v200H290z" fill="url(#luma)"/>
+  <path d="M367 256h58v48h-58Z" fill="#ff7535"/>
+  <path d="M379 261h41v43h-41Z" fill="#fff3bc"/>
+  <path d="M131 304l248-43v43z" fill="url(#wash)"/>
+  <path d="M379 223h33v7h-33Z" fill="url(#lime)" opacity=".34"/>
+  <use xlink:href="#bridge" fill="#0a101f"/>
+  <path d="M47 307H339" stroke="#fc8851" stroke-width="3" stroke-dasharray="6 17"/>
+  <use xlink:href="#person" x="312" y="305" fill="#06091b" color="#06091b"/>
+  <use xlink:href="#cab" x="136" y="52" fill="#0c0f23" color="#242746"/>
+</g>
+<g transform="translate(1016 0)" clip-path="url(#frame)">
+  <path fill="url(#dust)" d="M0 0h496v424H0z"/>
+  <use xlink:href="#ridge" fill="#c96546"/>
+  <use xlink:href="#near" fill="#a5433c"/>
+  <use xlink:href="#edge" fill="#602134"/>
+  <use xlink:href="#cable" color="#31142c"/>
+  <use xlink:href="#tower" fill="#2a162b" color="#602134"/>
+  <use xlink:href="#paint" fill="#2c286e"/>
+  <use xlink:href="#cab" x="248" y="59" fill="#311324" color="#ffdc53"/>
+  <g fill="#081120">
+    <circle cx="262" cy="97" r="2.7"/>
+    <path d="M259 99h6v10l1 5h-3l-1-5-1 5h-3zM265 101l3-6h1l-2 10h-3z"/>
+  </g>
+  <path d="M25 92h22v36H25ZM409 91h28v37h-28z" fill="#ffdd58"/>
+  <path d="M27 92v36M35 92v36M428 92v36" stroke="#3b122c" stroke-width="4"/>
+  <path d="M0 164h496v269H0Z" fill="url(#surge)"/>
+  <path d="M0 327l496-111v9l-496 145Z" fill="#fff3dc" opacity=".32"/>
+  <path d="M0 382l496-102v71L0 418Z" fill="#cc3935" opacity=".18"/>
+  <path d="M0 350l496-118M0 324l496-110M0 314l496-118" stroke="#fff3dc" opacity=".58"/>
+  <path d="M0 0h496v424H0Z" fill="url(#dustfall)" opacity=".68"/>
+</g>
+<g font-family="Liberation Mono, monospace" font-size="14" font-weight="700" fill="#101426">
+  <text x="12" y="451">A1   /   NOON</text>
+  <text x="520" y="451">A2   /   ECLIPSE</text>
+  <text x="1028" y="451">A3   /   DUST FRONT</text>
+</g>
+<g font-family="Liberation Sans, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1" fill="#101426">
+  <text x="10" y="490">Walk the span</text>
+  <text x="518" y="490">Find the hatch</text>
+  <text x="1026" y="490">Ride above the surge</text>
+</g>
+</svg>

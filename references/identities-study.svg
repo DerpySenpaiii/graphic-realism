@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="960" viewBox="0 0 1600 960">
+  <title>Recess. A day away in 90 seconds.</title>
+  <desc>A scent patch campaign with two variants, Tide and Pine, and a rival labor movement sticker.</desc>
+  <defs>
+    <!-- Custom arcs and terminals. Lowercase x-height 100. -->
+    <path id="e" fill-rule="evenodd" d="M101 58H29Q32 78 53 78Q67 78 71 69H99Q91 101 52 101C21 101 0 81 0 50S22 -1 52 -1Q102 -1 101 58ZM29 40H72Q70 22 51 22Q34 22 29 40Z"/>
+    <path id="s" d="M3 32C3 9 23 -1 49 -1Q90 -1 92 31H64Q63 20 48 20Q33 20 33 28C33 44 95 30 95 68Q95 101 47 101Q3 101 0 67H29Q31 80 48 80Q65 80 65 71C65 56 3 71 3 32Z"/>
+    <g id="name">
+      <path d="M0 100V48Q0 0 51 0H63V29H50Q31 29 31 50V100Z"/>
+      <use xlink:href="#e" x="65"/>
+      <path d="M272 60Q266 101 223 101C190 101 171 81 171 50S192 -1 223 -1Q266 -1 272 40H242Q239 24 223 24Q202 24 202 50T223 76Q239 76 242 60Z"/>
+      <use xlink:href="#e" x="277"/>
+      <use xlink:href="#s" x="382"/>
+      <use xlink:href="#s" x="481"/>
+    </g>
+    <g id="sun">
+      <path id="dome" d="M-100 -6A100 100 0 0 1 100 -6H30A30 30 0 0 0 -30 -6Z"/>
+      <path d="M-100 6H100A100 100 0 0 1 90 44H-90Q-100 26 -100 6ZM-83 56H83A100 100 0 0 1 -83 56Z"/>
+    </g>
+    <g id="tide">
+      <use xlink:href="#dome"/>
+      <path d="M-100 6H100Q96 44 59 44C30 44 30 14 0 14S-30 44 -59 44Q-96 44 -100 6ZM-86 50Q-57 65 -30 51C-17 44 -13 29 0 29S17 44 30 51Q57 65 86 50A100 100 0 0 1 -86 50Z"/>
+    </g>
+    <g id="pine">
+      <path d="M-100 -6A100 100 0 0 1 100 -6H48L0 -66L-48 -6Z"/>
+      <path d="M0 -44L29 -6H11L53 44H-53L-11 -6H-29Z"/>
+      <path d="M-100 6H-41L-73 44H-90Q-100 26 -100 6ZM100 6H41L73 44H90Q100 26 100 6ZM-83 56H83A100 100 0 0 1 -83 56Z"/>
+    </g>
+    <pattern id="crimp" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path stroke="#322c21" stroke-opacity=".24" d="M1 0V4"/>
+      <path stroke="white" stroke-opacity=".82" d="M2 0V4"/>
+    </pattern>
+    <linearGradient id="foil" x1="0" x2="0.05" y1="0" y2="1">
+      <stop stop-color="#eaded0"/><stop offset=".022" stop-color="#fffef0"/>
+      <stop offset=".25" stop-color="#fffcf5"/><stop offset=".75" stop-color="#f8f4eb"/>
+      <stop offset=".92" stop-color="#ece7df"/><stop offset=".985" stop-color="#d5cdc2"/>
+      <stop offset="1" stop-color="#fffef3"/>
+    </linearGradient>
+    <linearGradient id="crush">
+      <stop stop-color="#e6ded6"/><stop offset=".0625" stop-color="#f6f0e5"/>
+      <stop offset=".064" stop-color="#94877b"/><stop offset=".07" stop-color="#ddd4c6"/>
+      <stop offset=".11" stop-color="#fff"/><stop offset=".31" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#fff" stop-opacity="0"/><stop offset=".9" stop-color="#f0eadf"/>
+      <stop offset=".935" stop-color="#aea294"/><stop offset=".94" stop-color="#faeee1"/>
+      <stop offset="1" stop-color="#e1d8d0"/>
+    </linearGradient>
+    <linearGradient id="ground" x1=".63" x2=".28" y1="1" y2="0">
+      <stop stop-color="#bfb3af"/><stop offset="1" stop-color="#f5eee7"/>
+    </linearGradient>
+    <filter id="penumbra" x="-.2" y="-.3" width="1.4" height="1.6"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="contact" x="-.2" y="-.3" width="1.4" height="1.6"><feGaussianBlur stdDeviation="2.8"/></filter>
+    <path id="pack" d="M7 0H560L568 10L576 0H633Q640 0 640 7V319Q640 326 633 326H576L568 316L560 326H7Q0 326 0 319V7Q0 0 7 0Z"/>
+    <g id="pouch">
+      <use xlink:href="#pack" transform="translate(12 22)" fill="#2a1412" opacity=".34" filter="url(#penumbra)"/>
+      <use xlink:href="#pack" transform="translate(1 5)" fill="#301606" opacity=".7" filter="url(#contact)"/>
+      <use xlink:href="#pack" transform="translate(0 1.5)" fill="#605957"/>
+      <use xlink:href="#pack" fill="url(#foil)"/>
+      <use xlink:href="#pack" fill="url(#crush)" opacity=".7"/>
+      <path d="M40 1L92 23L52 3L160 6L558 4L391 0M572 320L600 290L600 301L577 324ZM0 56L75 42L7 68" fill="white" opacity=".46"/>
+      <path d="M41 2L83 11L43 9M46 305L82 300L45 309M566 12L600 50L600 39M506 317L556 312L600 286L584 293" fill="#653d23" opacity=".1"/>
+      <path fill="url(#crimp)" d="M4 3H40V323H4ZM600 3H636V323H600Z"/>
+      <use xlink:href="#name" transform="translate(67 32) scale(.247)"/>
+      <path fill="none" stroke="#151218" stroke-dasharray="4 5" d="M568 10V316"/>
+      <path d="M561 16h14l-7 12Z"/>
+      <!-- A collar with the scent patch on the lapel. -->
+      <g transform="translate(284 259)">
+        <path stroke-width="2.2" stroke="#151218" fill="none" d="M-23 13V-9L-11 -14Q0 6 11 -14L23 -9V13M-10 -14Q0 -17 10 -14M0 -3V13M-22 -8L-11 0L-5 -6M22 -8L11 0L5 -6"/>
+        <circle cx="12" cy="9" r="6"/>
+      </g>
+      <g font-family="Liberation Mono, monospace" font-size="15" font-weight="normal" fill="#151218" letter-spacing="0">
+        <text x="68" y="253">90 s / 1 SCENT PATCH</text>
+        <text x="68" y="274">APPLY TO COLLAR</text>
+        <text transform="translate(586 257) rotate(-90)" text-anchor="middle" font-size="13">TEAR</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="1600" height="960" fill="url(#ground)"/>
+  <rect width="710" height="960" fill="#ff4628"/>
+  <g fill="#21131d">
+    <use xlink:href="#name" transform="translate(57 54) scale(1.03)"/>
+    <g font-family="Liberation Mono, monospace" font-size="18">
+      <text x="57" y="204">SCENT PATCHES</text>
+      <text x="648" y="204" text-anchor="end">NIGHT SHIFT</text>
+    </g>
+    <use xlink:href="#sun" transform="translate(354 476) scale(1.95)"/>
+    <!-- 90 seconds, six groups of 15. -->
+    <g transform="translate(354 476) rotate(-90)" stroke="#21131d" fill="none">
+      <circle r="224" stroke-width="14" stroke-dasharray="3.25 12.38815" stroke-dashoffset="1.625"/>
+      <circle r="228" stroke-width="26" stroke-dasharray="6 232.76104" stroke-dashoffset="3"/>
+    </g>
+    <g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" letter-spacing="-4" font-size="76">
+      <text x="57" y="810">A day away</text>
+      <text x="57" y="887">in 90 seconds.</text>
+    </g>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-size="100" font-weight="bold" letter-spacing="-4">
+    <g transform="translate(776 192) rotate(-10)" fill="#1e48ee">
+      <use xlink:href="#pouch"/>
+      <use xlink:href="#tide" transform="translate(430 164) scale(1.12)"/>
+      <text x="65" y="201">Tide</text>
+    </g>
+    <g transform="translate(895 465) rotate(7)" fill="#1c553b">
+      <use xlink:href="#pouch"/>
+      <use xlink:href="#pine" transform="translate(430 164) scale(1.12)"/>
+      <text x="65" y="201">Pine</text>
+    </g>
+  </g>
+  <!-- Different printing, different speaker. -->
+  <g transform="translate(556 792) rotate(-17)">
+    <defs>
+      <path id="label" d="M0 0H212L219 3L228 1H247V40L244 45V62L247 70V110H172L170 108L167 110H0L-1 67L2 52L0 47Z"/>
+      <path id="corner" d="M0 17V0H17M230 0H247V17M247 93V110H230M17 110H0V93" stroke-width="4" fill="none"/>
+      <pattern id="punch" patternUnits="userSpaceOnUse" width="13.5" height="10">
+        <path d="M0 3H8V8H0Z" fill="#14111b"/>
+      </pattern>
+    </defs>
+    <use xlink:href="#label" fill="#2b0a14" opacity=".8" transform="translate(-1 4)" filter="url(#contact)"/>
+    <use xlink:href="#label" fill="#ffe43e"/>
+    <use xlink:href="#corner" transform="translate(6 6) scale(.95 .89)" stroke="#14111b"/>
+    <g fill="#14111b">
+      <path d="M11 70L25 20H80L65 70ZM11 82H65V91H11Z"/>
+      <path stroke="#ffe43e" stroke-width="6" fill="none" d="M67 32H39L34 44H60L55 58H22"/>
+      <path d="M84 11H222V17H84Z" fill="url(#punch)"/>
+      <g font-family="Liberation Serif, Times New Roman, serif" font-weight="bold" letter-spacing="-2.5">
+        <text x="84" y="45" font-size="35">PAID</text>
+        <text x="84" y="75" font-size="36">BREAKS</text>
+      </g>
+      <text x="85" y="96" font-size="14" font-family="Liberation Mono, monospace" font-weight="bold" letter-spacing="3.3">SHIFT UNION</text>
+    </g>
+  </g>
+</svg>

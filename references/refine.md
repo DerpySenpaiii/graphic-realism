@@ -21,3 +21,15 @@ Use this for difficult matches or explicit hill climbing. Review actual artifact
 For a requested local change, stay within the approved composition. Vary the form or grouping inside that area. Keep a clean copy of the previous winner. If an edit shifts a protected area, reject it or isolate the layer and composite it back with the original.
 
 One useful note per trial is enough. For example, “At 24 px the gap closes. Open the joint. The counter now survives at 24 px but the shape loses weight. Keep the wider stem and move just the inner cut.” Avoid unsupported numerical similarity scores. If a render is unavailable, state that limit. Respect the user's time, budget and permissions.
+
+## When the first read is right but the design still feels off
+
+- **Distinct or just recolored?** Look at the [whole cast](tide/lineup.jpg) and [faces](tide/portraits.jpg) separately. Match them by posture, optical construction and temperament with names covered. If two people feel interchangeable, change who reaches, what moves and what the garment must accommodate. Preserve a graceful profile and a convincing line of sight.
+- **Ink or focus?** Compare [the skater](tide/turn.jpg) and [the print](tide/timed.jpg) at the same size. In both, find the eye and the first finger to touch the ground. If a graphic crosses either, move the densest run into the interval between them.
+- **Eye or lighting?** Put two same-size [eye crops](eyes.jpg) under the whole face. Try changing only the optical center. If attention moves, restore the old aim before judging which material works.
+- **Shape or livery?** Compare filled outlines of the same stance, then flat color with no texture. If two factions become the same silhouette, change construction. If two skins of one unit stop matching, restore its landmark.
+- **Writing or noise?** Test the exact plate alone, with required words and with [dense marks](marks.md). Check that a repeated sign is recognizable in two sizes. A sheet of symbols, a sign in perspective and a game button are three different tests.
+- **Atmosphere or route?** Register the cameras and switch weather. Trace the way in, the way back and what happens to someone already on the path. Light an edge or change the crossing if lost.
+- **Originality.** Describe the action, contour, identity and framing without adjectives. If that still describes the source too closely, change the cause of the image. Compare against a second source with a different subject to isolate the principle.
+
+When testing guidance itself, keep the same brief, constraints and output form. Ask a fresh reader to use each version independently. Hide which is which during review. A stronger phrase is weak evidence. Look for an actual new decision, a corrected failure and any new omission. Retest the weak brief after editing the guide.

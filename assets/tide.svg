@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1536" viewBox="0 0 1024 1536" fill="#ff4925">
+<title>Salt track timing overlay</title>
+<desc>Three depths of orange and white notation. A split diamond picks up a skater's glove. The same cut repeats in the upper gate, lower grid and broken machine script.</desc>
+<defs>
+  <g id="kite" fill-rule="evenodd">
+    <path d="M-50 0 -7 -43V-17L-24 0 -7 17V43ZM7 -43 50 0 7 43V17L24 0 7 -17Z"/>
+    <path d="M-3 -10H3V10H-3ZM-10 -3H10V3H-10Z"/>
+  </g>
+  <g id="split">
+    <path d="M-15 -36 2 -53H18L1 -36ZM-15 53 2 36H18L1 53Z"/>
+    <path d="M-59 0H-15M15 0H59M0 -33V33" stroke="currentColor" stroke-width="4"/>
+    <circle r="6"/>
+  </g>
+  <g id="pair">
+    <path d="M0 0H9V3H3V6H7L10 9H0ZM12 0H15V6H21V9H12ZM17 0H21V4H17ZM24 0H27V3H31V0H34V9H31V6H27V9H24ZM37 0H46V3H40V6H46V9H37Z"/>
+    <path d="M51 0H59V9H56V3H54V9H51ZM62 0H72V6H68V9H65V6H62ZM75 0H78V6H81V0H84V9H75Z"/>
+  </g>
+  <g id="code">
+    <use href="#pair"/>
+    <path d="M88 2H94V8H88Z"/>
+    <use href="#pair" transform="translate(181 9) rotate(180)"/>
+    <use href="#pair" x="188"/>
+  </g>
+  <g id="tens">
+    <path d="M0 0H13V9H0ZM22 0H28V9H22ZM35 0H41V9H35ZM48 0H54V9H48ZM61 0H67V9H61ZM74 0H80V9H74ZM87 0H93V9H87Z"/>
+  </g>
+  <g id="track">
+    <use href="#tens"/><use href="#tens" x="100"/><use href="#tens" x="200"/><use href="#tens" x="300"/>
+  </g>
+  <pattern id="dots" width="42" height="52" patternUnits="userSpaceOnUse">
+    <path d="M6 17H15L9 25H0Z"/>
+  </pattern>
+  <filter id="near" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <filter id="middle" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.1"/></filter>
+</defs>
+<g id="upper-gate" transform="rotate(-13 430 170)" opacity=".72" color="#ff4925" filter="url(#middle)">
+  <use href="#split" x="509" y="156"/>
+  <use href="#code" transform="translate(599 144) scale(1.02)"/>
+  <use href="#code" transform="translate(690 164) scale(.66)"/>
+  <path d="M587 118H616L604 130H575ZM627 118H656L644 130H615ZM667 118H696L684 130H655Z"/>
+  <use href="#kite" transform="translate(968 140) scale(1.1)"/>
+</g>
+<g id="measure" opacity=".72" color="#ff4925" transform="rotate(-18 492 907)">
+  <use href="#split" x="49" y="911"/>
+  <use href="#track" transform="translate(-65 862) scale(.86 .42)"/>
+  <path d="M255 878H267V941H255ZM272 878H279V941H272ZM285 878H289V941H285Z"/>
+  <use href="#code" transform="translate(305 886) scale(1.2)"/>
+  <use href="#code" transform="translate(305 906) scale(.86)"/>
+  <path d="M306 932H680V935H306Z"/>
+  <use href="#kite" x="745" y="907"/>
+  <use href="#track" x="820" y="902"/>
+  <path d="M685 858h29v5H690v19h-5ZM808 957H779v-5H803V933h5Z"/>
+</g>
+<g id="touch" opacity=".91" color="#fff4e3" transform="rotate(-18 330 1304)">
+  <use href="#split" transform="translate(303 1306) scale(.85)" fill="#fff4e3"/>
+  <use href="#kite" transform="translate(495 1306) scale(.35)"/>
+  <path d="M356 1304H459V1308H356Z"/>
+</g>
+<g id="near-timing" transform="rotate(-18 608 1240)" filter="url(#near)" opacity=".8">
+  <path fill="url(#dots)" d="M358 1065H1079V1280H358Z"/>
+  <use href="#kite" transform="translate(755 1165) scale(1.85)"/>
+  <path d="M426 1278H941V1287H426ZM951 1278H983V1287H951Z"/>
+  <use href="#code" transform="translate(809 1330) scale(2.6)"/>
+  <use href="#track" transform="translate(644 1340) rotate(90) scale(1.9 5)"/>
+  <use href="#split" transform="translate(16 1340) scale(1.65)" color="#ff4925"/>
+</g>
+</svg>

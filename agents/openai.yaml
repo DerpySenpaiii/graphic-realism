@@ -1,4 +1,4 @@
 interface:
   display_name: "Graphic Realism"
-  short_description: "Design posters, identities, characters, sites, apps and games"
+  short_description: "Direct characters, worlds, identities, campaigns and interfaces"
   default_prompt: "Use $graphic-realism to create two original posters for a company that makes humanoid shells. Give each a distinct concept and refine the symbols at print size."

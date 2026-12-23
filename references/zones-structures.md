@@ -1,0 +1,49 @@
+# Buildings, ships and simulated rooms
+
+Use [Outpost](#outpost) for industrial scale, [Cryo Archive](#cryo-archive) for interiors that start to feel alive and [LIMBO](#limbo) for social space. Compare [modes](#same-ground-different-uses) when a place must support different actions. Return to [Places](zones.md) for a fixed-camera test.
+
+## Outpost
+
+**From shipping unit to skyline.** Follow the design through three hands. In [Karakter's Pinwheel development](https://karakter.de/marathon_new/), an early arm looks like nested, strapped cases in side elevation. A later study opens a red bay with a tiny external stair, making the apparent hand tool enormous. [Dima Goryainov’s concept](https://dgoryainov.artstation.com/projects/x3W5P4) credits those explorations and Mark Goldsworthy’s sky. Thin vertical masts dwarf blue horizontal arms against a vast disc. Below, ribbons of heavy conduit pull the eye into blocky sockets. Stand under one arm and the underside becomes a ceiling of large marks pointing at a hot red threshold. [Ed Brennan](https://ebrennan.artstation.com/projects/oJnwg4) describes the UESC landing site and his work on level design and the Command Wing. Compare [Alex Hallenbeck's Drone Wing](https://alexhallenbeck.artstation.com/projects/98JnnW) for the transition from blockout to architectural detail.
+
+**In play.** Compare [the three approach bridges on GamesRadar+](https://www.gamesradar.com/games/fps/marathon-pinwheel-base-entrances-how-to-get-in/) with [the roof and interior terminal views at Shacknews](https://www.shacknews.com/article/148230/unlock-command-wing-outpost-marathon). In the exterior, pink-orange streaks interrupt the dark sky. Two figures overlap the same mustard fascia at different heights. The upper one needs clear air above the coping, the lower one needs light behind glass. A huge cropped sign identifies the structure while tiny repeat type follows the window seal. Inside, a single legible panel fits between black cabinets. Keep the impact of a building-sized word distant from the decision to touch a switch.
+
+**Weather as infrastructure.** The [community transcription of the zone description](https://www.marathonwiki.com/Outpost) attributes hazardous rain to failing cloud-seeding technology. Compare the thin lit verticals rising out of a dark Airfield with the suspended Drone Wing against an orange opening in the same gallery. For a new weather hazard pick two exposures. Let wet roofs scatter light and keep a plane of dry, low-contrast ground under a deep overhang. From cover, show the nearest alternative shelter beyond the moving rain. If neither route looks protected the hazard has become decoration.
+
+**Three scales of detail.** In Karakter's *Graphic Realism* section, find the inset blue, cyan and pink cable assembly and the storage wall with the yellow reveal. A raceway folds back on itself, with several smaller paths retaining a common bend. A box projects from a flush wall. A black pocket reveals one yellow fitting. For a new facility choose one common section through a housing. Enlarge it to a doorway and reduce it to a latch, changing the clearance, lip and markings to fit each user.
+
+For collaborators' roles see [Eve Astra on graphics](https://ninehydras.artstation.com/projects/Nq993d?album_id=33544), [Justin Mayle on Airfield lighting](https://jmayle.artstation.com/projects/WX4mXX) and [Madison Parker on Dormitories](https://cloudengine.artstation.com/projects/oJnwGq). Parker describes using real-time lighting, reflections from captured environments, fixtures and volume together. In a lighting pass hide bright sign textures. Check if a fixture still catches a bevel and throws color onto the return wall. Restore the lettering without filling the whole recess with glow.
+
+**Prompt.** A freight depot for folded sea defences. From a truck cab, one enormous fan of charcoal plates eclipses the sky. A saffron service cradle has swung out between two layers. The fold is wide enough for a technician to stand in, made obvious by a line of hanging gloves. Keep the serrated silhouette clean. On the sheltered side show one polished hinge pin against a chalky gasket. A ribbon of wet sand runs precisely to the hinge and stops.
+
+## Cryo Archive
+
+**Approach.** Compare the long beam piercing broken stone in [Karakter's ship concepts](https://karakter.de/marathon_new/) with the foreshortened blade rising out of a dark broken moon against a sunlit planet in [Bungie's reveal cinematic still 04](https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit). The axis survives an enormous camera change. [Bungie's first-deck guide](https://www.bungie.net/7/en/News/Article/cryo_archive_overview) describes six connected wings, a hub and seven vaults. Give the viewer a reason to remember the vessel's axis from inside.
+
+**Find the rule, then violate it.** In [the Cryo Archive press kit](https://press.bungie.com/Cryo-Archive-press-kit), compare at the size of one person.
+
+- **08, overhead.** Two banks of long containers grip a narrow perforated walkway. White end caps recur like index tabs. People, dropped objects and a couple of curving lines disturb the count. Cold overhead light leaves tiny dark feet. Establish a repeat in plan. Let contact shadows and one errant object establish scale in elevation.
+- **01 and 10, oblique.** Look out of a low dark frame across a cold drop to a numbered edge, then into a shaft where a warm pool picks out the far ledge. Each foreground occlusion hides part of the crossing. Choose the visible end before deciding where to put the camera. Leave a small figure between the lip and the far value.
+- **02, 05 and 13, inside.** Thick red runs drop through blue atmosphere, curl around floor equipment and cross a backlit bank of controls. Narrow cables repeat the turn. Mist cuts a clean diagonal across a narrow bridge. The weight of a utility becomes anatomical long before it needs a skin texture. [Goryainov](https://dgoryainov.artstation.com/projects/oJnLoz) explicitly describes the organic contrast at the hub. [Astra](https://ninehydras.artstation.com/projects/Ov22Nb?album_id=33544) describes building the Panopticon, cables, bridges and screen graphics.
+
+Compare [Preservation](https://ninehydras.artstation.com/projects/y499Px) for Astra's corridor color blocking, [Cargo](https://alexhallenbeck.artstation.com/projects/y4wVnn) for Hallenbeck's connection to Control and [Index](https://griffinbajor.artstation.com/projects/kNAPQd) for Griffin Bajor's lighting. For an original line of cryogenic equipment, show where ice can fall, where the trolley has kept a path clear and where a functioning heater defeats frost. If the scene feels like a corridor lined with decorative ribs, make one slot empty and draw the volume that would have to move through it.
+
+## LIMBO
+
+[Bungie describes](https://www.bungie.net/7/en/News/Article/marathon_symbiosis_launch_blog) a virtual social space with practice, equipment testing and combat. On the [official site](https://www.marathonthegame.com/) the LIMBO slide identifies the CyberAcme setting and ONI projection. Compare *Limbo* frames in the [Symbiosis gallery](https://press.bungie.com/Marathon-Symbiosis-press-kit).
+
+| View | Relationship to borrow |
+| --- | --- |
+| 03 and 10 | Stark green rectangles climb like elevator runs up a dark facade. A gigantic face almost disappears into blue air above the skyline. Give the host the scale of weather and the visitor the near-black edge of a shoulder. |
+| 15 and 21 | Human-scale clusters gather between slabs of screens. Rows of discrete luminous icons frame a brilliant canopy built from little blocks on cable-like trunks. Put the richest display at the shared destination. Let individual terminals operate quietly below. |
+| 27 and 36 | A rhythm of mint doorframes collapses into the far end of a firing lane. The overhead view into the pit uses bright covers and a continuous rim to separate watchers from participants. Let topology tell people where to stand. |
+
+Compare the repeated projected portrait behind glass in [reveal cinematic still 05](https://press.bungie.com/Marathon-Gameplay-Reveal-Press-Kit). A virtual presence can be enormous through scale or inescapable through repetition. Use the cinematic as a separate framing reference. Its location is unconfirmed here.
+
+**Try it.** Give a virtual music library two distances. Visitors in individual dark booths see a tiny playback cursor. From the upper gallery the entire floor combs itself into the shape of the current note. Preserve a clear, still strip around seated visitors. If the result feels like a nightclub, turn off the wall wash and let one row of readable controls illuminate waiting hands.
+
+## Same ground, different uses
+
+[Bungie's Expedition guide](https://www.bungie.net/7/en/News/Article/dev_deep_dive_expedition_phase_1) reuses Perimeter, Night Marsh, Outpost and Cryo Archive for cooperation. The [developer team’s Deathmatch beta notes, reproduced in the community](https://www.reddit.com/r/Marathon/comments/1yf9y60/dev_team_%E3%83%BC_symbiosis_deathmatch_beta/) isolate part of Perimeter near Data Wall, Complex in Dire Marsh and the Dormitories in Outpost. In the [press kit](https://press.bungie.com/Marathon-Symbiosis-press-kit) compare the red lattice and airborne repeats enclosing *Deathmatch 02, 15, 47, 59* with the red symbol rising above a physical supply unit in *Expedition 25*. One effect bounds a room-sized fight. The other gathers people around a point.
+
+In a new game, use a boundary visible from a sprint for the arena, an approachable object with clear standing room on several sides for cooperation. Preserve recognizable walls, thresholds and IDs. Test whether a moving silhouette remains distinct from the patterned boundary and whether teammates obscure the interaction from the opposite side.

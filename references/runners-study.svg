@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="840" viewBox="0 0 1360 840" role="img" aria-labelledby="title description">
+  <title id="title">Mallow, a mineral dust sampler</title>
+  <desc id="description">An original worker carries a folded filter in two liveries, vermilion and ultramarine. The worker leans forward to catch mineral flakes as the filters open in a fan behind the shoulders.</desc>
+  <defs>
+    <style>
+      .ink { fill:#131d22 }
+      .dark { fill:#28333a }
+      .metal { fill:#778b8f }
+      .light { fill:#fff6da }
+      .color { fill:currentColor }
+      .text { font-family:Arial, 'Liberation Sans', sans-serif }
+      .code { font-family:'Liberation Mono', monospace }
+    </style>
+    <g id="bloom">
+      <path d="M-19 0A19 19 0 0 0 19 0H11A11 11 0 0 1 -11 0ZM-19 -3L-14 -15L-6 -4ZM-10 -18Q0 -22 10 -18L0 -4ZM6 -4L14 -15L19 -3Z"/>
+      <circle r="6"/>
+    </g>
+    <g id="forearm">
+      <path class="ink" d="M-14 -4Q-16 8 -14 30L-10 73L-11 84L8 85L12 36L14 12L10 -6Z"/>
+      <path d="M-12 9L10 6L14 12L12 43L9 64L-11 62L-14 40Z" stroke="#131d22" stroke-width="1.7"/>
+      <path class="ink" d="M-10 14H11L9 20H-10Z"/>
+      <path class="metal" d="M-12 11L-9 10L-7 58L-11 55Z"/>
+      <path class="color" d="M-12 67H10V74H-12Z"/>
+      <path class="dark" d="M-7 86L-9 111L-2 130L2 130L4 127L-1 110L3 96Z"/>
+      <path class="ink" d="M-11 77L9 78L16 90L15 104L11 103L6 95L5 108L11 126L6 127L1 116L-4 106L-1 124L-3 132L-8 128L-16 110L-15 93Z"/>
+      <path class="metal" d="M-11 83H-4L-5 102L-14 103Z"/>
+      <path class="color" d="M-13 107H-9L-8 113L-12 114ZM-5 106H-2L0 112H-4Z"/>
+    </g>
+    <g id="boot">
+      <path class="ink" d="M-20 1Q-24 23 -20 48L-11 124L-19 143L-19 161L-10 167L47 165L48 157Q45 147 26 143L11 128L15 88L23 38L17 -2Z"/>
+      <path class="dark" d="M-16 18L-21 45L-11 111L-3 113L-1 58L-7 26Z"/>
+      <path class="metal" d="M14 54L17 53L8 110H5Z"/>
+      <path d="M-17 113L13 116L14 132L28 144L40 146L47 154L-20 155L-21 145L-14 134Z"/>
+      <path class="color" d="M-15 126L14 124L17 131L-16 134ZM30 144L42 146L48 153H29Z"/>
+      <path class="light" d="M25 146L34 142L38 145L28 149Z"/>
+      <path class="ink" d="M-12 138L5 136L13 141L-12 145Z"/>
+      <path class="light" d="M-18 157L47 155L47 158L-18 160Z"/>
+      <path class="ink" d="M-21 160H-2L1 157L51 156L50 163L35 168L21 167L20 165L7 164L4 167L-18 167Z"/>
+    </g>
+    <g id="legs">
+      <path class="dark" d="M-41 244L23 274L-9 311Q-29 374 -41 411L-46 438L-79 433L-83 405L-61 313Q-56 268 -41 244Z"/>
+      <path d="M-62 312L-22 320L-37 374L-73 363Z"/>
+      <path class="ink" d="M-64 325L-30 332L-41 369L-73 359Z"/>
+      <path class="metal" d="M-64 325L-30 332L-31 335L-64 328Z"/>
+      <path class="color" d="M-59 329L-61 340L-56 341L-54 330Z"/>
+      <use xlink:href="#boot" transform="translate(-65 413) skewX(-5)"/>
+      <path class="color" d="M-90 440L-45 447L-50 468L-91 455Z"/>
+      <path class="ink" d="M-34 235L17 231Q48 262 46 297Q65 348 68 410L65 443L31 439L23 391Q1 363 -8 331L-35 306Q-55 285 -34 235Z"/>
+      <path d="M-33 255Q-11 269 34 251Q46 269 48 303L46 333L52 350L21 377L-1 331L-28 315L-43 290Z"/>
+      <path class="color" d="M-11 328Q-54 300 -37 274Q-33 266 -23 267L2 274L27 316L43 374L24 385Q-4 348 -11 328Z"/>
+      <path class="dark" d="M-1 279L12 279L31 322L25 329L21 310Z"/>
+      <path fill="none" stroke="#131d22" stroke-width="2" d="M-23 266L-14 283Q7 304 19 344L28 367"/>
+      <path class="ink" d="M2 350L24 342L32 353L9 363Z"/>
+      <path class="light" d="M8 352L10 351L14 358L12 359ZM12 351L14 350L18 357L16 358Z"/>
+      <use xlink:href="#boot" transform="translate(48 413) skewX(6)"/>
+      <path class="ink" d="M30 384L61 378L72 410L70 431L29 445L21 407Z"/>
+      <path d="M33 384L59 381L70 399L68 423L53 439L27 425L24 399Z"/>
+      <path class="dark" d="M29 400L50 390L60 404L54 427L31 421Z"/>
+      <path class="color" d="M58 388L70 399L68 423L59 431L63 405Z"/>
+      <path class="ink" d="M-35 221L23 220L37 245L-42 256Z"/>
+    </g>
+    <g id="head">
+      <path class="ink" d="M-27 4L-12 78L13 88L22 51L19 13Z"/>
+      <path class="metal" d="M-6 44L-2 76L5 79L9 58Z"/>
+      <path fill="#9eaeb1" d="M8 3Q35 -1 42 21L41 31L49 40L42 42L42 46L41 50L39 58Q37 63 28 62L0 50L-3 25Z"/>
+      <path fill="#56686a" d="M10 17L31 27L23 34L34 42L29 54L35 61L14 55L1 46Z"/>
+      <path class="light" d="M37 18L42 22L41 31L49 40H45L37 31L34 30L35 24L8 10Z"/>
+      <path class="ink" d="M20 24Q31 20 40 25L31 25L29 28ZM27 30L40 27L38 32L32 32ZM37 41L44 40L42 42ZM32 47L42 46L41 49Z"/>
+      <circle cx="37" cy="29.5" r="1.6" class="light"/>
+      <path class="dark" d="M-28 39L-38 12Q-39 -13 -14 -18Q24 -28 42 8L43 18L16 17L7 47L-5 53Z"/>
+      <path class="color" d="M-35 10Q-35 -19 0 -21Q28 -21 44 8L21 5L-9 17L-17 11Z"/>
+      <path class="light" d="M-30 -3Q-19 -18 -3 -17Q-20 -13 -30 -3Z"/>
+      <path class="ink" d="M-35 6L-8 12L36 3L52 13L50 17L18 13L8 24L-16 18L-32 31Z"/>
+      <path d="M-39 11L-2 14L10 24L1 39L-39 27Z"/>
+      <path d="M-38 12L-9 15V31L-38 26Z" fill="none" stroke="#131d22" stroke-width="1.5"/>
+      <path class="color" d="M-2 35L-3 43L20 53L24 49L9 40L6 30Z"/>
+      <path class="ink" d="M-35 17H-18V19H-35ZM-35 22H-18V24H-35ZM13 33L20 35V39L13 37Z"/>
+      <circle cx="-5" cy="25" r="10" class="ink"/>
+      <circle cx="-5" cy="25" r="5" class="light"/>
+      <circle cx="-5" cy="25" r="3" class="ink"/>
+    </g>
+    <g id="jacket">
+      <path class="dark" d="M12 82Q40 85 47 102L61 163L70 192L36 197L22 155Z"/>
+      <path class="ink" d="M-44 97L5 70Q39 87 50 131L33 174L26 221L37 249L-37 257L-28 193Z"/>
+      <path class="dark" d="M-39 100L2 84L40 102L50 138L36 154L33 186L9 216L-23 204Z"/>
+      <path d="M-46 81L-5 74L28 86L52 127L42 157L37 177L31 199L-34 193L-52 155Z"/>
+      <path class="ink" d="M17 81L39 103L52 124L52 140L38 144L38 168L45 184L31 196L26 158L30 117Z"/>
+      <path class="color" d="M31 109L41 107L47 139L37 141Z"/>
+      <path class="ink" d="M-32 213L36 217L40 240L-36 248Z"/>
+      <path class="metal" d="M-32 217L35 221V225L-32 223Z"/>
+      <path d="M15 214L39 210L45 218L43 236L15 239Z"/>
+      <path class="ink" d="M-32 216L-11 221L-29 244L-38 245Z"/>
+      <path class="ink" d="M-41 108L-62 61L-48 38L-12 51L5 69L32 71L27 96L-11 102Z"/>
+      <path class="color" d="M-57 60L-48 42L-17 52L-11 74L21 86L24 95L-30 98Z"/>
+      <path class="dark" d="M-56 153L-56 117Q-45 71 -5 87L15 112L-12 195L-50 204L-61 166Z"/>
+      <path class="ink" d="M-30 83Q6 76 16 108L9 150L-5 171L-2 187L-18 205L-31 194Z"/>
+      <path class="color" d="M-53 112Q-43 76 -14 84Q10 92 11 113L-10 154L-57 146Z"/>
+      <path d="M-55 136L-9 148L-6 164L-24 178L-48 177L-58 154Z"/>
+      <path class="ink" d="M-49 178L-19 179L-14 188L-43 194L-52 189Z"/>
+      <path class="ink" d="M-57 139L-5 150L-8 156L-56 145ZM-47 63L-34 82L-18 85L-27 79Z"/>
+      <use xlink:href="#bloom" class="ink" transform="translate(-23 116) rotate(15) scale(.86)"/>
+      <path fill="none" stroke="#131d22" d="M14 89L19 119L11 156L18 194M36 151L45 133M38 150L42 153"/>
+    </g>
+    <g id="rib">
+      <path class="color" d="M-6 0L-36 -168L-30 -192L-17 -202H19L29 -191L36 -168L6 0Z"/>
+      <path class="ink" d="M-5 0L-36 -171L-35 -182L-15 -200L-25 -166Z"/>
+      <path d="M-27 -154L-35 -172L-17 -199H17L26 -190L31 -170L24 -154Z"/>
+      <path class="ink" d="M-26 -167L-13 -193H13L24 -167L20 -159H-21Z"/>
+      <path class="metal" d="M-21 -167L-11 -189H10L21 -167H17L8 -186H-9L-17 -167Z"/>
+      <path class="dark" d="M-12 -152L-13 -172L7 -173L5 -149Z"/>
+      <circle class="color" cx="-2" cy="-178" r="3"/>
+      <path class="ink" d="M13 -147H26L25 -142H12ZM12 -138H24L23 -136H11Z"/>
+      <path class="light" opacity=".42" d="M-27 -150L-17 -146L-9 -54Z"/>
+      <path class="ink" d="M-4 -141H0L-1 -26L-4 -24Z"/>
+    </g>
+    <g id="hinge">
+      <path class="ink" d="M-21 -23L12 -28L50 -21L54 37L21 49L-8 36L-22 10Z"/>
+      <circle r="19" class="metal"/>
+      <circle r="13" class="ink"/>
+      <circle r="9" class="color"/>
+      <circle r="4" class="ink"/>
+      <path class="light" d="M-9 25H6V28H-9ZM-9 31H6V33H-9Z"/>
+    </g>
+    <g id="pack">
+      <path class="dark" d="M-98 97L-71 86L-41 103L-37 182L-48 203H-79L-90 189Z"/>
+      <path class="ink" d="M-98 120L-67 116L-65 207L-91 204Z"/>
+      <path class="color" d="M-93 158L-72 156V192H-89Z"/>
+    </g>
+    <g id="transit">
+      <use xlink:href="#legs"/>
+      <use xlink:href="#forearm" transform="translate(57 189) rotate(-14)" fill="#42515c"/>
+      <use xlink:href="#pack"/>
+      <g transform="translate(-81 147)">
+        <path class="ink" d="M-54 -192L-68 -184L-76 -165L-46 -80L-17 -9L-4 -28Z"/>
+        <use xlink:href="#rib" transform="rotate(-12)"/>
+        <use xlink:href="#hinge"/>
+      </g>
+      <use xlink:href="#head"/>
+      <use xlink:href="#jacket"/>
+      <use xlink:href="#forearm" transform="translate(-35 194) rotate(-12)"/>
+    </g>
+    <g id="deployed">
+      <use xlink:href="#legs" transform="translate(26 0) skewX(-6)"/>
+      <g transform="rotate(16 0 248)">
+        <use xlink:href="#forearm" transform="translate(57 186) rotate(-140)" fill="#42515c"/>
+        <use xlink:href="#pack"/>
+        <g transform="translate(-81 147)">
+          <use xlink:href="#rib" transform="rotate(-134)"/>
+          <use xlink:href="#rib" transform="rotate(-114)"/>
+          <use xlink:href="#rib" transform="rotate(-94)"/>
+          <use xlink:href="#rib" transform="rotate(-74)"/>
+          <use xlink:href="#rib" transform="rotate(-54)"/>
+          <use xlink:href="#rib" transform="rotate(-34)"/>
+          <use xlink:href="#rib" transform="rotate(-14)"/>
+          <use xlink:href="#hinge"/>
+        </g>
+        <use xlink:href="#head" transform="rotate(-9 2 65)"/>
+        <use xlink:href="#jacket"/>
+        <use xlink:href="#forearm" transform="translate(-35 194) rotate(-65)"/>
+      </g>
+    </g>
+  </defs>
+  <path fill="#e5e3d8" d="M0 0H1360V840H0Z"/>
+  <g class="text ink">
+    <use xlink:href="#bloom" transform="translate(57 44)"/>
+    <text x="85" y="58" font-size="44" letter-spacing="-2" font-weight="bold">Mallow</text>
+    <text x="1321" y="55" font-size="24" letter-spacing="3.5" text-anchor="end" class="code">MINERAL DUST SAMPLER</text>
+    <path d="M40 78H1320M40 746H1320M411 78V808M800 78V808" fill="none" stroke="#181834"/>
+    <g opacity=".17" fill="#192034">
+      <ellipse cx="233" cy="744" rx="131" ry="3"/>
+      <ellipse cx="626" cy="744" rx="131" ry="3"/>
+      <ellipse cx="1070" cy="744" rx="131" ry="3"/>
+    </g>
+    <use xlink:href="#transit" transform="translate(233 164)" color="#f44a1c" fill="#fff6da"/>
+    <use xlink:href="#transit" transform="translate(626 164)" color="#314bdd" fill="#9cc5bb"/>
+    <g transform="translate(626 164)" class="light">
+      <use xlink:href="#bloom" transform="translate(-23 116) rotate(15) scale(.86)"/>
+      <path d="M-84 457L-54 467L-57 481L-84 471ZM-83 477L-57 487L-59 492L-83 484Z"/>
+      <path d="M-18 -13Q-2 -23 23 -11L16 1L4 -1Z"/>
+      <path d="M38 447L68 441L67 451L39 457ZM41 462L66 456L65 461L42 467Z"/>
+    </g>
+    <use xlink:href="#deployed" transform="translate(1100 164)" color="#f44a1c" fill="#fff6da"/>
+    <g fill="#f44a1c">
+      <path d="M1262 261L1270 257L1274 260L1271 270L1262 273Z"/>
+      <path d="M1240 244H1246L1244 251L1241 250Z"/>
+      <path d="M1256 223L1259 215L1265 220L1264 227Z"/>
+      <circle cx="1274" cy="238" r="2.5"/>
+      <circle cx="1290" cy="255" r="1.6"/>
+      <circle cx="1256" cy="278" r="2"/>
+      <circle cx="1273" cy="189" r="2.2"/>
+      <circle cx="1247" cy="214" r="1.5"/>
+    </g>
+    <g font-size="23" font-weight="bold" letter-spacing="-.6">
+      <text x="39" y="782">Folded</text>
+      <text x="432" y="782">Night shift</text>
+      <text x="822" y="782">Sampling</text>
+    </g>
+    <g font-size="17">
+      <text x="39" y="808">One filter shows above the shoulder.</text>
+      <text x="432" y="808">Same shape, new suit markings.</text>
+      <text x="822" y="808">Seven filters fan out around a single pin.</text>
+    </g>
+  </g>
+</svg>

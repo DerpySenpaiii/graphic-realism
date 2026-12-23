@@ -1,12 +1,12 @@
 # Graphic realism in practice
 
-Joseph Cross described graphic realism as a way to prioritize design decisions. Bungie's Brian Vinton and Jason Sussman also emphasize the unease of encountering strange technology that seems to work. See [production sources](sources.md) for the designers’ accounts. Use these principles as a design method. Colors and examples here are working interpretations that can change with the brief.
+Joseph Cross described graphic realism as a way to prioritize design decisions. Bungie's Brian Vinton and Jason Sussman also emphasize the unease of encountering strange technology that seems to work. See [production sources](sources.md) for the designers’ accounts. Use these principles as a design method. For an original [cross-media study](exchange.md), follow the same material from architecture to a moving body, a portrait and a label. Colors and examples here are working interpretations that can change with the brief.
 
 ## Three distances
 
 - **From across the room**, the subject should reduce to an unmistakable shape in a few value groups. Decide where the eye enters and where it rests. Put a dense edge next to an empty field. Make room for a direction of travel, a gaze or an action. Try hiding labels and flattening the image to grayscale.
 - **At arm's length**, ask who made this and what it does. Put the division of color on a real boundary, such as a hatch, flexible joint, selectable row or printed fold. Carry the maker's geometry between media. A split oval on the case might also divide a dial into its two operating ranges.
-- **Up close**, let a small cluster explain manufacture or use. Give a seam thickness, let a strap compress fabric, align serial type to a replaceable part, or show the exact unit behind a graph. Preserve untouched areas.
+- **Up close**, give the viewer plenty to discover. Cluster pictograms and tiny writing by a seam, let a strap interrupt a much bigger print, align serial type to a replaceable part, or show the exact unit behind a graph. Preserve areas of uninterrupted material between groups.
 
 One detail can complicate the story. A waiting room still dispenses warm tickets years after evacuation. A perfectly clean prosthetic has pollen collecting along a breathing joint. Show the consequence and leave the reason open. In a logo, an unexpected counter can do this quietly. Keep fiction out of factual products.
 
@@ -34,9 +34,11 @@ Carry a recognizable relationship from the mark into the world. A network operat
 
 ## Type and graphics
 
-Give a plain grotesk and precise mono different jobs. A tightly set title can occupy a whole plane, while instructions need open spacing. Treat identifiers and numbers like instruments. A company can have its own drawing style, even sharp classical serifs.
+Default to a generous range of signs. Aim for a visible rhythm of big, medium and tiny marks even after reduction. Compare the [nine bodies](tide/lineup.jpg) with the [nine close-ups](tide/portraits.jpg). The graphic vocabulary survives the camera change. Ink follows the turn of a surface. A projection can cross several surfaces at once. In campaign art let another passage run straight off the frame. A good test is to remove the strongest mark. The remaining symbols should still feel specific to this world. Preserve deliberate simplicity where requested.
 
-Start with a grid. Break one edge with an image, a shift of scale or an annotation. Use graduated bars for measurement, broken arcs for a state, hatching for a boundary, crosses for print registration. A patch of dots may be an image dissolving to halftone, a mesh vent or data arriving. Pick the process first. An alignment mark can convey the location of a hidden fastener. Repeat it with the pitch of the panels. For a crowded print, use the [poster guide](posters.md) to separate marks that move with an object from graphics fixed to the page. Remove marks that compete with the main read.
+Compare [the editorial and game type studies](direction.md) for role changes. Give a plain grotesk and precise mono different jobs. A tightly set title can occupy a whole plane, while instructions need open spacing. Treat identifiers and numbers like instruments. A company can have its own drawing style, even sharp classical serifs.
+
+Start with a grid. Break one edge with an image, a shift of scale or an annotation. Use graduated bars for measurement, broken arcs for a state, hatching for a boundary, crosses for print registration. A patch of dots may be an image dissolving to halftone, a mesh vent or data arriving. Pick the process first. An alignment mark can convey the location of a hidden fastener. Repeat it with the pitch of the panels. For a crowded print, use the [poster guide](posters.md) to separate marks that move with an object from graphics fixed to the page. In a dense passage, [invented signs, repeated fragments and tiny writing](marks.md) can have a life of their own. Remove marks that compete with the main read.
 
 ## Nearby traditions and what to borrow
 

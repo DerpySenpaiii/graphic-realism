@@ -11,7 +11,11 @@ Keep the product's terms, platform conventions, content and interactions. Work l
 
 ## States
 
+Give the identity room in a distinctive set of subject icons, repeated position marks, index lettering and larger cutaway diagrams. Let dense patterns and invented script live on displayed artwork, covers and objects. Keep the functional layer literal. A decorative mark that looks tappable or reads as a value should move or change shape.
+
 Give selection a persistent edge, inversion or check. Make hover local and keyboard focus distinct. Tie stepped motion to a real event and respect reduced motion. Show errors with a reason and recovery. Keep native controls and accessible labels. Never rely on hue alone.
+
+For typography and the shift from a working view to an exceptional state see [Direction](direction.md). Keep [invented notation](marks.md) clear of real readings.
 
 ## Compare and refine
 

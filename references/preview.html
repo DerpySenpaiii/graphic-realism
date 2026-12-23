@@ -27,22 +27,21 @@ section{min-height:calc(100svh - var(--nav))}
 .pitch header,.pitch footer,.lab header,.lab footer,.catalogtop{display:flex;align-items:center;justify-content:space-between}
 .pitch footer{padding-top:12px;border-top:1px solid black}
 .pitch .ma-hatch{width:86px;height:16px}
-.pitch .ma-check{width:80px;height:16px}
-.pitch h1{font-size:min(10.3vw,16.5vh);margin:.23em 0;letter-spacing:-.064em;line-height:.84}
+.pitch h1{font-size:min(10.3vw,16.5vh)}
 .pitch p{max-width:31ch;font-size:clamp(17px,1.5vw,25px);line-height:1.28;letter-spacing:-.035em;font-weight:500}
 .goto{display:flex;justify-content:space-between;align-items:center;background:var(--ma-ink);color:var(--ma-acid);font-size:15px;font-weight:650;width:max-content;gap:35px;padding:13px 18px;margin-top:28px}
 .goto:hover{background:var(--ma-bone);color:var(--ma-ink)}
 .goto span{font-size:21px;line-height:1}
 .pack{position:relative;display:grid;place-items:center;isolation:isolate;background:#eaeaea;overflow:hidden}
-.pack img{width:min(50vw,calc(100svh - 160px));z-index:-1;display:block}
+.pack img{z-index:-1;display:block}
 .reg{position:absolute;inset:23px;display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto;pointer-events:none}
 .pack .ma-stripes{position:absolute;right:5%;bottom:7%;height:26px;width:15%}
 .pack .vert{position:absolute;writing-mode:vertical-rl;right:3.3%;top:15%;letter-spacing:.14em}
 #ui{background:#070914;color:#f1f3eb;padding:clamp(24px,5vh,80px) var(--pad);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
 .lab header{padding-bottom:18px;border-bottom:1px solid #484e67}
-.lab .wind,.lab .ma-disc,.readout .value,.app-check{color:var(--ma-acid)}
+.lab .wind,.lab .ma-disc,.readout .value{color:var(--ma-acid)}
 .lab .ma-disc{font-size:22px}
-.labgrid{display:grid;grid-template-columns:30% 1fr;gap:6vw;align-items:center}
+.labgrid{display:grid;align-items:center}
 .stations h2,.overline{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#bcc2da;margin-bottom:16px}
 .stations button{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;width:100%;border-top:1px solid #40465f;padding:20px 16px}
 .stations button:last-child{border-bottom:1px solid #40465f}
@@ -61,8 +60,7 @@ section{min-height:calc(100svh - var(--nav))}
 .chart svg{width:100%;height:100%;display:block}
 .ticks{display:flex;justify-content:space-between;color:#c1c6de}
 .lab footer{border-top:1px solid #484e67;padding-top:20px}
-.app-check{width:100px;height:16px}
-#game{position:relative;display:grid;background:#263332 center /cover no-repeat url(low-tide.png);overflow:hidden}
+#game{position:relative;display:grid;background:#263332 center /cover no-repeat url(low-tide-field.jpg);overflow:hidden}
 .hud{padding:clamp(20px,3vw,54px);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:60px;position:relative;min-height:485px}
 .mission{background:#090b10f2;color:#fff;min-width:245px;padding:13px 19px 16px;border-left:5px solid var(--ma-acid)}
 .mission .micro{color:var(--ma-acid)}
@@ -70,8 +68,7 @@ section{min-height:calc(100svh - var(--nav))}
 .reticle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:42px;display:grid;place-items:center;filter:drop-shadow(0 1px 3px #000)}
 .reticle span{position:absolute;width:4px;height:4px;background:white}
 .reticle b{color:#fff;font-size:32px}
-.hud .target{position:absolute;left:79%;top:36%;display:flex;align-items:center;gap:8px;filter:drop-shadow(0 1px 4px #000);transform:translate(-50%,-50%)}
-.target i{background:var(--ma-acid);border:2px solid #141600;width:17px;height:17px;transform:rotate(45deg)}
+.hud .target{position:absolute;display:flex;align-items:center;filter:drop-shadow(0 1px 4px #000)}
 .target span{padding:5px 8px;color:white;background:var(--ma-ink)}
 .hudlow{display:flex;justify-content:space-between;align-items:end;width:100%;gap:16px}
 .scanner{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:55%}
@@ -82,8 +79,7 @@ section{min-height:calc(100svh - var(--nav))}
 .statusbar{display:flex;gap:3px;margin-top:8px}
 .statusbar i{height:9px;flex:1;background:var(--ma-acid)}
 .statusbar i:last-child{background:#555966}
-.hud.done .target i,.hud.done .reticle b{color:var(--ma-cyan)}
-.hud.done .target i{background:var(--ma-cyan)}
+.hud.done .reticle b{color:var(--ma-cyan)}
 .hud.done:before{content:'';position:absolute;left:0;right:0;height:3px;background:var(--ma-cyan);top:100%;animation:sweep .62s ease-out;pointer-events:none}
 @keyframes sweep{from{top:0}}
 @media(prefers-reduced-motion:reduce){.hud.done:before{animation:none}}
@@ -100,74 +96,54 @@ section{min-height:calc(100svh - var(--nav))}
  nav a,.filter button{font-size:13px;padding:8px 13px}
  #web{grid-template-columns:1fr;grid-template-rows:auto 1fr}
  .pitch{padding:18px 22px;gap:24px}
- .pitch h1{font-size:clamp(48px,13.3vw,96px);margin:12px 0}
+ .pitch h1{font-size:clamp(46px,13.3vw,96px);margin:12px 0}
  .pitch h1 br{display:none}
  .pitch p{max-width:37ch;font-size:16px}
  .pitch footer{display:none}
- .pack{min-height:290px}
- .pack img{width:min(82vw,48svh);padding:14px 0}
- .pack .vert{font-size:10px;right:4%}
+ .pack .vert{font-size:10px}
  .goto{margin-top:16px;padding:11px 16px;font-size:14px}
  .reg{inset:13px}
- .labgrid{grid-template-columns:1fr;gap:34px}
  .stations{display:grid;grid-template-columns:repeat(3,1fr)}
  .stations h2{grid-column:1/-1}
- .stations button{padding:12px 8px;border-bottom:1px solid #40465f;gap:5px}
+ .stations button{border-bottom:1px solid #40465f}
  .stations button b{font-size:16px}
  .stations button span{font-size:11px}
- .value{font-size:clamp(74px,18vw,120px)}
  .direction{font-size:12px}
- .lab footer{gap:15px}
- .app-check{width:56px;flex-shrink:0}
  .chart{height:21svh}
  #game{background-position:66% center}
- .hud .target{left:77%;top:40%}
  .mission{min-width:0}
  .mission h2{font-size:21px}
  .status{min-width:104px}
  .hudlow{gap:8px}
  #scan{font-size:14px;padding:14px 11px;gap:8px}
- #image img{height:calc(100svh - 212px)}
 }
-@media(max-width:390px){.pitch h1{font-size:13.6vw}.stations button b{font-size:14px}.stations button span{font-size:10px}.direction{max-width:100px}.lab header .micro{font-size:10px}.hud{padding:15px}#scan:before{display:none}.filter button,nav a{padding:8px 10px}}
+@media(max-width:390px){.pitch h1{font-size:12.7vw}.stations button b{font-size:14px}.stations button span{font-size:10px}.direction{max-width:100px}.lab header .micro{font-size:10px}.hud{padding:15px}#scan:before{display:none}.filter button,nav a{padding:8px 10px}}
 
 .spill{position:absolute;width:clamp(68px,8.5vw,150px);top:62%;right:0;transform:translateX(46.66%);z-index:2;pointer-events:none}
-.pitch .ma-display{font-weight:770}
 .ma .value{letter-spacing:-.048em}
 .stations button{position:relative}
-.stations button[aria-pressed=true]:after{content:"";position:absolute;right:15px;bottom:19px;width:13%;max-width:52px;height:14px;background:repeating-linear-gradient(-32deg,currentColor 0 2px,transparent 2px 6px)}
 .ma .chart{margin-right:28px}
 .ticks{margin-right:28px}
 .scale{position:absolute;top:-.5em;bottom:-.5em;right:-28px;display:flex;flex-direction:column;justify-content:space-between;font-size:12px;color:#c1c6de}
 #phase .ma-hatch{height:12px;width:48px}
-.hud.done .mission{border-color:var(--ma-cyan)}
 .hud.done #phase{color:var(--ma-cyan)}
-@media(max-width:980px){
- .stations button[aria-pressed=true]:after{display:none}
-}
 @media(max-width:780px){
- .pitch{padding-block:clamp(20px,3.8vh,64px);gap:clamp(28px,5vh,68px)}
- .pitch h1{margin:.28em 0}
+ .pitch{padding-block:clamp(20px,3.8vh,64px)}
  .spill{top:auto;bottom:0;right:14%;transform:translateY(50%) rotate(90deg);width:74px}
- .pack{min-height:320px}
- .pack img{margin:34px 0 30px}
- .lab .data{align-items:end}
 }
 @media(max-width:450px) and (min-height:970px){
  .pitch h1{font-size:23vw}
  .pitch h1 br{display:initial}
  .pack img{width:90vw}
 }
-.pitch h1{letter-spacing:-.05em}
 @media(min-width:781px) and (max-width:920px){.pitch p{width:calc(100% - 34px)}}
-@media(max-width:390px){.spill{right:5%;width:52px}.pitch h1{font-size:13.05vw}nav{gap:1px}nav a{padding:9px 8px}}
+@media(max-width:390px){.spill{right:5%;width:52px}nav{gap:1px}nav a{padding:9px 8px}}
 @media(max-width:335px){.pitch{padding-bottom:32px}.spill{right:7%}.stations button{padding-inline:6px}.direction{font-size:11px}}
 /* Title and play use different graphic densities. */
 .opening{background:#070910;color:var(--ma-acid);position:relative;display:grid;grid-template-columns:42% 54% 4%;padding:clamp(24px,6svh,85px) var(--pad);isolation:isolate;min-height:520px}
 .opening:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(#253052 1px, transparent 1px) left top/7px 7px;opacity:.38;mask-image:linear-gradient(180deg,black,transparent 58%,black)}
 .opening .copy{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:32px;position:relative;z-index:1}
-.opening .badge{height:20px;width:78px;background-color:var(--ma-acid);color:var(--ma-ink)}
-.opening h2{font-size:min(17vw,27svh);font-weight:780;line-height:.77;letter-spacing:-.08em;margin-left:-.043em}
+.opening h2{margin-left:-.043em}
 .opening .smallline{color:#f3f5ef;font-size:clamp(12px,1vw,18px);margin-top:24px;letter-spacing:.065em}
 .start{width:clamp(236px,22vw,420px);height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-weight:700;font-size:18px;position:relative}
 .start:hover{background:#fff}
@@ -176,7 +152,7 @@ section{min-height:calc(100svh - var(--nav))}
 .sheet{position:relative;min-width:0;display:grid;grid-template-rows:1fr auto;row-gap:16px;align-items:stretch}
 .photo{position:relative;background:var(--ma-acid);overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 82%,8% 82%,8% 76%,0 76%)}
 .photo:before,.photo:after{content:'';position:absolute;inset:0}
-.photo:before{background:center right 17% /cover no-repeat url(low-tide.png);filter:grayscale(1) contrast(1.7);mix-blend-mode:multiply}
+.photo:before{background:center right 17% /cover no-repeat url(low-tide-field.jpg);filter:grayscale(1) contrast(1.7);mix-blend-mode:multiply}
 .photo:after{background:linear-gradient(transparent 75%,rgba(9,11,16,.6) 75%) 0 0 / 4px 4px}
 .sheet .reg{z-index:1;color:white;inset:16px 16px 48px;mix-blend-mode:difference}
 .sheet .post{justify-content:space-between}
@@ -184,8 +160,6 @@ section{min-height:calc(100svh - var(--nav))}
 .sheet .ma-check{width:23%;height:16px}
 .sheet .blast{position:absolute;top:6%;left:-7%;width:35%;color:var(--ma-pink)}
 .sheet .track{position:absolute;top:52%;right:-2%;height:12%;width:46%;background:var(--ma-blue);color:var(--ma-acid);padding:10px;display:flex;align-items:center;justify-content:space-between}
-.track .ma-disc{font-size:clamp(22px,3vw,48px)}
-.track .ma-hatch{width:54%;height:100%}
 .sidecode{writing-mode:vertical-rl;justify-self:end;align-self:start;display:flex;align-items:center;gap:14px}
 .sidecode i{height:7vh;width:12px;background:currentColor}
 .back{background:var(--ma-ink);color:var(--ma-bone);padding:10px 13px;font-size:13px;font-weight:650;position:absolute;right:3vw;top:3vw}
@@ -193,11 +167,9 @@ section{min-height:calc(100svh - var(--nav))}
 @media(max-width:780px){
  .opening{grid-template-columns:1fr;grid-template-rows:auto minmax(270px,1fr);gap:24px;min-height:650px;padding-block:26px}
  .opening .copy{gap:23px}
- .opening h2{font-size:clamp(52px,19.5vw,120px);line-height:.91}
  .opening h2 br{display:none}
  .opening .smallline{margin-top:14px}
  .opening .sheet{margin-left:4%}
- .opening .track{right:-2%}
  .sidecode{display:none}
  .start{height:46px;font-size:16px}
  .back{top:auto;bottom:88px;right:20px}
@@ -211,9 +183,168 @@ section{min-height:calc(100svh - var(--nav))}
 #closePrompt{background:var(--ma-ink);color:var(--ma-acid);padding:10px 12px;font-size:14px;min-width:78px}
 #promptBody{line-height:1.55;white-space:pre-wrap;margin-top:20px}
 @media(max-width:420px){.filter button{padding:9px 7px;font-size:12px}.filter{gap:1px}}
+/* Printed marks share shapes with the display instruments. */
+svg:not(.wind){fill:currentColor}
+.trio{width:clamp(112px,11vw,200px)}
+.brand .wind{margin-right:-.15em}
+.exposure{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:100%;height:auto;pointer-events:none;color:#fc4813}
+.toolprint{position:absolute;top:9%;left:8%;width:21%}
+.pitch h1.ma-display{font-weight:810;letter-spacing:-.05em;line-height:.85;margin-block:.29em}
+.brand{font-weight:790;letter-spacing:-.048em}
+.packsign{position:absolute;right:6%;bottom:18%;width:7%}
+.pack .ma-stripes{width:20%;bottom:9%}
+.pack img{width:min(49vw,calc(100svh - 148px));mask-image:linear-gradient(to right,transparent,#000 6%,#000 97%,transparent), linear-gradient(to bottom,transparent,#000 1%,#000 98.5%,transparent);mask-composite:intersect}
+.pack{background:#ebebed}
+.pack .vert{right:4%}
+.pitch .meta{display:flex;align-items:center;gap:12px}
+.pitch .meta svg{width:clamp(42px,4vw,85px)}
+/* Instrument */
+.lab header .trio{width:100px}
+.lab header .mark{display:flex;align-items:center;gap:24px}
+.lab header .strip{width:clamp(62px,10vw,170px);height:15px}
+.stations button{display:grid;grid-template-columns:clamp(36px,4.2vw,72px) 1fr;gap:6px clamp(10px,1.3vw,26px);align-items:center;padding:clamp(14px,2.4vh,24px) 14px}
+.stations button svg{grid-row:span 2;width:100%;display:block}
+.stations button span{align-self:end}
+.stations button b{align-self:start;font-weight:730}
+.stations button[aria-pressed=true] span:after{font:800 16px/1 var(--ma-sans)}
+.rose{width:clamp(92px,10.6vw,180px);color:var(--ma-acid)}
+.rose .fine{color:#8e9bbf}
+.compass{display:flex;align-items:center;gap:clamp(10px,1.4vw,38px)}
+.direction{padding-bottom:0}
+.data .value{font-weight:800;letter-spacing:-.068em}
+.data .value small{font-weight:570;letter-spacing:-.055em}
+#ui{gap:26px}
+.labgrid{gap:5vw;grid-template-columns:31% 1fr}
+.readout .overline{margin-bottom:5px}
+#range{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-top:24px}
+#range .range-name{color:#b4bfd9;letter-spacing:.04em}
+#range .cap{color:var(--ma-cyan)}
+#range .cap:before{content:"";display:inline-block;width:.5em;height:.8em;margin-inline-end:.65em;background:currentColor}
+.readout .ticks{font-size:clamp(11px,.8vw,15px)}
+.lab footer{gap:18px}
+.instrument{display:flex;gap:16px;align-items:center}
+.instrument svg{width:160px;color:var(--ma-acid)}
+.lab footer .ma-check{width:64px;height:16px}
+/* Print and play */
+.copy .badge-symbol{width:42px}
+.opening .copy h2{line-height:.84;font-weight:810;font-size:min(15.7vw,26svh);letter-spacing:-.065em}
+.sheet .blast{width:48%;top:7%;left:-5%}
+.sheet .track{height:11%;width:35%;right:-2%;top:60%}
+.sheet .track svg{width:100%;display:block}
+.trackmark{width:clamp(136px,18vw,345px);margin-top:24px}
+.reticle{width:clamp(66px,6.6vw,126px);color:white;filter:drop-shadow(0 1px 3px #000)}
+.reticle svg{width:100%}
+.reticle b{font-size:25px}
+.reticle b,.reticle span{position:absolute}
+.hud.done .reticle{color:var(--ma-cyan)}
+.mission{display:flex;align-items:center;gap:16px;border:0;padding:16px 21px 14px 14px}
+.mission .site{width:48px;color:var(--ma-acid)}
+.hud.done .mission .site{color:var(--ma-cyan)}
+.mission h2{margin-top:4px}
+.mission #phase{gap:8px}
+.status .gas{width:21px;vertical-align:middle;display:inline-block;margin-right:8px}
+.status{min-width:175px}
+.hud .target{gap:0;left:68%;top:51%;transform:translateY(-50%)}
+.target svg{color:var(--ma-acid);width:46px;filter:drop-shadow(0 1px 3px #000)}
+.hud.done .target svg{color:var(--ma-cyan)}
+.target span{padding:7px 10px}
+.hud.done #scan{background:var(--ma-cyan)}
+.hud.done #scan:hover{background:white}
+.hud.done .target span{color:var(--ma-cyan)}
+.scanlog{border-top:1px solid #7d8f98;padding-top:10px;margin-top:10px;display:flex;gap:14px;align-items:center}
+.scanlog svg{width:98px;color:var(--ma-cyan)}
+.hud:not(.done) .scanlog{display:none}
+.receipt{position:absolute;left:clamp(20px,3vw,54px);bottom:calc(50% - 110px);height:175px;color:#0d171a;pointer-events:none}
+.done .receipt{color:var(--ma-cyan);filter:drop-shadow(0 0 3px #162429)}
+#art{flex:1;min-height:0}
+.versions{display:flex;align-items:center;gap:8px;background:var(--ma-ink);padding:4px}
+.versions button{padding:7px 14px;font:600 14px/1.3 var(--ma-mono)}
+.versions button[aria-pressed=true]{color:var(--ma-ink);background:var(--ma-acid)}
+.versions button:hover{outline:1px solid var(--ma-bone)}
+#image{gap:10px;justify-content:space-between}
+#image img{height:calc(100svh - 202px)}
+@media(max-width:980px){
+ .labgrid{grid-template-columns:32% 1fr;gap:4vw}
+ .value{font-size:clamp(72px,10vw,90px)}
+ .direction{font-size:11px}
+ .stations button{padding:19px 13px}
+}
+@media(max-width:780px){
+ .labgrid{grid-template-columns:1fr;gap:28px}
+ .lab header .strip{display:none}
+ .pack{min-height:300px}
+ .pack img{width:min(86vw,48svh);padding:0}
+ .pack .toolprint{top:9%;left:8%;width:22%}
+ .pitch h1.ma-display{margin:.35em 0;letter-spacing:-.058em}
+ .pitch{gap:22px}
+ .lab footer .ma-check{display:none}
+ .instrument svg{width:90px}
+ #ui{padding:24px clamp(15px,4vw,36px)}
+ .stations button{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:12px 9px}
+ .stations button svg{width:31px;height:31px}
+ .stations button b,.stations button span{align-self:unset}
+ .stations button[aria-pressed=true] span:after{font-size:11px}
+ .stations h2{margin-bottom:10px}
+ #range{gap:10px;font-size:11px;margin-top:15px}
+ .value{font-size:clamp(72px,17vw,116px)}
+ .rose{width:clamp(58px,15vw,108px)}
+ .direction{font-size:10px}
+ .opening .sheet .blast{width:36%}
+ .trackmark{display:none}
+ .hud .target{left:66%;top:40%}
+ .receipt{left:16px;height:125px}
+ .mission{padding:12px;gap:11px}
+ .mission .site{width:34px}
+ .status{min-width:112px}
+ .copy .badge-symbol{width:30px}
+ .hudlow .scanner{max-width:none}
+ .hudlow .status .gas{width:17px;margin-right:1px}
+ #image img{height:calc(100svh - 234px)}
+}
+@media(max-width:390px){
+ .lab .value{font-size:18vw}
+ #range{font-size:10px}
+ .lab footer{font-size:11px}
+ .instrument{display:none}
+ .lab .stations button{padding:12px 7px}
+ .hudlow .status{min-width:92px;padding:10px 8px}
+ .receipt{height:96px}
+ .mission h2{font-size:19px}
+ .mission .micro{font-size:11px}
+ .target svg{width:34px}
+}
+@media(max-width:780px){
+ .opening .copy h2{font-size:min(15.5vw,14vh)}
+ .pack img{margin:40px 0 34px}
+}
 </style></head>
 <body class="ma">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wind" viewBox="0 0 42 32"><path d="M0 10 10 0H40L30 10H0M0 21l9-9h22l-9 9H0M0 32l9-9h14l-9 9H0"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+ <symbol id="wind" viewBox="0 0 42 32"><path d="M0 10 10 0H40L30 10H0M0 21l9-9h22l-9 9H0M0 32l9-9h14l-9 9H0"/></symbol>
+ <!-- A break in the wave returns in the station marks and the survey stamp. -->
+ <g id="marsh"><path d="M0 18h14L19 4h6l-5 14h4L29 4h6l-5 14h4L39 4h6l-5 14h8l-5 6H0ZM0 28h48l-4 5H0ZM0 37h40l-4 5H0Z"/></g>
+ <g id="pier"><path d="M2 14h44v8H2zm6 11h6v21H8zm26 0h6v21h-6zM17 25h14l-7 11Z"/><circle cx="24" cy="6" r="5"/></g>
+ <g id="caldera"><path d="M0 41 16 16H33L48 41H37L28 25H20L11 41ZM15 41 24 28 33 41ZM14 2h7v10h-7ZM26 2h7v10h-7Z"/></g>
+ <g id="stations"><use href="#marsh"/><use href="#pier" x="61"/><use href="#caldera" x="122"/></g>
+ <g id="rotor">
+  <path id="vane" d="M3 19 21 3V-17A19 19 0 0 1 36 2L15 21Z"/>
+  <use href="#vane" transform="rotate(120)"/><use href="#vane" transform="rotate(240)"/>
+ </g>
+ <g id="letters">
+  <path d="M0 0h9v3H3v4h6v3H0ZM12 0h3v7h6v3h-9ZM17 0h4v4h-4ZM24 0h4v3h3V0h4v10h-4V6h-3v4h-4ZM38 0h11v3h-4v7h-3V3h-4ZM56 0h4v6h6v4H56ZM62 0h4v3h-4ZM69 0h11v4l-3 3h-2v3h-3V4h-3ZM83 0h4v4h3V0h4v7h-4v3h-3V7h-4Z"/>
+ </g>
+ <g id="beam"><use href="#letters"/><use href="#letters" transform="translate(201 10) rotate(180)"/><use href="#letters" x="212"/></g>
+ <g id="bars"><path d="M0 0H2V-24H0ZM8 0H10V-12H8ZM16 0H18V-12H16ZM24 0H26V-12H24ZM32 0H34V-12H32Z"/></g>
+ <g id="ruler"><use href="#bars"/><use href="#bars" x="40"/><use href="#bars" x="80"/><use href="#bars" x="120"/><use href="#bars" x="160"/><use href="#bars" x="200"/><use href="#bars" x="240"/><use href="#bars" x="280"/></g>
+ <g id="sweep"><path d="M0-29H4V-13H0ZM0 13H4V29H0ZM-29-2H-13V2H-29ZM13-2H29V2H13Z"/><circle r="5"/></g>
+ <g id="course">
+  <circle r="29" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 7"/>
+  <use href="#sweep"/>
+ </g>
+ <g id="rise"><path d="M-39-4a39 39 0 0 1 78 0H18a18 18 0 0 0-36 0ZM-39 1h78v8h-78ZM-34 14h68v6h-68ZM-24 25h48v5h-48Z"/></g>
+</defs>
+</svg>
 <div class="toolbar">
 <strong><i class="ma-disc" aria-hidden="true"></i>Graphic Realism</strong>
 <nav aria-label="Visual studies"><a href="#web">Website</a><a href="#ui">App</a><a href="#game">Game</a><a href="#image">Images</a></nav></div>
@@ -221,54 +352,84 @@ section{min-height:calc(100svh - var(--nav))}
 <section id="web" aria-label="Website study">
 <div class="pitch">
 <svg class="spill" viewBox="0 0 120 96" aria-hidden="true"><path fill="currentColor" d="M56 0h8v8h-8zM64 8h16v16H64zM32 24h32v16H32zM80 24h16v16H80zM96 16h8v8h-8zM40 40h8v16h-8zM64 40h16v16H64zM48 56h16v16H48zM80 56h8v8h-8zM64 72h8v8h-8zM16 40h8v8h-8zM112 32h6v6h-6zM8 32h4v4H8zM88 80h4v4h-4z"/></svg>
-<header><div class="brand row"><svg class="wind" aria-hidden="true"><use href="#wind"/></svg>SQUALL</div><i class="ma-check" aria-hidden="true"></i></header>
+<header><div class="brand row"><svg class="wind" aria-hidden="true"><use href="#wind"/></svg>SQUALL</div><svg class="trio" aria-hidden="true" viewBox="0 0 170 48"><use href="#stations"/></svg></header>
 <div>
 <div class="micro ma-code row"><i class="ma-hatch" aria-hidden="true"></i>FIELD SERIES &nbsp;/&nbsp; 07</div>
 <h1 class="ma-display">WIND<br> TRACE</h1>
 <p>Record the sound of a storm, from the first gust to the last drop of rain.</p>
 <a class="goto" href="#ui">Open field monitor <span aria-hidden="true">↗</span></a>
 </div>
-<footer class="micro ma-code"><span>ACOUSTIC RECORDER</span><span>WX–07</span></footer>
+<footer class="micro ma-code"><span class="meta"><svg class="" aria-hidden="true" viewBox="0 0 94 10"><use href="#letters"/></svg>ACOUSTIC RECORDER</span><span>WX–07</span></footer>
 </div>
 <figure class="pack">
-<img src="recorder.png" alt="Off-white field recorder with a perforated microphone, yellow 07 plate and orange loop">
+<img src="recorder-field.jpg" alt="Off-white field recorder with a perforated microphone, yellow 07 plate and orange loop">
 <div class="reg" aria-hidden="true"><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i></div>
-<span class="micro vert ma-code">SQUALL INSTRUMENTS</span><i class="ma-stripes" aria-hidden="true"></i>
+<svg class="toolprint" aria-hidden="true" viewBox="0 0 124 78">
+ <use href="#rotor" transform="translate(22 24) scale(.57)"/>
+ <use href="#letters" transform="translate(53 16) scale(.68)"/>
+ <use href="#letters" transform="translate(116 35) rotate(180) scale(.68)"/>
+ <use href="#ruler" transform="translate(3 55) scale(.36 .3)"/>
+</svg>
+<svg class="exposure" aria-hidden="true" viewBox="0 0 600 570">
+ <g opacity=".84" transform="translate(9 407) rotate(-13)">
+ <use href="#sweep" transform="translate(45 0) scale(.78)"/>
+ <path d="M75 0h38l5 -9 6 22 5 -33 7 28 7 -8h38" fill="none" stroke="currentColor" stroke-width="2"/>
+ <use href="#beam" transform="translate(78 19) scale(.32)"/>
+ <use href="#ruler" transform="translate(410 0) scale(.75 .65)"/>
+ <use href="#course" transform="translate(382 0) scale(.75)"/>
+ <use href="#letters" transform="translate(410 9) scale(.7)"/>
+ </g>
+</svg>
+<svg class="packsign" aria-hidden="true" viewBox="-31 -31 62 62"><use href="#course"/></svg><span class="micro vert ma-code">SQUALL INSTRUMENTS</span><i class="ma-stripes" aria-hidden="true"></i>
 </figure>
 </section>
 <section class="lab" id="ui" aria-label="Field monitor app study" hidden>
 <header><div class="brand row"><svg class="wind" aria-hidden="true"><use href="#wind"/></svg>SQUALL</div>
-<div class="micro ma-code row"><i class="ma-disc" aria-hidden="true"></i>FIELD MONITOR</div></header>
+<div class="mark"><i class="ma-check strip" aria-hidden="true"></i><div class="micro ma-code row"><i class="ma-disc" aria-hidden="true"></i>FIELD MONITOR</div></div></header>
 <div class="labgrid">
 <div class="stations" role="group" aria-label="Wind stations">
 <h2 class="ma-code">Stations / 03</h2>
-<button aria-pressed="true"><span class="micro ma-code">WX–07</span><b>Salt Marsh</b></button>
-<button aria-pressed="false"><span class="micro ma-code">WX–12</span><b>North Pier</b></button>
-<button aria-pressed="false"><span class="micro ma-code">WX–18</span><b>Caldera</b></button>
+<button aria-pressed="true"><svg class="" aria-hidden="true" viewBox="0 0 48 48"><use href="#marsh"/></svg><span class="micro ma-code">WX–07</span><b>Salt Marsh</b></button>
+<button aria-pressed="false"><svg class="" aria-hidden="true" viewBox="0 0 48 48"><use href="#pier"/></svg><span class="micro ma-code">WX–12</span><b>North Pier</b></button>
+<button aria-pressed="false"><svg class="" aria-hidden="true" viewBox="0 0 48 48"><use href="#caldera"/></svg><span class="micro ma-code">WX–18</span><b>Caldera</b></button>
 </div>
 <div class="readout" aria-live="polite">
 <div class="ma-code overline" id="report"></div>
 <div class="data">
 <div class="ma-display value"><span id="velocity"></span><small> m/s</small></div>
-<div class="ma-code micro direction">DIRECTION<b id="bearing"></b></div></div>
+<div class="compass">
+<svg class="rose" viewBox="-54 -54 108 108" aria-hidden="true">
+ <circle stroke="currentColor" stroke-width=".8" fill="none" class="fine" r="44"/>
+ <g stroke="currentColor" class="fine" id="roseTicks"></g>
+ <path d="M0-51 5-40H-5Z"/>
+ <path id="needle" d="M0-35 16 17 0 8 -16 17Z" />
+ <circle r="3" cy="0" fill="#070914"/>
+</svg>
+<div class="ma-code micro direction">DIRECTION<b id="bearing"></b></div></div></div>
 <div class="chart"><div class="scale ma-code" aria-hidden="true"><span>28</span><span>21</span><span>14</span><span>07</span><span>00</span></div><svg viewBox="0 0 600 160" preserveAspectRatio="none" id="windchart" role="img"></svg></div>
 <div class="micro ticks ma-code"><span>12:00</span><span>12:15</span><span>12:30</span><span>12:45</span><span>13:00</span></div>
+<div class="micro ma-code" id="range"><span><span class="range-name">MIN </span><span id="min"></span> m/s</span><span><span class="range-name">MAX </span><span id="max"></span> m/s</span><span class="cap">13:00 UTC</span></div>
 </div>
 </div>
-<footer class="micro ma-code"><span>DEMO DATA &nbsp; / &nbsp; 1 HOUR &nbsp; / &nbsp; UTC</span><i class="ma-check app-check" aria-hidden="true"></i></footer>
+<footer class="micro ma-code"><span>DEMO DATA &nbsp; / &nbsp; 1 HOUR &nbsp; / &nbsp; UTC</span><div class="instrument"><svg class="" aria-hidden="true" viewBox="0 0 306 10"><use href="#beam"/></svg><i class="ma-check" aria-hidden="true"></i></div></footer>
 </section>
 <section id="game" aria-label="Game menu and HUD study" hidden>
 <div class="opening">
  <div class="copy">
- <div class="row ma-code micro"><i class="ma-hatch badge" aria-hidden="true"></i> SURVEY &nbsp; / &nbsp; 01</div>
- <div><h2 class="ma-display">LOW<br> TIDE</h2><p class="ma-code smallline">TIDAL OBSERVATORY</p></div>
+ <div class="row ma-code micro"><svg class="badge-symbol" aria-hidden="true" viewBox="-40 -45 80 77"><use href="#rise"/></svg> SURVEY &nbsp; / &nbsp; 01</div>
+ <div><h2 class="ma-display" aria-label="Low Tide">LOW<br> TIDE</h2><p class="ma-code smallline">TIDAL OBSERVATORY</p><svg class="trackmark" aria-hidden="true" viewBox="0 0 306 10"><use href="#beam"/></svg></div>
  <button class="start ma-signal" id="start">Begin survey <i class="ma-hatch" aria-hidden="true"></i></button>
  </div>
  <figure class="sheet">
  <div class="photo" role="img" aria-label="The moon framed by a circular opening in the observatory"></div>
  <div class="reg" aria-hidden="true"><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i><i class="ma-register"></i></div>
- <svg class="blast" viewBox="0 0 180 72" aria-hidden="true"><path fill="currentColor" d="M0 16h72v24H0zM72 0h32v16H72zM104 16h16v16h-16zM72 40h16v16H72zM88 56h16v16H88zM136 24h8v8h-8zM164 14h4v4h-4z"/></svg>
- <div class="track" aria-hidden="true"><i class="ma-disc"></i><i class="ma-hatch"></i></div>
+ <svg class="blast" viewBox="0 0 320 94" aria-hidden="true">
+ <use href="#rise" x="48" y="46"/>
+ <use href="#beam" transform="translate(108 12) scale(.65)"/>
+ <use href="#ruler" transform="translate(108 49) scale(.65 .85)"/>
+ <path d="M108 60h44V82h-44ZM160 60h22v22h-22ZM190 60h22v11h-22ZM220 60h11v11h-11Z"/>
+</svg>
+<div class="track" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="0 0 170 48"><use href="#stations"/></svg></div>
  <figcaption class="row post micro ma-code"><i class="ma-stripes" aria-hidden="true"></i> LT — 01 <i class="ma-check" aria-hidden="true"></i></figcaption>
  </figure>
  <div class="sidecode ma-code micro"><i></i> COASTAL RESEARCH &nbsp; // &nbsp; SECTOR 07</div>
@@ -276,20 +437,32 @@ section{min-height:calc(100svh - var(--nav))}
 <div class="hud" hidden>
 <button class="back" id="back">Menu</button>
 
-<div class="mission" role="status"><div class="ma-code micro row" id="phase"><i class="ma-hatch" aria-hidden="true"></i>01 &nbsp; / &nbsp; LOW TIDE</div><h2 id="objective">Scan the observatory</h2></div>
-<div class="reticle" aria-hidden="true"><b class="ma-disc"></b><span></span></div>
-<div class="target"><i></i><span id="distance" class="micro ma-code">41 M</span></div>
+<div class="mission" role="status"><svg class="site" aria-hidden="true" viewBox="-40 -45 80 77"><use href="#rise"/></svg><div><div class="ma-code micro row" id="phase"><i class="ma-hatch" aria-hidden="true"></i>01 &nbsp; / &nbsp; LOW TIDE</div><h2 id="objective">Scan the observatory</h2>
+<div class="scanlog micro ma-code">LT–01 <svg class="" aria-hidden="true" viewBox="0 0 306 10"><use href="#beam"/></svg></div>
+</div></div>
+<svg class="receipt" aria-hidden="true" viewBox="0 0 35 230">
+ <use href="#letters" transform="translate(34 0) rotate(90) scale(.75)"/>
+ <use href="#ruler" transform="translate(4 0) rotate(90) scale(.715 .55)"/>
+ <use href="#sweep" transform="translate(17 213) scale(.45)"/>
+</svg>
+<div class="reticle" aria-hidden="true"><svg class="" aria-hidden="true" viewBox="-32 -32 64 64"><use href="#sweep"/></svg><b class="ma-disc"></b><span></span></div>
+<div class="target"><svg viewBox="0 0 48 48" aria-hidden="true">
+ <path d="M24 7 41 24 24 41 7 24Z" fill="none" stroke="currentColor" stroke-width="2"/>
+ <path d="M24 15 33 24 24 33 15 24Z" stroke="#101317" stroke-width="2"/>
+ <path d="M37 23H48V25H37Z"/>
+</svg><span id="distance" class="micro ma-code">41 M</span></div>
 <div class="hudlow">
 <div class="scanner"><button type="button" class="ma-signal" id="scan">Scan structure</button></div>
-<div class="status ma-code micro">O₂ &nbsp; 80%<div class="statusbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="status ma-code micro"><svg class="gas" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 9H13V31H3ZM18 9H28V31H18ZM5 3H11V7H5ZM20 3H26V7H20Z"/></svg> O₂ &nbsp; 80%<div class="statusbar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
 </div>
 </div>
 </section>
 <section id="image" aria-label="Artwork studies" hidden>
-<img id="art" src="squall.png" alt="SQUALL wind survey poster featuring a ceramic android with a moth inside its ear capsule">
+<img id="art" aria-live="polite" src="squall-field.jpg" alt="SQUALL wind survey poster featuring a ceramic android with a moth inside its ear capsule">
+<div class="versions" role="group" aria-label="Graphic treatment"><button aria-pressed="false">Quiet</button><button aria-pressed="true">Field edition</button></div>
 <div class="filter" role="group" aria-label="Select artwork">
 <button aria-pressed="true">Poster</button><button aria-pressed="false">Landscape</button><button aria-pressed="false">Product</button>
-<button type="button" class="promptButton">Prompt ↗</button>
+<button type="button" class="promptButton" aria-haspopup="dialog">Prompt ↗</button>
 </div>
 </section>
 </main>
@@ -309,6 +482,8 @@ window.addEventListener('hashchange',switchView);
 switchView();
 function select(group,index){all(group+' button[aria-pressed]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))}
 const sites=[['Salt Marsh','14.8','NW'],['North Pier','8.6','NNE'],['Caldera','21.3','WSW']];
+$('#roseTicks').innerHTML=Array.from({length:64},(_,i)=>
+ '<path transform="rotate('+(i*360/64)+')" d="M0-48V-'+(i%8?44:37)+'" stroke-width="'+(i%8?1:2)+'"/>').join('');
 function station(index){
  const [name,speed,bearing]=sites[index];
  select('.stations',index);
@@ -318,6 +493,9 @@ function station(index){
  const chart=$('#windchart');
  const values=Array.from({length:60},(_,i)=>Math.min(27,Math.max(1,Number(speed)+Math.sin(i*.27+index*4)*3.2+Math.cos(i*.75+index)*1.8+Math.sin(i*77)*2.1)));
  values[59]=Number(speed);
+ $('#needle').setAttribute('transform','rotate('+({NW:315,NNE:22.5,WSW:247.5})[bearing]+')');
+ $('#min').textContent=Math.min(...values).toFixed(1);
+ $('#max').textContent=Math.max(...values).toFixed(1);
  chart.setAttribute('aria-label',name+' wind speed from '+Math.min(...values).toFixed(1)+' to '+Math.max(...values).toFixed(1)+' metres per second over the last hour.');
  chart.innerHTML=values.map((v,i)=>'<rect x="'+(10*i+1)+'" width="7" y="'+(160-160/28*v)+'" height="'+(160/28*v)+'" fill="'+(i===59?'var(--ma-cyan)':'var(--ma-acid)')+'"/>').join('');
 }
@@ -327,7 +505,7 @@ function toggleGame(running){
  $('.hud').hidden=!running;
  const control=running?$('#scan'):$('#start');
  control.focus({preventScroll:true});
- window.scrollTo(0,0);
+ control.scrollIntoView({block:"nearest"});
 }
 $('#start').onclick=()=>toggleGame(true);
 $('#back').onclick=()=>toggleGame(false);
@@ -338,12 +516,22 @@ $('#scan').onclick=()=>{
  $('#distance').textContent=done?'SAVED':'41 M';
 };
 const gallery=[['squall',$('#art').alt],['low-tide','Elevated red-orange tidal station with the moon framed by a circular opening over dark wetlands'],['recorder',$('.pack img').alt]];
-all('.filter button[aria-pressed]').forEach((b,i)=>b.onclick=()=>{select('.filter',i);$('#art').src=gallery[i][0]+'.png';$('#art').alt=gallery[i][1]});
+let artwork=0,field=true;
+function showArtwork(){
+ select('.filter',artwork);
+ select('.versions',Number(field));
+ $('#art').src=gallery[artwork][0]+(field?'-field.jpg':'.png');
+ $('#art').alt=gallery[artwork][1]+(field?' with '+['a wind barb over the storm collar','a crescent scale and wave marks','an instrument scale beside the orange switch'][artwork]:'');
+}
+all('.filter button[aria-pressed]').forEach((b,i)=>b.onclick=()=>{artwork=i;showArtwork()});
+all('.versions button').forEach((b,i)=>b.onclick=()=>{field=Boolean(i);showArtwork()});
+showArtwork();
 const prompts=["Use case: stylized-concept\nMake a finished vertical 4:5 sci-fi campaign poster, full bleed, for an original weather survey unit called SQUALL. Art direction inspired by modern Marathon graphic realism. Aim for the impact of a two-ink motorsport print with a physically convincing industrial design photograph inside it.\nComposition: a dead-flat fluorescent chartreuse field. Across the upper fifth, set “SQUALL” once in enormous tightly spaced black uppercase grotesk, all six letters legible, almost touching the side margins. A single atmospheric survey android fills the lower right, shown from shoulders up in crisp left profile, leaning into a headwind. Crop hard at the shoulder and right edge. Leave a wedge of bare chartreuse ahead of its face.\nDesign: an eerily serene, bone-white ceramic humanlike face with one fine dark seam below the eye. A dramatically oversized, smooth white rounded rectangular instrument housing forms the back of the skull. One smoked translucent ear cartridge reveals a delicate orange moth suspended inside. Two thin black wind vanes extend back. A black ribbed pressure seal compresses into a voluminous, windblown, ink-black ripstop storm collar. Low raking studio light catches a few rain beads and the weave. Minimize part count. Place a bold black “07” on the white housing with a short row of calibration ticks beneath it, printed in perspective. A small vermilion pull tab repeats the moth color.\nIn the open space on the lower left, set “WIND SURVEY” in compact black mono capitals with one simple black wind barb. Only the text “SQUALL”, “07” and “WIND SURVEY”. No other lettering, existing insignia, game characters, watermarks, weapons, HUD borders, neon glow, gradients in the backdrop or poster mockup.", "Use case: stylized-concept\nCreate a wide 16:9 desktop wallpaper of an abandoned tidal observatory at low tide, in the graphic realism of modern Marathon. Original setting. No title, words, numbers, logos or interface.\nSee it from ankle height across dark mirror-still water. A single monumental, vermilion-orange rectangular building on four slim black piers cantilevers into the frame from the right, with a startlingly large circular cutout all the way through its face, perfectly framing a pale moon in overcast daylight. Keep the whole circular opening visible. The structure occupies the middle-right, away from the top edge. The left third is almost empty pale celadon fog and faint layers of distant mountains for desktop icons. Its orange reflection fragments in pools of water. The foreground is dense with small claret-colored wet grasses and charcoal volcanic gravel.\nMake this read as a few bold shapes from a distance, with physically grounded finishes up close. Carefully aligned seams on broad painted precast panels, matte black inner lining in the circular aperture, rain runoff below a few seams, a fine maintenance stair and a tiny bone-white entry door for scale. Place a single short group of large white tide ticks directly on the nearest pier. Diffuse cool early morning light and deep occlusion under the building. Eerily quiet. A thin band of white pollen hangs perfectly level above the water. Cinematic environmental concept art with the precision of architectural photography. No people, lens flares, floating graphics or neon illumination.", "Use case: product-mockup\nMake a square, full-bleed studio product photograph of one original handheld storm recorder, a piece of expedition audio equipment, for a high-end industrial design website. Modern Marathon inspired graphic realism. Cut the silhouette cleanly against a perfectly even, very light neutral gray seamless studio field. A soft faint contact shadow beneath. The whole device is inside frame with 8% margin.\nA dramatic three-quarter view, like a floating design model rotated 22 degrees clockwise. Its long axis runs from lower left to upper right. Heroic scale. A thick off-white ceramic rectangular cassette body with rounded industrial corners. A fat black, perforated cylindrical wind microphone spans the top edge between two clean, oversize bone-white lugs. The front is dominated by a perfectly flat acid chartreuse yellow green replaceable plate with a large black industrial sans-serif number \"07\" screen printed on it, two tiny black registration crosses and a small cluster of abstract vertical barcode stripes. An offset black ridged thumb dial and a small oblong orange switch on the exposed flank. A short vivid orange woven wrist loop protrudes from the bottom. Smoked translucent graphite undercarriage with hints of circuitry. Crisp, believable part separations. Make it feel tactile, valuable and a little strange. Tight industrial design, unexpected proportions, no superfluous panels. Broad softbox lighting reveals matte shell, fine mesh, subtle highlights.\nOnly readable text is \"07\". No external typography, labels, logo, watermarks, props, hands, screens, scene, people, border, saturated colored light or glow."];
+const fieldPrompts=["Use case: precise-object-edit. Make a stunning limited run graphic edition of this exact original vertical poster. Keep the proportions, crop, title \"SQUALL\" spelled exactly once clear and large, \"07\", \"WIND SURVEY\", profile, head housing, vanes, orange moth, rain droplets, ripstop and fluorescent chartreuse field intact. Give this beautiful ceramic sculpture one brilliant dark oval eye with a fine white angular pupil under that serene near-closed lid, a tiny paired burnt orange signal stamp following the cheek seam. Densely art-direct the symbols like an industrial Japanese racing poster. A great white broken wind barb cuts across the black folded collar in perspective, small paired orange port marks on the rim, little groups of black directional feathers, square cells and tiny machine glyphs around the 07, printed on housing. A second flat print layer on the lower field: echo the wind barb as repeated wedge and wing emblems, two rows of compact illegible invented block script, graduated halftone wind dots and pin register symbols stretch across the jacket and into the air at a slight rising angle towards right. An orange reading line with little flutter ticks cuts through a patch of black. Add extraordinary fine offset print texture without degrading the beautiful materials and main type. Keep coherent strong negative space just ahead of nose. No literal words other than the three locked strings. Do not lose or obscure the moth.", "Use case: precise-object-edit. The exact same wide 16:9 desktop wallpaper of a flooded tidal observatory, now its operational edition. Preserve all framing and colors, calm mountains, soft pale grey left third for icons, orange vermilion building, tiny white door, stair, open dark circular aperture with perfectly framed moon, wet claret grass and reflection. Strengthen material atmosphere in the foreground with tiny razor blade grass seed heads and a few very fine luminous horizontal mist layers between the piers. The design addition is architectural graphic realism. One enormous warm white abstract segmented crescent transect and a few bold separate gauge strokes painted along the left exterior edge of orange circular opening, chopped by panel gaps. On the right by the door are two weighty offset midnight navy tidal wave symbols, long aligned little groups of bone-white block glyphs and industrial stencils of varying weights, tiny calibrated dots and ladder of compressed invented script at service access. Carry dark markings far down to pier height against white tide scale. Two tiny black and acid yellow hazard bands on stair landing. Vary scale with the greatest quantity around human access. Keep vast planes of orange, reflections should register paint. Age markings with runoff. Only prints fixed to surfaces. No horizon graphic, flying UI, legible words, numbers, watermarks or characters.", "Use case: precise-object-edit. Precision graphic realism product photograph. Upgrade this exact square storm recorder image. Preserve silhouette, floating angle and framing on pale gray. Same four screws, tight black perforated mesh microphone, chartreuse plate, ivory shell, dark clear bottom, orange switch and loop. Absolutely preserve huge bold \"07\". This is now the instrument actually issued to a weather crew. Apply crisp, original symbols to the device with immaculate industrial restraint in the arrangement and real density in selected areas. A bold black broken wind-barb emblem and nested black dot scales descend along the left edge of the acid yellow plate. One compact row of varied machine glyphs and three tiny calibration pictograms line a lower edge. Precise ivory tick marks and bright orange hairline on the ridged thumb wheel, fine black calibration marks on case adjacent. Dark oblong emboss on the orange switch. A white angular stamp just visible beneath the smoked cover and orange braid band. Physically printed on the parts, each in perspective, precise deep shadows and beautiful fine construction. Keep healthy blank plate around 07. No floating or off-device graphics, no extra words or numbers. Product is pristine, art-directed and valuable."];
 $('.promptButton').onclick=()=>{
  const selected=$('.filter button[aria-pressed="true"]');
- $('#promptTitle').textContent=selected.textContent+' prompt';
- $('#promptBody').textContent=prompts[all('.filter button[aria-pressed]').indexOf(selected)];
+ $('#promptTitle').textContent=selected.textContent+(field?' · Field edition':' · Quiet');
+ $('#promptBody').textContent=prompts[artwork]+(field?'\n\nFIELD EDITION EDIT\n\n'+fieldPrompts[artwork]:'');
  $('#promptDialog').showModal();
  $('#promptDialog').scrollTop=0;
 };

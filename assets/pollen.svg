@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 560" width="1200" height="560" fill="#121522">
+<title>Exchange · pollen transfer graphics</title>
+<desc>Six emblems, two rows of invented notation, inspection and carrier labels, and a repeating strip. Only the captions and service notes have literal readings.</desc>
+<defs>
+  <!-- All machine characters sit on a 12-unit line. The writing has no translation. -->
+  <path id="a" d="M0 0h8v4H3v4h5v4H0zM5 5h6v2H5z"/>
+  <path id="b" d="M0 0h4v8h3V0h4v12H0zM5 0h1v5H5z"/>
+  <path id="c" d="M0 0h7l4 4v3H6V4H0zM0 6h4v2h7v4H0z"/>
+  <path id="d" d="M0 0h3v3h5V0h3v5H7v2h4v5H8V9H3v3H0V7h4V5H0z"/>
+  <path id="e" fill-rule="evenodd" d="M0 0h11v9H8v3H3V9H0zM3 3v3h5V3z"/>
+  <path id="f" d="M0 0h3v9h5v3H0zM5 0h6v7H5z"/>
+  <path id="g" d="M0 0h11v3H6v9H2V3H0zM8 5h3v7H8z"/>
+  <path id="h" d="M0 2h3V0h5v2h3v3H7v7H4V5H0zM0 7h2v5H0zM9 7h2v5H9z"/>
+  <g id="word"><use xlink:href="#a"/><use xlink:href="#f" x="13"/><use xlink:href="#d" x="26"/><use xlink:href="#e" x="39"/><use xlink:href="#e" x="52"/></g>
+  <g id="answer"><use xlink:href="#h"/><use xlink:href="#c" x="13"/><use xlink:href="#g" x="26"/><use xlink:href="#b" x="39"/><use xlink:href="#d" x="52"/></g>
+  <g id="line"><use xlink:href="#word"/><circle cx="70" cy="6" r="2"/><use xlink:href="#answer" x="77"/><use xlink:href="#c" x="142"/><use xlink:href="#a" x="155"/><use xlink:href="#f" x="175"/><use xlink:href="#d" x="188"/></g>
+  <g id="facet"><path d="M-2-14L-9-44Q0-55 9-44L2-14Z"/></g>
+  <g id="quarter"><use xlink:href="#facet"/><use xlink:href="#facet" transform="rotate(30)"/><use xlink:href="#facet" transform="rotate(60)"/></g>
+  <g id="bloom"><use xlink:href="#quarter"/><use xlink:href="#quarter" transform="rotate(90)"/><use xlink:href="#quarter" transform="rotate(180)"/><use xlink:href="#quarter" transform="rotate(270)"/></g>
+  <path id="lift" d="M-48-46H48V-22H-48ZM-48-12H22V12H-48ZM-48 22H-4V46H-48Z"/>
+  <g id="sieve">
+    <path d="M-50-37H50L13 8H-13ZM-36-50H36V-42H-36Z"/>
+    <path d="M-21 17h9v9h-9zm16 0h10v9H-5zm17 0h9v9h-9zm-25 16h9v9h-9zm17 0h9v9H4z"/>
+  </g>
+  <g id="split"><path fill-rule="evenodd" d="M-5-48A48 48 0 0 0-5 48V18A19 19 0 0 1-5-18ZM5-48A48 48 0 0 1 5 48V18A19 19 0 0 0 5-18Z"/><circle r="10"/></g>
+  <g id="shed"><path d="M-47-46H-17V16L-47-14ZM-10-46H20V46L-10 16ZM27-46H48V-8L27 13Z"/><circle cx="-32" cy="25" r="14"/></g>
+  <g id="drift"><path d="M-50-12V-41H20L50-12ZM-50 24V-3H20L50 24ZM-50 45V33H-5V45Z"/><circle cx="42" cy="39" r="7"/></g>
+  <pattern id="particles" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.8"/><circle cx="9" cy="9" r="2.8"/></pattern>
+  <pattern id="steps" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h8v8H0zM8 8h8v8H8z"/></pattern>
+  <pattern id="scale" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 0h2v30H0zM6 0h1v11H6zm6 0h1v11h-1zm6 0h1v11h-1zm6 0h1v11h-1z"/></pattern>
+  <g id="sequence">
+    <use xlink:href="#bloom" transform="translate(24 31) scale(.46)"/>
+    <use xlink:href="#line" transform="translate(58 8) scale(.93 1)"/>
+    <path d="M58 25H244V29H58ZM58 34H171V38H58Z"/>
+    <use xlink:href="#word" transform="translate(58 42) scale(.9)"/>
+    <use xlink:href="#answer" transform="translate(180 42) scale(1 -1) translate(0 -12)"/>
+    <circle cx="136" cy="48" r="5"/><circle cx="151" cy="48" r="5"/>
+    <use xlink:href="#lift" transform="translate(270 31) scale(.46)"/>
+  </g>
+</defs>
+<rect width="1200" height="560" fill="#ffcf19"/>
+<g font-family="monospace" font-size="16" font-weight="bold">
+  <text x="24" y="33">EXCHANGE   /   POLLEN TRANSFER</text><text x="690" y="33">SLEEVE + LID</text><text x="1176" y="33" text-anchor="end">FAMILY   03</text>
+  <path d="M24 49H1176M24 210H1176M24 436H1176" fill="none" stroke="#121522" stroke-width="2"/>
+  <g id="emblems" transform="translate(0 130)">
+    <use xlink:href="#bloom" x="84"/><use xlink:href="#lift" x="223"/><use xlink:href="#sieve" x="362"/>
+    <use xlink:href="#split" x="501"/><use xlink:href="#shed" x="640"/><use xlink:href="#drift" x="779"/>
+    <path d="M870-50h306V50H870z" fill="#121522"/>
+    <g fill="#ffcf19"><use xlink:href="#bloom" transform="translate(914 0) scale(.65)"/><use xlink:href="#line" transform="translate(964 -30) scale(.99)"/>
+    <text x="964" y="5">BAY 3   /   TRAP B</text><text x="964" y="27">RETURN EMPTY</text></g>
+  </g>
+  <g id="notation">
+    <use xlink:href="#line" transform="translate(24 235) scale(3.12 3.42)"/>
+    <use xlink:href="#answer" transform="translate(24 288) scale(3.12 3.42)"/>
+    <use xlink:href="#word" transform="translate(252 329) scale(3.12 -3.42)"/>
+    <path d="M470 288H646V329H470Z" fill="url(#particles)"/>
+    <text x="24" y="362">01     INTAKE OPEN</text><text x="244" y="362">02     MESH LOADED</text><text x="470" y="362">03     LOST SIGNAL</text>
+    <path d="M24 375H646V404H24Z" fill="url(#scale)"/>
+    <path d="M24 377H646" stroke="#121522" stroke-width="2"/>
+    <rect x="234" y="373" width="28" height="36" fill="#f34121"/>
+    <path d="M238 377H258L248 390Z"/>
+  </g>
+  <g id="dispatch" transform="translate(687 235)">
+    <path d="M0 0H490V174H0Z" fill="#fff9e2"/>
+    <path d="M0 0H121V174H0Z" fill="#f34121"/>
+    <use xlink:href="#sieve" x="60" y="65"/>
+    <path d="M12 128H109V156H12Z" fill="url(#steps)"/>
+    <text x="138" y="32" font-size="25">FILTER  /  3B</text>
+    <text x="138" y="62">MESH INTACT</text><text x="138" y="82">SEAL BROKEN</text>
+    <text x="138" y="102">CARRIER UNKNOWN</text>
+    <use xlink:href="#split" transform="translate(424 63) scale(.98)"/>
+    <use xlink:href="#line" transform="translate(139 127) scale(1.65 2.4)"/>
+  </g>
+  <g id="tape" transform="translate(12 457)"><use xlink:href="#sequence"/><use xlink:href="#sequence" x="294"/><use xlink:href="#sequence" x="588"/><use xlink:href="#sequence" x="882"/></g>
+  <path fill="url(#steps)" d="M0 528H1200V560H0Z"/>
+</g>
+</svg>

@@ -2,9 +2,15 @@
 
 The weather survey sets the visual direction. Wind shapes the android’s posture and collar. A wind barb identifies the unit, and the number follows the curve of its instrument housing. The moth gives the viewer a reason to look twice.
 
-[View the poster](squall.png)
+[View the quiet poster](squall.png)
 
-## Prompt used with built-in image generation
+## Field edition
+
+[Open the new image](squall-field.jpg) · [Compare both](field.html#squall) · [Edit prompt](field-prompts.md#squall)
+
+Read the wind barb under the title, then follow the much larger white one around the collar. Smaller pairs of strokes pick up the direction of the vanes. Keep the moth distinct from both the seal and the printed ink.
+
+## Quiet edition prompt for built-in image generation
 
 ```text
 Use case: stylized-concept

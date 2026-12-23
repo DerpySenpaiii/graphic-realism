@@ -1,8 +1,20 @@
 # Graphic Realism
 
-A single Codex skill for original logos, artwork, websites, app interfaces and games. It pairs bold shapes and deliberate color with believable materials, scale and function. Bungie’s modern *Marathon* is one influence.
+A Codex skill for original characters, worlds, identities, campaigns, interfaces and games. It pairs bold shapes and deliberate color with believable materials, scale and function. Bungie’s modern *Marathon* is one influence.
 
-![Six examples of different company identities and color palettes](../references/identity-color.png)
+![After the Tide, nine workers on a vanished sea](../references/tide/lineup.jpg)
+
+Open [After the Tide](../references/tide.html) in a browser from a local copy. Pick a worker and choose **Pair** to compare early and finished renders. Switch to **Face** and use the arrow keys to study all nine optical designs. The [cast notes](../references/tide.md) trace each worker back to a different Runner and explain the revisions. The [generation prompts](../references/tide-prompts.md) document how each shot was made.
+
+![Nine portraits showing differences in gaze, face construction and materials](../references/tide/portraits.jpg)
+
+[Take apart the skating print](../references/tide.html#timing) to see how a graphic crosses a figure. The [timing marks](../assets/tide.svg) are editable. Compare [nine older studies with their new Field editions](../references/field.html) or read the [notes on symbol density](../references/field.md).
+
+## Pollen Exchange
+
+![Carry, a poster featuring a red polymer courier and a broken dispatch seal](../references/carry.jpg)
+
+Open [Pollen Exchange](../references/exchange.html) from a local copy. Switch between the photograph, headline and full print. [Compare the eye studies](../references/exchange.html#eyes), read the invented symbols and try the field display. [See the early and final images](../references/exchange.md) or [read the prompts](../references/exchange-prompts.md).
 
 ## Install
 
@@ -20,19 +32,38 @@ Download the ZIP and extract it. Place the folder containing `SKILL.md` at `~/.a
 
 The skill opens the relevant local guide for each task. It treats shapes, lettering and palettes as independent design choices. For visual work it compares successive renders and keeps improvements that preserve function and legibility.
 
+## Reference library
+
+| Design problem | Study |
+| --- | --- |
+| Make the cast recognizable at a distance | [Nine finished figures](../references/tide.md) and [the comparison gallery](../references/tide.html) |
+| Give a manufactured face an expression | [Eyes](../references/eyes.md) and [nine Runner silhouettes](../references/runners.md) |
+| Make a place change how someone moves | [Locations and variants](../references/zones.md) and [encounters](../references/encounters.md) |
+| Give two organizations different voices | [Factions](../references/identities.md), [packaging and manufacturers](../references/identities-supply.md), [people and AI](../references/world.md) |
+| Show what a mechanism does | [Products and vehicles](../references/objects.md) |
+| Combine actual type, symbols and illegible writing | [The decal sheet](../references/marks.md) and [cinematic, editorial and gameplay framing](../references/direction.md) |
+
+![Four matched eye treatments](../references/eyes.jpg)
+
+The [source guide](../references/sources.md) and individual studies link to the original work. Release coverage was checked through 23 December 2026. Run `python3 scripts/check_library.py` from the repository to check resource reachability and local links offline.
+
 ## Studies
+
+![Six equipment labels with individual pictograms and invented scripts](../references/faction-tags.png)
+
+See how [six signatures](../references/identity-color.png) become [equipment labels](../assets/factions.svg) and [a contract menu](../references/faction-menu.png). Open [the identity guide](../references/logos.md) for the construction of each system.
 
 ![First Touch before and after the symbol pass, and the assembly graphics of One to One](../references/print-study.jpg)
 
 [Poster workflow](../references/posters.md) covers composition, simulated ink and the placement of graphic details. The [symbol sheet](../assets/symbols.svg) contains 18 individually grouped vector marks. The illustrated examples are studies for making new work.
 
-![Original rescue shell with a focused gaze and pale sculpted features](../references/shell-study.jpg)
+![Rescue shell with a hollow diamond in the eye and the same shape beyond the harbor](../references/shell-field.jpg)
 
 [Synthetic faces](../references/shells.md) shows how a shell can hold an expression without skin texture. The [comparison procedure](../references/refine.md) covers visual testing. The [production sources](../references/sources.md) distinguish the original artists’ accounts from the specific choices made here.
 
 Open [the preview](../references/preview.html) in a browser from your local copy to try the website, dashboard and game studies. Style references are local. Actual image generation and other tools depend on your setup.
 
-The original color studies include [an equipment marking](../references/rill.png), [laboratory packaging](../references/orra.png) and [a faction menu](../references/faction-menu.png).
+Compare the [winch markings](../references/field.html#rill) and [laboratory packaging](../references/field.html#orra). Each company has its own way of printing secondary information.
 
 ## License and credits
 
@@ -42,4 +73,4 @@ Some examples use AI-generated imagery. See the [production notes](../references
 
 ## Privacy
 
-The bundled HTML preview runs locally. It uses no analytics, cookies, external fonts or remote image requests. Opening an external citation visits the linked site. Using the skill with an AI service or publishing the preview online is separate and subject to the services you choose.
+All HTML previews run locally. They use no analytics, cookies, external fonts or remote image requests. Opening an external citation visits the linked site. Using the skill with an AI service or publishing the preview online is separate and subject to the services you choose.

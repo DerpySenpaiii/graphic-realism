@@ -1,0 +1,92 @@
+# After the Tide
+
+Nine workers keep a coastline running after the sea has gone. This is an original cast. Each study takes a different design question from [one Runner](runners.md) and gives it a new body, profession and graphic identity.
+
+[Open the gallery](tide.html) to switch between early renders, finished bodies and portraits. Select a character and use **Pair** to compare, or the arrow keys to keep a view and change character. Choose **Lineup** to check recognition at small size. For an image prompt start with one entry below and open its individual files. [Generation prompts](tide-prompts.md) document the actual iterations.
+
+![Hush, Breaker, Parallax, Pip, Lure, Suture, Kick, Moor and Shear in reading order](tide/lineup.jpg)
+
+## Direct a new cast
+
+1. **Cover the names and ignore hue.** Can you find the still one with the moving hand, the one whose sight extends past the head, the one about to spring? Distinguish proportions, balance, joint angles and gaps between masses before choosing a palette.
+2. **Compare the faces alone.** Give each a different way of looking and a different place for the viewer to look back. Keep the forms attractive in a quiet crop. A beautiful machine might depend on a precisely seated lens, a vulnerable tilt or the gap between the jaw and collar.
+3. **Choose who printed each layer.** Big marks survive a turn. A family of smaller signs leads to a second discovery. The close-ups also test marks printed across the image or seen through a different plane of focus. See [symbol placement](marks.md).
+4. **Transfer one relationship.** For a new character, change the duty, contour, face mechanism, clothing pattern and source of movement. If a cast looks like color variants of one person, exchange the actions. A body that can do every job equally well may need more specialization.
+
+![Nine close-ups showing a different optical construction for each worker](tide/portraits.jpg)
+
+## Hush
+
+[Body](tide/hush.jpg) · [Face](tide/hush-face.jpg) · [Before and after](tide.html#hush-pair) · [Assassin](runners.md#assassin)
+
+**How little motion reveals a listener?** The body narrows to split slippers while a pleated sound collector opens behind the skull. The lips take the tension of a red filament. The eye is a broken red arc buried under a lavender ceramic lid. Read down the fingers to a spool. The first black hood swallowed the fold at thumbnail size. A gray sweep now breaks over each pleat. Compare its width with the narrow printed column behind the thread.
+
+For a new quiet body, choose a tiny act of concentration and a much larger structure that could amplify it. Preserve the thin gap between hands and mouth.
+
+## Breaker
+
+[Body](tide/breaker.jpg) · [Face](tide/breaker-face.jpg) · [Before and after](tide.html#breaker-pair) · [Destroyer](runners.md#destroyer)
+
+**Where does a blow go?** The amber wedge housing three light cells barely clears the collar. An orange shoulder leads into a visible elbow bearing, sleeve, piston and steel striking face. Compression continues through the trousers and boots. The first smooth cylinders made the figure feel toy-sized. Bolts, worn contact edges and a stamp that crosses an actual joint recovered scale. The plum crescent remains larger than the entire face signal.
+
+For a different heavy character, trace one force all the way to the ground. Contrast flexible knit or quilting with what cannot give.
+
+## Parallax
+
+[Body](tide/parallax.jpg) · [Face](tide/parallax-face.jpg) · [Before and after](tide.html#parallax-pair) · [Recon](runners.md#recon)
+
+**How far can an eye be from its face?** The caliper moves the pupil almost another head's width beyond the mouth. The first bar seemed suspended. A dark bracket, yellow dial and fine jaw seam connect it to the porcelain head. The wide triangular blue smock lets two thin springs emerge in a much wider stride. The yellow tape answers the horizontal bar. An intermediate blue ground nearly erased the coat, so the light backdrop returned.
+
+For a new instrument wearer, draw the pivot and counterweight before detailing the lens. One familiar expressive feature can carry the rest of the face.
+
+## Pip
+
+[Body](tide/pip.jpg) · [Face](tide/pip-face.jpg) · [Before and after](tide.html#pip-pair) · [Rook](runners.md#rook)
+
+**Can an inventory of spare parts express tenderness?** A tilted hoist head listens to a conch. Compare the suspended droplet, round red optic and little square inspection socket. Salt affected every part equally on the first body. Now a bright cobalt hand, segmented white label and orange thumb reveal a replacement. A gauge down one flipper and laundry symbols on the waders come from different owners.
+
+Give another old unit one immaculate part. In a portrait check that its own sensors and gesture carry the moment. An early close-up introduced another face and was discarded.
+
+## Lure
+
+[Body](tide/lure.jpg) · [Face](tide/lure-face.jpg) · [Before and after](tide.html#lure-pair) · [Thief](runners.md#thief)
+
+**What connects a huge soft sleeve to a tiny hard finger?** Trapped air stretches printed hooks around each arm. Braided loops echo the air chambers. The finger supports a fishing decoy with a pink optic like its handler's. Pink rings slide high under the lids. A restrained smile lifts the smooth cheek. The first cloth legs lost the sudden change of material below the waist. The exposed pink knee and tension rods carry the same precision down to a single toe.
+
+Try a handler and an animal that briefly attend to each other. Match one detail across both. Make the empty space between them active.
+
+## Suture
+
+[Body](tide/suture.jpg) · [Face](tide/suture-face.jpg) · [Before and after](tide.html#suture-pair) · [Triage](runners.md#triage)
+
+**How can care read through severe geometry?** A long white coat and a vertical reservoir hold still. Only the tweezers and eyes converge on a seahorse. The pale face now has a composed brow, swept silver hair, two green intervals under the lids and a translucent jaw edge. An intermediate coat read like a sheet of pharmacy illustrations. A divided disc, a narrow vertical script and a great arc at the hem restored rank and economy. The last pass removed unreliable numerical graduations from both vessels.
+
+On a new precision worker give a patient or specimen the smallest space and the strongest local contrast. Follow the line of sight before adding any glow.
+
+## Kick
+
+[Body](tide/kick.jpg) · [Face](tide/kick-face.jpg) · [Before and after](tide.html#kick-pair) · [Vandal](runners.md#vandal)
+
+**What stops and what keeps moving?** The skater's planted blade and compressed front knee stop first. A chrome arm, dark bob and silk tapes carry the turn. An earlier shouting design competed with the pose. This comparison starts from the new skating composition. The exposed jaw pivot, burgundy neck tendons, cast cheek and small blue square inside the iris make the face feel manufactured while preserving its beauty. The cheek diamonds recur at wrist, shoulder and skate.
+
+[Switch between layers](tide.html#timing) or [study the action plate](tide/turn.jpg), then [the timed image](tide/timed.jpg) and [the removable timing layer](../assets/tide.svg). The orange graphic near the top passes over hair and open air. A finer passage cuts across metal and cloth without bending. The near diamonds lose focus. One small white station picks up the planted hand. For a different fast figure, follow one point of contact through the graphic layer and reserve the face for the direction of travel.
+
+## Moor
+
+[Body](tide/moor.jpg) · [Face](tide/moor-face.jpg) · [Before and after](tide.html#moor-pair) · [Sentinel](runners.md#sentinel)
+
+**Can a protector claim space while remaining still?** The broad bell of the hips is made of separate flotation cells. Two short aqua intervals in brass, a raised lacquered chin and the slant of the hat make a level gaze. The first beacon touched the boot. Moving it outside the stance gave the tether a direction. A fine chart on the center float disappeared at small sizes, so a navy wave returned. A map can be much larger in the portrait.
+
+For another guardian show what the stance protects. Check the relationship between the farthest device and the nearest extremity with all color removed.
+
+## Shear
+
+[Body](tide/shear.jpg) · [Face](tide/shear-face.jpg) · [Before and after](tide.html#shear-pair) · [Bishop](runners.md#bishop)
+
+**Where is the stored energy?** One silver hand carries weight between legs folded almost past the head. A red rotary iris looks out through a faceted beak. White script runs up a scarlet textile collar, much tighter than the wave cut into the shin graphic. The open blades first made a strong but ambiguous diagonal. One yellow line and a few frayed fibers at the hinge supplied a job and an instant.
+
+For a coiled machine choose the moment just before a change. Check the contacts and the spaces between moving parts. A plausible still cannot prove mechanical clearance through an entire movement.
+
+## Compare with care
+
+These are separate generated shots. Hair, serials, lens reflections, finger positions and local construction can change between views. Use them for art direction. For continuity work lock a model sheet, redraw required graphics as vectors and verify every view before production. An isolated render and an expressive crop serve different purposes.

@@ -2,9 +2,15 @@
 
 A wide wallpaper can use the same graphic hierarchy as a poster. The building takes the place of the headline. A doorway establishes scale and tide marks give the pier a purpose. The open left side leaves space for desktop icons.
 
-[View the wallpaper](low-tide.png)
+[View the quiet wallpaper](low-tide.png)
 
-## Prompt used with built-in image generation
+## Field edition
+
+[Open the new image](low-tide-field.jpg) · [Compare both](field.html#low-tide) · [Edit prompt](field-prompts.md#low-tide)
+
+From the [survey view](preview.html#game), the great arc reads from far away. The pier marks only resolve on approach. Match the color reflected in the water when repainting a facade. Protect the moon, doorway and pale sky.
+
+## Quiet edition prompt for built-in image generation
 
 ```text
 Use case: stylized-concept

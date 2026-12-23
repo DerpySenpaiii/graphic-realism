@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pollen Exchange · Graphic Realism</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111320;color:#fff9e2;font:16px/1.35 Arial,sans-serif}
+main{width:min(100%,1520px);margin:auto;padding:clamp(12px,3vw,44px)}
+header,nav,.tools,.controls,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer,.tools{justify-content:space-between}
+header{margin-bottom:20px;border-bottom:1px solid #474954;padding-bottom:14px}
+h1{font-size:clamp(22px,3vw,42px);letter-spacing:-.055em;margin:0}
+nav a,button,footer a{color:inherit;background:transparent;font:600 14px/1.3 monospace;text-decoration:none;padding:11px 12px;border:1px solid #616374;cursor:pointer}
+a:hover,button:hover{border-color:white}
+a[aria-current],button[aria-pressed=true],#inspect{background:#ffcf19;color:#111320;border-color:#ffcf19}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+h2{font-size:clamp(18px,2vw,27px);letter-spacing:-.035em;margin:0}
+p{margin:12px 0 16px;max-width:76ch;color:#dbdce3}
+.art{display:block;width:100%;height:auto}
+[hidden],.photo .ink,.photo .extra,.title .extra{display:none!important}
+#campaign{position:relative;isolation:isolate}.overprint{filter:grayscale(1) contrast(2);mix-blend-mode:multiply}
+#campaign svg{position:absolute;inset:0}
+.studio{display:grid;grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);gap:20px}
+.studio>img{max-height:75vh;width:100%;object-fit:contain}
+.pair{display:grid;align-content:center;gap:12px}
+.pair img{width:100%}
+#eyes{max-width:1120px;margin:auto}
+.trials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(4px,1vw,12px);margin:14px 0}
+.trials button{padding:3px 3px 6px}
+.trials button::before{content:"";display:block;aspect-ratio:664/268;margin-bottom:6px;background:url("eyes.jpg") var(--crop) / 200% auto no-repeat}
+#reading{font-size:clamp(16px,1.5vw,20px);color:inherit}
+footer{padding-top:16px;border-top:1px solid #474954;margin-top:24px}
+footer a{border:0;text-decoration:underline}
+.scene{position:relative;color:white;isolation:isolate}
+.readout,.status{display:flex;align-items:center;gap:10px;background:#111320;color:#fff9e2;padding:10px 14px;font:bold clamp(14px,1.4vw,20px)/1.2 monospace}
+.readout{position:absolute;top:3%;right:2%;border-left:6px solid #ffcf19}
+.status{position:absolute;left:2%;bottom:3%;gap:14px}
+.status svg{width:80px}
+#return{margin-top:12px}
+#message{font-size:clamp(16px,2vw,27px);font-family:Georgia,serif}
+@media(max-width:740px){nav{gap:4px}nav a,button{padding:10px 7px;font-size:13px}.studio{grid-template-columns:1fr}.scene{display:flex;flex-direction:column}.readout,.status{position:static;background:#232636}.status{flex-wrap:wrap}.status svg{width:62px}.tools{margin-bottom:8px}main{padding:10px}}
+</style>
+<main>
+<header><h1>Pollen Exchange</h1>
+<nav aria-label="Studies"><a href="#print">Print</a><a href="#signs">Marks</a><a href="#cast">Cast</a><a href="#eyes">Eyes</a><a href="#field">Field</a></nav></header>
+<section id="print">
+<div class="tools"><h2>One plate, three densities</h2>
+<div class="controls" aria-label="Print layers" role="group">
+<button aria-pressed="false" data-layer="photo">Plate</button>
+<button aria-pressed="false" data-layer="title">Title</button>
+<button aria-pressed="true" data-layer="all">Full print</button>
+</div></div>
+<p id="note" aria-live="polite">CARRY · Pollen Exchange. Filter 3B. Mesh intact. Seal broken. Carrier unknown. Three of four locks closed.</p>
+<div id="campaign" class="all">
+<img class="art" src="backlook.jpg" alt="A courier looks back at a yellow filter. Pollen spills from one synthetic eye.">
+<svg class="art" viewBox="0 0 1536 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <g id="r" fill-rule="evenodd"><path d="M0 0H107L137 25V91L107 115L142 184H84L58 121H51V184H0ZM51 37V84H86V37Z"/></g>
+ <g id="tick"><path d="M-12 0H12M0-12V12" stroke="currentColor" stroke-width="2"/></g>
+</defs>
+<g class="ink" fill="#ffcf19">
+ <path fill="#101426" d="M25 739H312L338 772V790H25Z"/>
+ <text x="36" y="776" font-family="Arial,sans-serif" font-weight="900" font-size="29" textLength="276" lengthAdjust="spacingAndGlyphs">POLLEN EXCHANGE</text>
+ <path fill="#101426" d="M25 788H788L805 809V1002H25Z"/>
+  <g id="heading" transform="translate(39 801) scale(1.025 1.02)">
+ <path d="M0 28L31 0H107L137 26V76H82V40H54V144H82V106H137V157L107 184H30L0 158Z"/>
+ <path transform="translate(141)" fill-rule="evenodd" d="M0 184L33 0H116L149 184H94L90 149H57L52 184ZM62 110H85L74 28Z"/>
+ <use href="#r" x="294"/><use href="#r" x="439"/>
+ <path transform="translate(580)" d="M0 0H57L77 69L97 0H153L104 113V184H50V113Z"/>
+ </g>
+
+</g>
+<g class="extra" fill="#121522" font-family="monospace" font-size="17" font-weight="bold">
+ <g id="receipt" transform="translate(24 26)">
+  <path d="M0 0H330V206H0Z" fill="#ffcf19"/>
+  <svg width="330" height="117" viewBox="687 235 490 174"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+  <svg x="9" y="126" width="312" height="49" viewBox="24 235 622 98"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+  <text x="9" y="195" textLength="309" lengthAdjust="spacingAndGlyphs">E / 03 – B   +   NORTH PIER</text>
+ </g>
+ <g transform="translate(44 500) rotate(-90)" font-size="14">
+  <text>DISPATCH    03    /    03</text><text y="17">SEASON ENDS IN 4 DAYS</text>
+ </g>
+ <g id="passage" fill="#ffcf19" transform="translate(598 154) rotate(90)">
+  <path d="M0 0H205V1H0ZM0 7H118V11H0ZM126 7H153V11H126ZM161 7H183V11H161Z"/>
+  <text font-size="12" x="0" y="27">LOCKS   [ 4 / 4 ]</text>
+  <text font-size="12" x="0" y="41">CLOSED  [ 3 / 4 ]</text>
+  <path d="M122 18h23v23h-23zM155 18h23v23h-23zM188 18h23v23h-23z"/>
+ </g>
+ <g color="#121522"><use href="#tick" x="48" y="571"/><use href="#tick" x="1492" y="42"/></g>
+ <g transform="translate(1511 170) rotate(90)" class="overprint">
+  <svg width="504" height="44" viewBox="0 462 588 52"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+ </g>
+ <g class="overprint" transform="translate(1125 829)">
+  <svg width="130" height="131" viewBox="24 70 120 120"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+  <svg x="130" width="130" height="131" viewBox="163 70 120 120"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+  <svg x="260" width="130" height="131" viewBox="302 70 120 120"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+  <svg y="131" width="390" height="38" viewBox="0 448 1176 114"><image href="../assets/pollen.svg" width="1200" height="560"/></svg>
+ </g>
+</g>
+</svg>
+</div></section>
+<section id="signs" hidden>
+<h2>From an object to a line of writing</h2>
+<p>Read the funnel from top to bottom. Five grains pass through. The little text under the seal is drawn from eight invented characters. Look for its repeated pairs on the tape.</p>
+<img class="art" src="../assets/pollen.svg" alt="Six emblems, two rows of invented notation, inspection and carrier labels, and a repeating strip.">
+</section>
+<section id="cast" hidden>
+<h2>Who carries what?</h2>
+<p>The same residue escapes a backpack, gathers inside a flower and catches on a lower lid. Select the eye study for a closer look.</p>
+<div class="studio"><img src="courier-field.jpg" alt="A courier braces a large filter with the straps of a blue harness."><div class="pair">
+<img src="pollinator-field.jpg" alt="A four-legged machine with a red funnel on a pipe.">
+<a href="#eyes"><img src="eyes.jpg" alt="Compare all four eye treatments at equal size."></a>
+</div></div>
+</section>
+<section id="eyes" hidden>
+<h2>Where is the courier looking?</h2>
+<p>Judge the glance in the small frames first. Switch between them to see where the lid cuts across the iris and how much of the globe stays visible.</p>
+<svg class="art" id="detail" viewBox="666 270 660 264" aria-label="Enlarged detail of the selected eyes" role="img">
+<image href="eyes.jpg" width="1328" height="536"/>
+</svg>
+<div role="group" aria-label="Eye treatments" class="trials">
+<button style="--crop:left top" data-box="2 2" aria-pressed="false" data-text="A white rectangle reflects in a round pupil. The pale wedge beside the iris makes the sideways glance clear.">Iris</button>
+<button style="--crop:right top" data-box="666 2" aria-pressed="false" data-text="A cyan dash sits on nearly black glass. Without a visible iris edge the dash could be a reflection. The direction is uncertain.">Dash</button>
+<button style="--crop:left bottom" data-box="2 270" aria-pressed="false" data-text="An indigo disc carries a flat yellow square. The pale wedge returns on the right, drawing the gaze back to the left.">Disc</button>
+<button style="--crop:right bottom" data-box="666 270" aria-pressed="true" data-text="A second square lights the center. The fine ring outside it suggests depth. Watch how the surface of the cheek changed too.">Core</button>
+</div>
+<p id="reading" aria-live="polite"></p>
+</section>
+<section id="field" hidden>
+<h2>At the service door</h2>
+<p>A simulated HUD. Find the route before opening the inspection record. The bay number and the service label do most of the work.</p>
+<div class="scene">
+<img class="art" src="exchange-field.jpg" alt="A yellow filter marked 3 hangs above red plants. A walkway leads to daylight beside a matching yellow service bay.">
+<div class="readout" id="objective">Find bay 3</div>
+<div class="status">
+<svg viewBox="0 0 84 32" aria-hidden="true" fill="#ffcf19"><path d="M0 0h26v7H0zm0 12h19v7H0zm0 12h12v7H0z"/><text x="33" y="27" font-family="monospace" font-weight="bold" font-size="31">3B</text></svg>
+<button id="inspect">Inspect seal</button>
+</div>
+</div>
+<div id="record" hidden>
+<p id="message" aria-live="polite"></p>
+<img class="art" src="../assets/pollen.svg" alt="Inspection record for filter 3B and the bay label key.">
+<button id="return">Close record</button>
+</div>
+</section>
+<footer><span>Graphic Realism &nbsp; / &nbsp; Original studies</span><a href="preview.html#image">More studies ↗</a></footer>
+</main>
+<script>
+const find=s=>document.querySelector(s)
+function show(){
+  const target=['#print','#signs','#cast','#eyes','#field'].includes(location.hash)?location.hash:'#print'
+  document.querySelectorAll('main section').forEach(section=>section.hidden=section!==find(target))
+  document.querySelectorAll('nav a').forEach(a=>a.hash===target?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+  window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',show)
+show()
+const trials=document.querySelectorAll('[data-box]')
+function compare(button){
+  find('#detail').setAttribute('viewBox',button.dataset.box+' 660 264')
+  find('#reading').textContent=button.dataset.text
+  trials.forEach(t=>t.setAttribute('aria-pressed',String(t===button)))
+}
+trials.forEach(button=>button.onclick=()=>compare(button))
+compare(find('[data-box][aria-pressed=true]'))
+const notes={photo:'The gaze goes left. Follow the eye to the yellow arc behind the shoulder.',title:'CARRY · Pollen Exchange. The shoulder takes the weight of the title. The eye and its deposit stay clear.',all:find('#note').textContent}
+document.querySelectorAll('[data-layer]').forEach(b=>b.onclick=()=>{
+  const key=b.dataset.layer
+  find('#campaign').className=key
+  find('#note').textContent=notes[key]
+  document.querySelectorAll('[data-layer]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))
+})
+function inspect(open){
+  find('#record').hidden=!open
+  find('.scene').hidden=open
+  find('#message').textContent=open?'Filter 3B · Mesh intact. Seal broken. Carrier unknown.':''
+  find(open?'#return':'#inspect').focus()
+}
+find('#inspect').onclick=()=>inspect(true)
+find('#return').onclick=()=>inspect(false)
+</script>
+</html>

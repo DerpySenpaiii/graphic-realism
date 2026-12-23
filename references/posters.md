@@ -1,8 +1,8 @@
 # Campaign posters and printed graphics
 
-For an open-ended Marathon-style poster, start with a bold type plane, a convincing physical event and grouped symbols at several scales. Look at the [density comparison](print-study.jpg) before deciding how much detail to add. Read left to right. The first two panels reuse the same art. The final panel changes both the product story and the layout. The mask retains softly curved, closed lids and a hint of ink inside the pale mouth. For character direction see [Shells](shells.md).
+For an open-ended Marathon-style poster, plan a convincing physical event, bold type and a rich field of symbols together. Design both the marks that belong in the photograph and the ones that run across it. Look at the [density comparison](print-study.jpg). Read left to right. The first two panels reuse the same art. The final panel changes both the product story and the layout. The mask retains softly curved, closed lids and a hint of ink inside the pale mouth. For character direction see [Shells](shells.md).
 
-When the brief calls for restraint, skip the symbol pass and see [SQUALL](squall.md) for a quieter composition. Follow any exclusions on lettering, labels or texture. A cinematic still, a catalogue, a company mark and an interactive screen can all use graphic realism without paper grain or a dense perimeter.
+Compare [SQUALL with wind markings](squall-field.jpg) and [Kick with a separate timing layer](tide/timed.jpg). One bends with the collar, the other crosses the body. For restraint, start from [the quiet SQUALL](squall.png). See [the original prompt](squall.md) and [Field edit](field-prompts.md#squall). Follow any exclusions on lettering, labels or texture. A cinematic still, a catalogue, a company mark and an interactive screen can all use graphic realism without paper grain or a dense perimeter.
 
 ## Find a poster idea
 
@@ -13,14 +13,18 @@ When the brief calls for restraint, skip the symbol pass and see [SQUALL](squall
 
 ## Build the image and the print
 
-- **Picture.** Brief the crop, light, part count, material boundaries and physical contact. Keep broad planes quiet. Give the shadow a clear shape. For a synthetic character, resolve the [face construction](shells.md) here.
+- **Picture.** Brief the crop, light, part count, material boundaries, printed surfaces and physical contact. A huge tonal emblem can keep a broad surface calm under smaller contrasting stamps. Give the shadow a clear shape. For a synthetic character, resolve the [face construction](shells.md) here.
 - **Ink.** For the screen-printed look, assign paper, key shadow and a few saturated inks separate jobs. Let dots grow together into solid shadow and disappear into the lit surface. Preserve some uninterrupted color. Try one strong process such as coarse screening, a second exposure, a local plate shift or a broken photocopied edge. A filter covering everything equally weakens the shapes. Keep essential type out of unstable registration.
 - **Type.** Use the exact name, including accents. Give a tightly set title and a smaller monospaced instruction different roles. Avoid inventing required print dimensions, house copy or factual specifications. Reserve space in the image for precise copy. When a headline physically wraps, folds or tears with the material, it can live in the image if verified. For editable requests, typeset it separately and match its perspective. Keep process codes, instructions and figures short. Set the small type at the final reproduction size and check actual glyphs and units.
 - **Production.** For a new bitmap, use an image tool. Build controlled symbols and exact lettering as vector or live layers where possible. If the image already works and the request is “more symbols”, keep the plate, framing and typography registered. Add a separate graphic layer. Regenerate only what needs visual change.
 
 ## Give symbols different jobs
 
-At a distance, let one bold repeated emblem or stencil interrupt an edge. At normal size, show how to open, align, lift or sense something. Close up, reveal registration crosses, sparse ticks, tiny diagrams, part IDs or a transition from dots to punched holes. Group marks in dense runs beside clear space. Vary scale and spacing boldly. Avoid evenly distributing unrelated glyphs across a face or filling every corner.
+For dense graphic fields, invented alphabets and strings of symbols, use [Marks](marks.md). Give one passage the rhythm of text even when it has no literal reading. For an existing photograph build a removable print layer unless the brief calls for a surface edit.
+
+**Carry the print through the picture.** Try a salt racer leaning into a turn. A pale spiral covers half a windbreaker, breaking into folds. Small hard versions sit on a cheek, a buckle and the far boot. Wrist and cuff carry packed rows of invented type. Now overprint a translucent violet field of staggered arcs, repeated stations and slanting text fragments. Let the field enter from beyond trim, briefly coincide with the wrist, cross empty air at the same angle and break around the gaze. One station prints at the scale of the whole hand.
+
+**Test the density.** At thumbnail size, hide the overprint. The clothing should still have its own unmistakable graphic rhythm. Restore it. The eye should travel differently. If the change is confined to the margins, enlarge a group and let it cross the main silhouette. If everything shouts, keep the signs and push a whole family closer in value to its ground.
 
 | Surface | Construction | Check |
 | --- | --- | --- |
@@ -28,7 +32,7 @@ At a distance, let one bold repeated emblem or stencil interrupt an edge. At nor
 | A carrier such as tape or a plate rim | A repeated cut and service pictograms share its angle and print margin. | Center a locator on the actual tab. Leave clearance at curves and folds. |
 | The printed sheet | A large family emblem repeats beyond trim. A registration cross or dot field anchors the opposite edge. | Sheet graphics can cross the photograph. Preserve the focal gesture, headline and necessary text. |
 
-Derive a family from the object. Reduce a latch or a wing to its characteristic joint. Repeat that cut at different sizes as a symbol, a boundary and a pattern. Test solids, reversals and screened repeats. A flat sign can imply where a fastener belongs and save modelling another part. Use the [18-mark study](symbols.png) to compare visual weight. The [grouped SVG](../assets/symbols.svg) is an optional construction example. Redraw the distinctive shapes for a new company. Keep crosshairs, bars and numbers tied to the subject. Treat illustrative codes as decoration unless verified for real use.
+Derive a family from the object. Reduce a latch or a wing to its characteristic joint. Repeat that cut at different sizes as a symbol, a boundary and a pattern. Test solids, reversals and screened repeats. A flat sign can imply where a fastener belongs and save modelling another part. Use the [18-mark study](symbols.png) to compare visual weight. The [grouped SVG](../assets/symbols.svg) is an optional construction example. Redraw the distinctive shapes for a new company. For functional diagrams tie crosshairs, bars and numbers to the subject. For abstract passages let their intervals carry the idea. Treat illustrative codes as decoration unless verified for real use.
 
 ## A worked comparison
 
