@@ -10,7 +10,7 @@ Open [the surface guide](materials.md#choose-a-surface) and [compare six example
 
 ## Frame the head
 
-When hair is visible, [choose its cut and material](hair.md) with the ear, eye and collar in view. For long synthetic hair, group fine silk-like fibers into locks that catch light together. Check where they rest on the shoulder and what lifts on a turn. In [Wake’s profile](hair/rest.jpg), the stepped cheek lock stays short while most of the length falls behind the ear. A hood or hard crown can carry the silhouette when the brief leaves the hair covered.
+Design the [cut and brow](hair.md) with the eye, ear and collar visible. Follow the step above [Reed’s eyes](hair/stamp.jpg) past the ear unit to the [ends at the waist](hair/vault.jpg). The close crown keeps its shape. The longer silk-like sections slide over each other and catch on a shoulder. A hood or hard crown can carry the silhouette on its own.
 
 ## Read the expression
 
@@ -19,6 +19,7 @@ For silk or “string” skin, [inspect the lid, cheek, nose and lips separately
 Identify the instant. What just drew their attention? Where do the eyes focus relative to the head turn? Check the tilt of the upper lids, the light under the nose, the opening between the lips and the angle from cheek to chin. These small relationships carry the emotion even when the surface has no skin detail.
 
 - **Eyes.** For a close-up open [the eye study](eyes.md) and [matched crops](eyes.jpg). Preserve orbital depth, the turn of the globe and the upper lid crossing the iris. Decide whether the viewer sees a pupil, reflection, embedded geometric aperture or an eye hidden by equipment. A thin dark accent can sharpen its outer corner. Keep both eyes aimed at the same target. For a sleeping or unassembled face, a tapering curve follows the volume of each closed lid.
+- **Eyebrows.** Check the [bare ridge](hair/ridge.jpg) before deciding how much contrast to add. In the [comparison](hair.html), switch between the small print, the clipped band and the pale rim. Keep the brow shadow, the lid edge and the fringe distinct.
 - **Profile.** Let the brow flow into a shaped bridge, a rounded tip and a delicate nostril wing. Keep the small change of plane above the upper lip. Give both lips volume and let the expression determine the gap. A glimpse of color inside that gap can imply a synthetic interior.
 - **Surface.** A thin flexible membrane can reveal a supporting rib. A rigid jaw flange can interrupt a print at its edge. Let the material inform the placement of signs. Try a broken constellation across a cheek, a second mark cut by the flange and minute paired glyphs at a knuckle. Leave enough plain surface to read the expression.
 - **Light and framing.** Cast a directional shadow across part of the face. Let bounced light reveal the far eye. A dark textile under the jaw, a hard projecting brim or a colored collar can carry the engineering. Keep the equipment subordinate to the expression. On a detached mask, a thin cut edge or mounting tabs can do that job.

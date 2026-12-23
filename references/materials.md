@@ -44,7 +44,7 @@ Bare ceramic, plastic and soft polymer can all use a dielectric base. Use finish
 
 ## Woven surfaces and exposed strands
 
-For [synthetic hair](hair.md), look for the root and a free end. In [Wake’s turn](hair/turn.jpg), the long locks catch a band of blue light and separate against the sky. The black ribs under the jaw stay seated. Fine silk skin follows the cheek and loses its grain before the contour.
+In [Reed’s portrait](hair/stamp.jpg) the short [hair](hair.md#long-hair) ends in dense, softly irregular steps against the ear unit. Fine silk skin turns over the brow, where a few orange checks sit flush. The black ribs under the jaw stay seated. In the [wide shot](hair/vault.jpg), the much longer free fibers separate from the shoulder and catch light in groups.
 
 Open [Bungie’s Midnight Decay artwork](https://images.contentstack.io/v3/assets/blte410e3b15535c144/blt0ea3049145321315/696ad725f949960008bfa242/Marathon_Midnight_Decay_Composite.jpg) at full size and follow the foreground Thief from forehead to neck. Three different scales coexist.
 

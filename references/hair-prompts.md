@@ -1,8 +1,84 @@
-# Wake · Hair study prompts
+# Hair and eyebrow prompts
 
-[Compare the portraits](hair.html) · [Read the hair guide](hair.md)
+[Compare Reed](hair.html) · [Read the guide](hair.md) · [See the earlier Wake tests](wake.html)
 
-These are the built-in image generation prompts in order. The first two results document problems. Use **Silk** and **At rest** as the preferred references. The edits also changed the face slightly. Treat the two poses as separate stills. For strict continuity, lock scale and the character model before changing the pose.
+Built-in image generation produced these original stills. Start with **Checks** for the portrait and **Split** for the action. Each edit used the original generated image of the indicated parent. The linked JPEGs are exports. Small details varied between edits. For an exact match, isolate the changing area and compare the unedited landmarks.
+
+## First surface
+
+[First surface](hair/reed.jpg) · Generated from text. The fringe and the optical shadow work, but the grain is much too visible in the shadow of the forehead.
+
+```text
+A single extraordinary frame of an original adult synthetic human from a very high budget dark science-fiction game cinematic. Landscape 3:2 intimate composition, tiny film grain and gorgeous physical light, an off-kilter close shot at the instant she looks back from underneath an enormous raised shoulder. A new original design in the spirit of Bungie's Marathon 2026 graphic realism, uncanny fabricated human beauty in the middle of a job, no existing characters or logos. One still only. Head at center and a little left, turned three quarters toward us, face subtly tipped DOWN, both eyes looking up toward camera, hair filling the right half and sweeping down out of frame. Very close, the crown can clip the top edge. Low cool mint light grazing in from the right, soft warm red bounce from the left, deep midnight shadows, a distant blown-out strip of warm fog on an almost ink blue empty background. Bold, beautiful, slightly terrifying.
+An adult woman with full high cheekbones, strong broad nose with defined nostrils, subtle dimple over the full shaped upper lip. Her entire face is made of deep dusty plum synthetic silk skin with quiet parallel microfibers that barely surface in grazing light, even on the eyelids and nose. A single articulated, flush, lighter lilac face inset steps diagonally down the side of her cheek. Very dark saturated aubergine lips just barely parted on a thin flash of brilliant tangerine inside her mouth. Mature elegant features, private knowing expression. No ears visible. Completely hairless eyebrows, just a beautiful clean sculpted brow ridge and an open gap above thick sculpted upper lids. No makeup, no eyeliner wings, no eyelashes. The eyes are very physical and small, oblique, dark recessed eye openings. Nearly black glass eyeballs almost obscured by the lids. A glowing chartreuse disc in each with a small crisp pale lime square inside. Both discs disappear a little beneath the lids. Tiny black optical corner pieces. Eyes are the only bright light.
+The HAIR is a bizarre manufactured silhouette, like an extremely densely packed precision brush of pale pistachio ivory floss, satin finish, quiet soft strands almost impossibly fine yet they move in blocks. No scalp or part. A close, fitted, fluted dome of parallel fibers ends in a VERY short fringe, sliced straight across in a shallow asymmetric step well above both brows, clean squared cut ends, a narrow gap off center. One short triangular solid fin of fibers pointing straight back interrupts the crown. Two flat side sections stop square at different heights against her cheekbone. A single great dense fall of very LONG straight pale silky fibers behind her skull caught on the shoulder bends just once to the right, drops through bottom edge. Deep fine shadow splits within it, broad diffused sheen in patches. Soft brush cut, no fluffy flyaway hair, no wavy locks or spaghetti, no metallic sheen.
+An odd heavy nearly black vertical oval communications unit interrupts the hair above the jaw. Two offset square orange tabs. Very bold ivory stencil of a bisected hollow disk on its face. Surprising clusters of minuscule ivory pseudo-letters, pinholes, stray registration ticks molded and inked directly into the hard matte plastic. Ribbed black soft actuator cords under jaw. Foreground shoulder high and out of focus, acid persimmon translucent ripstop overshell with black rubber stencilled track marks and a large cropped broken ring. Design feels very graphic while every inch is physically rendered, tactile, restrained, optically real. No floating UI, lettering overlay, title, labels, watermark, generic cyberpunk clutter or anime.
+```
+
+## Checks
+
+[Checks](hair/stamp.jpg) · Edit of **First surface**. The skin is softer. The far check is farther out on its ridge than the near one. The print survives at figure size and connects to the sleeve.
+
+```text
+Refine this same cinematic portrait, same woman, absolutely preserve the shot, proportions, eyes and gaze, parted lip, all hair lengths and ivory fringe, cut, black oval earpiece and orange collar. Preserve the subtle warm edge and cool key. A deliberate high-end CGI still. Two very local corrections.
+First make the plum face much softer. Remove the coarse pebbly canvas texture covering her face. Silk skin should look almost perfectly smooth, poreless, matte and velvety. Just a whisper of extremely tight parallel directional grain briefly emerging where light skims the turned cheek and lid, melting into the shadows. Keep the angular plate outline. Slightly more cool luminous fill on the camera-right cheekbone. Give an extra stop of pale acid light only to the small optical discs in the eyes. Retain the little square cores, shadows and heavy lid occlusion.
+Give her unmistakable PRINTED EYEBROWS. No brow hairs. Very SHORT burnt-vermilion brow marks on bare skin directly over the INNER third of each eye. Each is a small, tight block of just two staggered rows of red-orange rectangular pixels with clean squared edges, like a broken miniature checkerboard curved in perspective around the brow bone. Roughly one-third the width of an eye. End abruptly over the iris. Leave the entire outer brow area plain hairless plum, no sweeping line or arches, no dark makeup. Do not put marks on the eyelids themselves. Echo the broken print on the side plane of the near cheek with a very small high-precision black manufacturer's stamp, an open ring with one tiny cross and a single row of four fictional cut glyphs conforming to the surface. Keep it very small. No additional elements or text. Keep the restrained, strange, beautiful atmosphere.
+```
+
+## Bare
+
+[Bare](hair/ridge.jpg) · Edit of **Checks**. This isolates the contribution of the brow plane with the revised skin.
+
+```text
+A precise retouch to ONLY the two tiny red-orange checker marks above her eyes. Erase BOTH rows of orange brow checks, fill that space with the same smooth, unmarked matte plum color as the neighboring brow ridge. Completely bare hairless sculpted brow bones picking up a gentle light. Leave the slim lit edge of the lid and the shadow from the brow intact. Keep every other element identical. Preserve the crop, angle of the lids and optical gaze, eyes and color, gentle skin texture, lips, cheek ink, orange tabs, black ear housing and all of the ivory hair. No changes to lighting, no new detailing.
+```
+
+## Band
+
+[Band](hair/arc.jpg) · Edit of **Checks**. The bands feel more severe and compete with the eyes. Useful as a limit on width.
+
+```text
+One surgical change to this exact frame of the same original synthetic woman. Replace the two small orange checked eyebrow markings with a different brow design. Erase all orange ink above the eyes. Instead place ONE black shallow arched eyebrow band on each brow ridge, like a flush inlay made from a narrow bundle of parallel strips of matte carbon. Each boldly blocked black band slopes up and out to the temples in a shallow curve following the skull, same width all the way, three super fine lengthwise score lines inside it. Abrupt squared blunt clipped ends at the inner and outer edges, zero taper. Mirror in perspective. A clear strip of purple surface separates these black bows from the eyelids. No individual hairs, no brushed makeup, no eyeliner, no extra strokes or marks. Preserve the identity and sculpted brow, camera, lighting, skin, colors, fringe, ears, cheek print, mouth and neck, gaze, optical discs, lid angle and shadow precisely.
+```
+
+## Solid
+
+[Solid](hair/long.jpg) · Second pose based on **Checks**. Keep the repeated step in the fringe and the ends. The unbroken mass across the back reads like a cape.
+
+```text
+Make a second frame from the same film with this exact original synthetic woman, in portrait orientation 2:3. A wider, kinetic shot from above, behind her as she vaults an industrial flood barrier. Drawing the eye to the silhouette of her extremely long, very straight pale pistachio ivory fiber hair. Her head high at the top LEFT, waist in the lower right, shoulders pitched forward, head turned to the left in strong profile, chin tucked down watching her landing. Crop just below her hip. Dense blue-black fog filling dark negative spaces with a few bright horizontal lines of distant electric light made hazy by shallow focus. Preserve the film grain, immense sense of scale, warm orange grazing light on the left and cool mint raking light on the right, deep shadow, no neon city. One gloved hand pushing on the top edge of the rail at the very bottom left. Technically convincing action. Her face has precisely the same plum skin, lit chartreuse eyes with square pupils, small orange checker eyebrow print, dark full lips, cheek plate and tiny prints, ear oval with broken ring and orange pins. Maintain her extremely short asymmetric blunt fringe, tiny swept back spike peaks on crown, two flat steps of short hair just in front of that ear module. Show her WHOLE head including crown with air around it.
+Key is the long hair behind that ear. Close crown descends in a single very dense broad heavy continuous fall of thousands of absolutely aligned silk filaments, carried up and to the right by her motion just above the big shoulder, one big graceful weighted bend back downward to the waist. The ends must be fully visible inside the image. Precision sheared FLAT across in two slightly offset broad, angled levels like the two short blocks beside the ear, the face of the cut is visibly fibrous and dense, wispy only at the very edge. A few dark internal separations and a narrow slot of sky interrupt the solid mass. Low soft wide sheen, deep valleys. No loose waves, pointed tips, fabric, random tufts, tubes or shiny ribbon.
+Huge crumpled translucent vermilion ripstop rain smock ballooning at elbows with deep black industrial stencilled ring motif and smaller white directional arrows and bands of dense tiny black nonsense script, sensor crosses and checkers running over a sleeve. Black soft bellows at the neck and graphite actuator glove. A broad black webbing belt and an asymmetric chartreuse green flotation cartridge fitted to one hip. Every mark is physically printed. Entirely original, no branding, no graphic overlays or legible words. Visually striking silhouette even as a thumbnail.
+```
+
+## Split
+
+[Split](hair/vault.jpg) · Edit of **Solid**. The separated sections have weight, with a thin lock across the shoulder and a sliver of sky at the outer edge.
+
+```text
+One deliberate improvement to the hair ONLY in this very same frame. Keep the whole framing and composition, preserve exactly the camera, face shape, orange checks above the eye, cheek details, printed jacket, inky blue sky, gloved hands, belt, rail, logo, ear, short fringe and flat-cut cheek sections. Do not lose the three small spikes. No re-lighting. The existing surface is good.
+In the long hair behind the ear, the heavy fall is currently too solid like a cape. Bring it to life with motion and dark occlusion. Make several staggered splits so it feels like silk hair. Preserve that gorgeous wide single bend but split the fall WITHIN its contour into sleek sliding groups of very different widths with thin dark grooves of shadow between. One far edge lifts clear of her back just enough to see a sliver of dark blue sky. A much narrower free tuft drops over the shoulder and catches a trace of orange light from the jacket. Slight length differences between clusters as they lap, one broad lock passes under another. Preserve heavy straight hangs, the pale pistachio hair color, very fine parallel comb and precision squared-off cut ends at the waist. Allow a FEW individual light filaments lifting by millimeters to catch the backlight on the outside of the bend and exit the blade-straight cut at the bottom, very sparse. The effect is exquisitely soft and delicate within clear industrial geometry. No big changes, no frizz, no windblown curls or swooshing ribbons. Keep the framing and the entire lower ends of the hair visible.
+```
+
+## Ticks
+
+[Ticks](hair/register.jpg) · Edit of **Checks**. Moving both marks inward makes them feel more closely paired. The finer marks mostly disappear at small size.
+
+```text
+Surgical eyebrow printing correction on this original still. Keep EVERYTHING in this same frame UNCHANGED except the two tiny red-orange eyebrow marks. Keep skin, expression, eyes, lighting, mouth, crop, earpiece, fringe and all else identical. Reposition the far eyebrow (left of picture) a little CLOSER TO THE NOSE so the two brows correspond in perspective. Place the little print very near the inner end of each brow ridge, above the inner corners of the eyes. Redesign each print as a little block of FOUR VERY SHORT narrow parallel rectangular orange ink strokes angled up, each cut with a tiny displaced gap at a different height, like a quartet of tiny industrial registration ticks. A riff on the quartet of pale marks already on her ear unit. They should be a little muted, following the light on the skin. Modest, short, precise, richly pigmented dark vermilion, like part of the skin. Keep a wide open area of bare skin out toward each temple. No lettering. No other eyebrows. No edits to the eyes or anything else.
+```
+
+## Rim
+
+[Rim](hair/rim.jpg) · Edit of **Bare**. The new edge casts a shadow. Its continuous span also suggests eyewear. Inspect the outer joint against the cheek panel.
+
+```text
+One deliberate construction change to this SAME frame. The bare plum brow and orbital edge of this manufactured woman's face are now a beautifully integrated part of the shell. Add a fine BONE-COLORED PLASTIC EDGE to the upper orbital rim, a single piece of pale matte warm grey polymer trim inset just into the face. One continuous piece: a slender stem starting at the midpoint of the bridge of the nose branches into two slender softly beveled arms which sweep just above the upper eyelids, describe the upper edges of the eye wells, then turn down around the outer corners in angular short hooks, ending flush at temple panel seams. The pale shape runs on the fixed bony surrounding plane of the sockets, high enough that you can see both plum eyelids intact under its shadow. The eyes are OPEN, no goggles or lenses, no lower frame or bottom rims. Shape in section, a tiny cast shadow on soft plum skin, precision fit, a couple of extremely fine transverse joints, one dot of vermilion ink at the bridge. All other areas remain bare, no eyebrows or other marks on forehead. Keep everything else in the original portrait intact, particularly exact camera, mouth, nose and eyes, subtle face surface and eyelids, expression, crop, lighting, hair cut, earpiece, cheek ink, shoulder and background.
+```
+
+## Wake · Earlier tests
+
+These four prompts explored movement. Use the stepped temple and shoulder contact to study weight. The exposed part, groomed arches and glossy waves made the result feel too human for this brief. Reed takes the cut further.
 
 ## Loose
 
@@ -24,7 +100,7 @@ Use case: precise-object-edit. Edit the attached original image of WAKE. Keep th
 
 ## Silk
 
-[Selected turn](hair/turn.jpg), edited from **Ribbed**. The heavier fall catches on the collar and separates into finer tips. The three broad curves remain quite stylized.
+[Third attempt](hair/turn.jpg), edited from **Ribbed**. The heavier fall catches on the collar and separates into finer tips. The three broad curves remain quite stylized.
 
 ```text
 Use case: precise-object-edit. Source is my original portrait of Wake. Preserve the exact composition, crop, lovely face, symbols, glowing eyes, expression, three orange ticks in the artificial part, two-step cut beside the ear, orange grip, ribbed black neck, garment and industrial harbor. A precise HAIR MATERIAL AND DRAPE correction on the flying hair. The three extensions behind the head currently read as three perfectly parallel ribbed plastic pennants. I want silk, gossamer-soft to the touch, as breathtakingly tactile as a premium cinematic CGI groom. Make every groove about five times finer, into thousands upon thousands of almost weightless, close-packed silky HAIR fibers. Keep the synthetic haircut and make the heavy freely hanging locks round in section. Satin-soft clusters of blue light across bends, very deep navy underneath. Eliminate all rigid corduroy ridges. At her temple, same precise blunt stepped silhouette rendered in much finer threads.

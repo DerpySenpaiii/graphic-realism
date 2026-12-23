@@ -3,157 +3,171 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wake · Synthetic hair</title>
+<title>Reed · Hair and eyebrows</title>
 <style>
 *{box-sizing:border-box}
-:root{--ink:#101722;--paper:#f6f5ee;--orange:#ff5b12;--mono:700 13px/1.2 "Liberation Mono",monospace;font:17px/1.35 "Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink)}
-body{max-width:1540px;margin:auto;padding:clamp(14px,2.4vw,36px)}
-header,footer,.controls,.headline,.keys,.brand,figcaption{display:flex;align-items:center}
-header,footer,.controls,.headline,figcaption{justify-content:space-between;gap:12px}
-header,footer,.controls,.headline{flex-wrap:wrap}
-header,footer,button,figcaption,.number{font:var(--mono)}
+:root{--ink:#131217;--paper:#f4f2e7;--accent:#ff6027;--mono:700 13px/1.2 "Liberation Mono",monospace;font:17px/1.4 "Helvetica Neue",Arial,sans-serif;background:var(--ink);color:var(--paper)}
+body{max-width:clamp(1000px,calc(215vh - 700px),1560px);margin:auto;padding:20px clamp(14px,2.4vw,36px)}
+header,footer,.headline,.brand,.controls,.group,figcaption{display:flex;align-items:center}
+header,footer,.headline,.controls,figcaption{justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer,button,figcaption,.tag{font:var(--mono)}
 a{color:inherit;text-underline-offset:3px}
-a:hover{color:#ae3300}
-header{padding-bottom:13px;border-bottom:2px solid}
+a:hover{color:var(--accent)}
+header{padding-bottom:12px;border-bottom:1px solid}
 .brand{gap:12px;letter-spacing:.04em}
-svg{width:42px;height:34px}
+svg{width:29px;height:29px;color:var(--accent)}
 h1,p,figure{margin:0}
-.headline{margin:clamp(16px,1.8vw,28px) 0}
-h1{font-size:clamp(42px,6.8vw,94px);line-height:.96;letter-spacing:-.07em}
-.headline p{max-width:41ch;text-wrap:pretty}
-button{color:inherit;background:transparent;min-height:44px;padding:0 clamp(10px,1.4vw,23px);border:1px solid;cursor:pointer}
+.headline{margin:16px 0 21px}
+h1{font-size:clamp(48px,min(7.5vw,8vh),96px);line-height:.96;letter-spacing:-.064em}
+.headline p{max-width:37ch;text-wrap:pretty}
+.tag{color:#d8d2c8;margin-right:12px;letter-spacing:.06em}
+button{color:inherit;background:transparent;min-height:44px;padding:0 clamp(10px,1.1vw,22px);border:1px solid #858287;cursor:pointer}
 button+button{border-left:0}
-button:hover{background:#e5e3d8}
-button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
-button[aria-pressed=true]::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--orange);margin-right:.5em}
-:focus-visible{outline:2px solid white;box-shadow:0 0 0 5px #003aea;position:relative;z-index:2}
-.pair{display:grid;grid-template-columns:9fr 4fr;gap:clamp(6px,1.2vw,20px);margin-top:14px}
-.frame{display:block;position:relative;overflow:hidden;aspect-ratio:3/2;background:#c6d1de;cursor:zoom-in}
-#still{aspect-ratio:2/3}
+button:hover{background:#38373d}
+button[aria-pressed=true]{color:var(--ink);background:var(--paper);border-color:var(--paper)}
+.mode button[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}
+:focus-visible{outline:2px solid #d2ff43;outline-offset:3px;position:relative;z-index:2}
+.pair{display:grid;grid-template-columns:9fr 4fr;gap:clamp(10px,1.3vw,20px);margin:14px 0 20px}
+.frame{display:block;position:relative;overflow:hidden;aspect-ratio:3/2;background:#26202b;cursor:zoom-in}
+#length .frame{aspect-ratio:2/3}
 img{display:block;position:absolute;inset:0;width:100%;height:auto;transform-origin:0 0}
 [hidden]{display:none}
-figcaption{padding:9px 0;border-bottom:2px solid}
+figcaption{padding:10px 0;border-bottom:1px solid #817e81}
 figcaption a{white-space:nowrap}
-.notes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,4vw,64px);padding:16px 0 20px;min-height:8em}
-.number{display:block;margin-bottom:8px;letter-spacing:.06em}
-.number:before{content:"";display:inline-block;width:25px;height:10px;transform:skew(-22deg);margin:0 10px 0 3px;background:repeating-linear-gradient(90deg,var(--orange) 0 5px,transparent 5px 9px)}
-footer{padding-top:12px;border-top:1px solid}
-@media(min-width:1000px){
- body{max-width:clamp(990px,calc(218vh - 762px),1540px);padding-block:18px}
- h1{font-size:clamp(54px,7.8vh,94px)}
+#length .group{margin-top:10px}
+figure p{margin:10px 0;max-width:72ch;text-wrap:pretty}
+footer{padding-top:12px;border-top:1px solid #817e81}
+@media(max-width:960px){.headline p{max-width:50ch}.tag{display:none}.group button{padding-inline:10px}}
+@media(max-width:735px){
+ :root{font-size:16px;--mono:700 12px/1.2 "Liberation Mono",monospace}
+ .controls{gap:8px}
+ .group{width:100%}
+ .group button{flex:1;padding-inline:3px}
  .headline{margin:14px 0}
- .notes{font-size:16px;gap:28px}
+ .headline p{max-width:none}
+ .pair{margin-block:12px}
+ .brand{gap:6px}
 }
-@media(max-width:850px){
- :root{font-size:16px}
- .headline p{max-width:62ch}
- .notes{min-height:11em}
-}
-@media(max-width:680px){
- :root{--mono:700 12px/1.2 "Liberation Mono",monospace}
- .controls{gap:6px}
- .keys{width:100%}
- button{flex:1;padding-inline:4px}
- .pair{margin-top:10px}
- figcaption{font-size:11px;gap:4px;flex-direction:column;align-items:start}
- figcaption a{padding:5px 0}
- .notes{grid-template-columns:1fr;padding-block:16px;gap:14px;min-height:15em}
- .number{margin-bottom:5px}
- .brand{gap:5px}
- svg{width:33px}
+@media(max-width:600px){
+ body{padding-top:12px}
+ h1{font-size:clamp(36px,10.5vw,50px)}
+ .pair{display:block}
+ #length{margin-top:20px}
+ #length .frame{width:min(100%,46.667vh);margin:auto}
+ figure p{margin:8px 0}
+ footer{margin-top:18px}
 }
 @media(forced-colors:active){button[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-4px}}
 </style>
 </head>
 <body>
 <header>
- <span class="brand"><svg aria-hidden="true" viewBox="0 0 42 34" fill="none" stroke="currentColor" stroke-width="6">
- <path d="M25 5A18 13 -25 0 0 4 20M5 24A18 13 -25 0 0 27 27M31 25A18 13 -25 0 0 38 11M36 8L30 5"/>
- </svg>WAKE / HAIR</span>
- <a href="silk.html">Skin under light ↗</a>
+ <span class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="6">
+ <path d="M13 3.4a13 13 0 0 0 0 25.2M19 3.4a13 13 0 0 1 0 25.2"/>
+ </svg>REED / 02</span>
+ <a href="wake.html">Earlier cuts ↗</a>
 </header>
 <main>
  <div class="headline">
-   <h1>Silk in motion</h1>
-   <p>Compare three versions of a turn against a fixed portrait at rest. Follow the short cut by the ear into the longer fall over the jacket.</p>
+   <h1>Hair &amp; eyebrows</h1>
+   <p>Keep the gaze fixed and change the brow. Follow the step in the fringe down to the waist.</p>
  </div>
  <div class="controls">
-   <div class="keys" role="group" aria-label="Version of the turn">
-     <button data-pass="loose" aria-pressed="false">Loose</button>
-     <button data-pass="ribbed" aria-pressed="false">Ribbed</button>
-     <button data-pass="turn" aria-pressed="true">Silk</button>
+   <div class="group" role="group" aria-label="Eyebrow design">
+     <span class="tag">BROW</span>
+     <button data-face="ridge" aria-pressed="false">Bare</button>
+     <button data-face="register" aria-pressed="false">Ticks</button>
+     <button data-face="stamp" aria-pressed="true">Checks</button>
+     <button data-face="arc" aria-pressed="false">Band</button>
+     <button data-face="rim" aria-pressed="false">Rim</button>
    </div>
-   <div class="keys" role="group" aria-label="Compare details">
-     <button data-crop="whole" aria-pressed="true">Whole</button>
-     <button data-crop="root" aria-pressed="false">Roots</button>
-     <button data-crop="bend" aria-pressed="false">Bend</button>
-     <button data-crop="end" aria-pressed="false">Ends</button>
+   <div class="group mode" role="group" aria-label="Detail shared by both views">
+     <span class="tag">VIEW</span>
+     <button data-view="whole" aria-pressed="true">Whole</button>
+     <button data-view="brow" aria-pressed="false">Brow</button>
+     <button data-view="cut" aria-pressed="false">Cut</button>
    </div>
  </div>
  <div class="pair">
-   <figure>
-     <a id="moving" class="frame" href="hair/turn.jpg" target="_blank" rel="noopener">
-       <img id="loose" src="hair/loose.jpg" width="1536" height="1024" alt="Wake with a visible scalp part, tapered locks and small weights" hidden>
-       <img id="ribbed" src="hair/ribbed.jpg" width="1536" height="1024" alt="A stepped cut at the ear and three stiff fluted lengths flying to the right" hidden>
-       <img id="turn" src="hair/turn.jpg" width="1536" height="1024" alt="Blue-black hair lifting behind Wake with a fine lock crossing her chartreuse collar">
+   <figure id="face">
+     <a class="frame" href="hair/stamp.jpg" target="_blank" rel="noopener">
+       <img id="ridge" src="hair/ridge.jpg" width="1536" height="1024" alt="Unmarked plum brow ridges below the short, stepped fringe" hidden>
+       <img id="register" src="hair/register.jpg" width="1536" height="1024" alt="Two tight groups of broken red ticks near the bridge of the nose" hidden>
+       <img id="stamp" src="hair/stamp.jpg" width="1536" height="1024" alt="Orange checks above green eyes, framed by a blunt fringe and a black ear unit">
+       <img id="arc" src="hair/arc.jpg" width="1536" height="1024" alt="Broad dark bands with lengthwise grooves and clipped ends above the same eyes" hidden>
+       <img id="rim" src="hair/rim.jpg" width="1536" height="1024" alt="A raised ivory rim divides at the bridge and casts shadows above both eyes" hidden>
      </a>
-     <figcaption><span id="label">03 / Silk</span><a id="full" href="hair/turn.jpg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+     <figcaption><span>03 / Checks</span><a href="hair/stamp.jpg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+     <p aria-live="polite">The short orange checks pick up the sleeve print. Leave the outer ridge quiet so the dark opening and the small square inside it still lead.</p>
    </figure>
-   <figure>
-     <a id="still" class="frame" href="hair/rest.jpg" target="_blank" rel="noopener">
-       <img src="hair/rest.jpg" width="1024" height="1536" alt="At rest, the same blue hair hangs over an interrupted circle printed on the back of a jacket">
+   <figure id="length">
+     <a class="frame" href="hair/vault.jpg" target="_blank" rel="noopener">
+       <img id="long" src="hair/long.jpg" width="1024" height="1536" alt="The long pale cut curves over the back like one solid cape" hidden>
+       <img id="vault" src="hair/vault.jpg" width="1024" height="1536" alt="Reed vaults a barrier. Overlapping pale locks end in steps above a black belt.">
      </a>
-     <figcaption><span>04 / At rest</span><a href="hair/rest.jpg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+     <figcaption><span>02 / Split</span><a href="hair/vault.jpg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+     <div class="group" role="group" aria-label="Long cut in profile">
+       <button data-length="long" aria-pressed="false">Solid</button>
+       <button data-length="vault" aria-pressed="true">Split</button>
+     </div>
+     <p aria-live="polite">One lock crosses the shoulder ring. At the outer edge a sliver of sky separates a second lock from the fall.</p>
    </figure>
- </div>
- <div class="notes" aria-live="polite" aria-atomic="true">
-   <div><span class="number">THE TURN</span><p id="decision">The fine upper lock lifts clear. The heavier fall catches on the collar. Look for an even thinner lock crossing it in the foreground.</p></div>
-   <div><span class="number">AT REST</span><p id="comparison">The hair covers part of the printed circle. A narrow section comes over the shoulder. The rest falls nearly straight after clearing the hood.</p></div>
  </div>
 </main>
-<footer><span>Four separate still renders</span><a href="tide/turn.jpg">Kick’s bob and printed tapes ↗</a><a href="tide.html#materials">Face materials ↗</a></footer>
+<footer><a href="hair/brows.jpg">Six brow crops ↗</a><a href="hair/reed.jpg">First surface test ↗</a><a href="silk.html">Skin under light ↗</a><a href="tide.html#materials">Face materials ↗</a></footer>
 <script>
-const $ = id => document.getElementById(id)
-const versions = {
- loose: ['01 / Loose', 'The long curves share a sheen, but the scalp part and flyaways feel familiar. Cover the metal weights and inspect the cut alone.',
- 'A strip of exposed scalp divides the crown. Wisps point in several directions where the hair passes the eye.',
- 'The upper locks overlap. Follow the broad, soft reflection from one to the next. Keep that softness when changing the cut.',
- 'Loose points and metal weights compete for attention. Trace which strands actually carry a weight.'],
- ribbed: ['02 / Ribbed', 'The stepped cut clears the ear. The long locks look stiff because the slots of sky repeat and the ridges run at a constant pitch.',
- 'Three orange ticks mark the part. Two short panels end at the ear and meet the diagonal cheek stripe. The lock behind the ear starts separately.',
- 'The middle lock resembles a ribbed strip. The wide gap exposes its nearly parallel edges. Look at how little the thickness changes.',
- 'The three tips line up like blades. Each cut works in isolation, but together they repeat the same weight and angle.'],
- turn: ['03 / Silk', $('decision').textContent,
- 'The short stepped lock stays close to the temple. The orange comb gathers only a small section. The rest can move underneath.',
- 'A soft band of light crosses the flowing fibers. It shifts along each bend. A finer lock rolls across the lowest section above the jacket.',
- 'The top lock becomes almost transparent first. The wider one holds together farther into its curve. Individual fibers break the last edge.']
+const notes = {
+ ridge: ['01 / Bare', 'Follow the transition from the lit forehead into the deep socket. The pressure of the upper lids still gives the eyes direction.',
+ 'The shadow widens toward the bridge. The fine line just above the opening belongs to the lid.'],
+ register: ['02 / Ticks', 'Four split marks sit close to the nose on each side. Their spacing echoes the little ivory strokes on the ear unit. They almost disappear at a distance.',
+ 'Compare the width of the marks on the two sides. The far set compresses. There is room between the marks and the upper lids.'],
+ stamp: ['03 / Checks', document.querySelector('#face p').textContent,
+ 'Count two offset rows. The far group sits farther out on its ridge. Switch to Ticks to see what changes when the print moves toward the bridge.'],
+ arc: ['04 / Band', 'The dark bands make the expression sterner. They take nearly as much space as the eyes. Try Bare to judge how much tension the lids supply alone.',
+ 'The clipped ends and three grooves show the thickness. A small gap separates each band from the lid. Compare the inner ends across the bridge.'],
+ rim: ['05 / Rim', 'The pale edge carries the line across the bridge and casts a narrow shadow. It can read as eyewear. Follow the outer end into the cheek seam.',
+ 'Look for the tiny joint above each eye. The raised edge stays high enough to leave the folded upper lid visible.'],
+ long: ['01 / Solid', 'The broad shape reads at a distance. Below the ear the sections merge and the entire cut hangs like a cape.',
+ 'The side cut steps around the ear. The hair behind it presses onto the shoulder.',
+ 'The ends have a step, but there is little shadow between sections. The whole span seems to bend as one piece.'],
+ vault: ['02 / Split', document.querySelector('#length p').textContent,
+ 'This profile keeps the checks in every view. Compare their scale with the cut ends and the glint under the upper lid.',
+ 'Trace the dark wedges down to the belt. The staggered edges repeat the cheek cut. A few finer tips break the last straight edge.']
 }
-const crops = {
- whole: [1, .5, .5, 1, .5, .5, $('comparison').textContent],
- root: [2.4, .293, .211, 2.45, .559, .239, 'Find the same part, cheek step and comb in profile. The front cut holds its position above the orange cheek mark.'],
- bend: [2.16, .64, .48, 2.4, .669, .408, 'Here the main bend comes from the hood underneath. Follow the shadow cast by the smaller lock on the near shoulder.'],
- end: [1.94, .74, .576, 2.75, .719, .678, 'The lowest fibers end along a soft diagonal near the waist. The yellow jacket shows through the tips. Compare the edge with the printed marks below it.']
+const cuts = {
+ whole: [[1,.5,.5],[1,.5,.5]],
+ brow: [[2.08,.284,.243],[3.3,.175,.21]],
+ cut: [[2.14,.556,.321],[2.5,.795,.478]]
 }
-function frame(img, scale, x, y) {
- img.style.transform = 'translate(' + 100*(.5-scale*x) + '%, ' + 100*(.5-scale*y) + '%) scale(' + scale + ')'
+function selected(name) {
+ return document.querySelector('[data-'+name+'][aria-pressed=true]').dataset[name]
+}
+function update(id, view, [scale,x,y]){
+ const figure = document.getElementById(id)
+ const choice = selected(id)
+ const active = document.getElementById(choice)
+ for(const img of figure.querySelectorAll('img')) img.hidden = img !== active
+ active.style.transform = 'translate(' + 100*(.5-scale*x) + '%, ' + 100*(.5-scale*y) + '%) scale(' + scale + ')'
+ for(const link of figure.querySelectorAll('a')) link.href = active.src
+ figure.querySelector('figcaption span').textContent = notes[choice][0]
+ figure.querySelector('p').textContent = view === 'cut' && id === 'face'
+   ? 'Two dense sections end at different heights beside the ear. Compare their fine, uneven tips with the hard casing between them and the longer fall.'
+   : notes[choice][{whole:1,brow:2,cut:3}[view]]
 }
 function render(){
- const id = document.querySelector('[data-pass][aria-pressed=true]').dataset.pass
- const crop = document.querySelector('[data-crop][aria-pressed=true]').dataset.crop
- const [a,x,y,b,u,v,message] = crops[crop]
- for (const img of $('moving').querySelectorAll('img')) img.hidden = img.id !== id
- frame($(id),a,x,y)
- frame($('still').querySelector('img'),b,u,v)
- $('moving').href = $('full').href = $(id).src
- $('label').textContent = versions[id][0]
- $('decision').textContent = versions[id][1+Object.keys(crops).indexOf(crop)]
- $('comparison').textContent = message
+ const view = selected('view')
+ update('face',view,cuts[view][0])
+ update('length',view,cuts[view][1])
 }
-for(const group of document.querySelectorAll('.keys')){
+for(const group of document.querySelectorAll('.group')){
  const keys = [...group.querySelectorAll('button')]
  for(const button of keys){
    button.onclick = () => {
      for(const key of keys) key.setAttribute('aria-pressed',String(key===button))
+     if(button.dataset.face && selected('view')==='cut'){
+       document.querySelector('[data-view=brow]').click()
+       return
+     }
      render()
    }
    button.onkeydown = event => {

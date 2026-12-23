@@ -9,7 +9,7 @@ Use this for a body, a lineup, an alternate appearance or a design that needs to
 | How can the viewer feel watched with almost no face visible? | [Assassin](#assassin) and [Recon](#recon) |
 | How much of a human can survive a hard change of material? | [Thief](#thief), [Vandal](#vandal) and [Triage](#triage) |
 | How do strands, fabric and rigid shells meet? | [Construction details](materials.md) and [face formation](#inside-the-face) |
-| How can a cut look manufactured and still move? | [Hair](hair.md) · [Thief](#thief) and [Vandal](#vandal) · [Wake in two poses](hair.html) |
+| How can a cut look manufactured and still move? | [Hair](hair.md) · [Thief](#thief) and [Vandal](#vandal) · [Reed at two scales](hair.html) |
 | How do two protectors differ at game distance? | [Destroyer](#destroyer) and [Sentinel](#sentinel) |
 | How can one chassis imply radically different temperaments? | [Rook](#rook) and [Bishop](#bishop) |
 | How can a player tell a cosmetic from a change of state? | [Mallow, three views](#livery-and-state) |
@@ -52,6 +52,8 @@ Original study · [Lure](tide.md#lure) · [Body comparison](tide.html#lure-pair)
 
 **Weaponless 021 · Blog 006.** A compact knot and headband sit high above a face framed by two swollen collar lobes. Rounded insulated sleeves taper abruptly into slender hard forearms. An open, cropped jacket reveals a ring, central fitting and red vertical stroke over a fitted waist. Fine loose strands cross the features. In the lowered head pose, a sliver of green survives between the dark upper lid and a hot pink lower rim. Thin contour lines loop around each eye above the cheek glyphs. The dark lip edge remains distinct even in cool light.
 
+In the [roster close-up](https://help.marathonthegame.com/hc/article_attachments/56351291377684), a lock covers one dark brow at the outer end. Both clipped inner ends remain visible. Trace the finer hair crossing the bridge separately from the lengthwise lines inside the [brows](hair.md#eyebrows).
+
 The hand at the hip leaves a sharp pocket of air. In the crouch, padded knees and elbows echo the collar while the butterfly drone extends the line of attention away from the head. [Cross](https://josephacross.artstation.com/projects/BkabvA) credits Hanna and Bloom. Compare [Bloom's exploration](https://patrickbloom.artstation.com/projects/1L180G), [design with Matt Hjellen's game model credit](https://patrickbloom.artstation.com/projects/NrwxWD) and [drone](https://patrickbloom.artstation.com/projects/0aYnG4). [endoFLEX](https://tauceti.gg/db/runners/endoflex-thief) draws a second, skeletal anatomy in acid color inside that familiar dark padded frame.
 
 **Try** keeping softness around a precise instrument. Check the sightline and whether the collar leaves space to turn. A full padded suit would lose the sudden change in thickness.
@@ -62,6 +64,8 @@ Original study · [Kick](tide.md#kick) · [Body comparison](tide.html#kick-pair)
 
 **Weaponless 017 · Blog 004.** A blunt fringe of evenly ribbed strips ends above an angular mask. Hair spikes interrupt the round skull. A flat dark ear block carries a bold cross and a much smaller control. The hard step across the nose and cheeks coexists with full dark lips. Bright squarish pupils peek through narrowed, sloping lids. A loose pale sleeve ends high on a glossy cobalt arm. A shocking pink forearm and long pale fabric tails separate the leading force of the arm cannon from the lag of the costume. Broad gray linework on the cloth survives a fold.
 
+Look above the lid in 017. Two staggered rows of short checks occupy only part of the brow. The pale gap to the fringe survives when those [marks](hair.md#eyebrows) disappear at a smaller scale.
+
 In the roster portrait, fingers spread beyond the forearm. The gaze stays on the effect. Compare the lifted chin with the lowered face in [Hanna's Glitch plates](https://conceptartworld.com/news/marathon-key-art-by-jeremy-hanna/). [Patrick Bloom](https://patrickbloom.artstation.com/projects/xdA3er) credits Tobias Kwan for the initial design and Brian Spencer for the game model. [Caustic Lullaby](https://tauceti.gg/db/runners/caustic-lullaby-vandal) keeps the projecting hair wedges while a mechanical jaw and bright harness move visual weight downward.
 
 **Try** one part that stops abruptly, one that keeps moving and one that stays locked on target. Lose wind streaks until that timing is visible in the pose.
@@ -71,6 +75,8 @@ In the roster portrait, fingers spread beyond the forearm. The gaze stays on the
 Original study · [Suture](tide.md#suture) · [Body comparison](tide.html#suture-pair) · [Portrait](tide/suture-face.jpg)
 
 **Weaponless 018 · Blog 005.** Broad pale shoulders and a high dark collar enclose a small head. A segmented cap, straight light strips on the bridge and pale jaw border isolate a charcoal face. A tiny lime point sits inside a wider green crescent in each eye. The cheek, nostril wing and compressed lower lip catch narrow highlights. A yellow chest cross identifies the center. A red shoulder fitting and yellow cable loop break the symmetry. Glossy petrol forearms end in plated hands. A box on one thigh counterbalances the upright chest.
+
+In the [roster profile](https://help.marathonthegame.com/hc/article_attachments/56351291377556), the pale orbital edge turns into the bridge. Read that contour as the brow before adding another line above it.
 
 Follow the throwing arm to the drone. The white rounded blocks and blue recesses look closely related to the hardware on the body. Compare [Kwan's color and face studies](https://tobiaskwan.artstation.com/projects/yA0Aon), crediting Bloom and Chavez, with [endoFLEX](https://tauceti.gg/db/runners/endoflex-triage). Its bright ribs and blue mouth change the surface dramatically. The scooped collar and straight frontal axis remain.
 

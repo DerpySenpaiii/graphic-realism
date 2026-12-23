@@ -38,7 +38,7 @@ The skill opens the relevant local guide for each task. It treats shapes, letter
 | --- | --- |
 | Make the cast recognizable at a distance | [Nine finished figures](../references/tide.md) and [the comparison gallery](../references/tide.html) |
 | Give a manufactured face an expression | [Eyes](../references/eyes.md) and [nine Runner silhouettes](../references/runners.md) |
-| Make long synthetic hair feel like silk | [Hair guide](../references/hair.md) · [Wake turning and at rest](../references/hair.html) · [Four prompts](../references/hair-prompts.md) |
+| Design synthetic hair and eyebrows | [Hair guide](../references/hair.md) · [Five brows and two cuts](../references/hair.html) · [Earlier tests](../references/wake.html) · [Prompts](../references/hair-prompts.md) |
 | Vary the construction of a synthetic body | [Silk under light](../references/silk.html), [six visual examples](../references/tide.html#materials) and [skin, plastic, ceramic and plates](../references/materials.md) |
 | Make a place change how someone moves | [Locations and variants](../references/zones.md) and [encounters](../references/encounters.md) |
 | Give two organizations different voices | [Six factions](../references/presence.md), [representatives](../references/identities.md), [packaging and manufacturers](../references/identities-supply.md), [people and AI](../references/world.md) |
@@ -46,6 +46,10 @@ The skill opens the relevant local guide for each task. It treats shapes, letter
 | Combine actual type, symbols and illegible writing | [The decal sheet](../references/marks.md) and [cinematic, editorial and gameplay framing](../references/direction.md) |
 
 ![Four matched eye treatments](../references/eyes.jpg)
+
+![The previous brushed brow and five new ways to frame one eye](../references/hair/brows.jpg)
+
+Read across the rows from Wake’s brushed brow to Reed’s bare ridge, broken ticks, checks, dark band and pale rim. Open [Hair and eyebrows](../references/hair.html) locally to compare the complete faces and see the long cut in motion.
 
 The [source guide](../references/sources.md) and individual studies link to the original work. Release coverage was checked through 23 December 2026. Run `python3 scripts/check_library.py` from the repository to check resource reachability and local links offline.
 

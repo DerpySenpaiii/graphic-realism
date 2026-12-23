@@ -10,6 +10,12 @@ Compare [Shear’s two heads](tide.html#shear-pair). The old round iris made the
 
 Compare the [rescue face in shadow](shell-study.jpg) with the [signals edition](shell-field.jpg). At the same height, the hollow orange diamond has to suggest an eye before it reads as the distant harbor sign. The outer blue disc and lid overlap anchor it in the head. Some lash detail shifted in this edit. For a locked portrait check those edges against the original.
 
+## Read the eyebrows
+
+Trace the upper lid out to its corner. Then move up to the shadow cast by the brow bone. In [Thief’s portrait](https://help.marathonthegame.com/hc/article_attachments/56351291377684), the black arc above the socket has a clipped inner end. The flick that almost touches the iris moves with the lid. In [Vandal’s Weaponless 017](https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit) the small checks sit well above that edge.
+
+Open the [six eyebrow crops](hair/brows.jpg) or select **Brow** in [Reed’s comparison](hair.html). Start with **Bare**. Add **Ticks** or **Checks** and judge the direction of the glance again. **Band** changes the apparent pressure of the brow even with the same eye opening. **Rim** makes the bridge part of the expression. For a [brow-only edit](hair.md#eyebrows), hold the aperture, lid angle, fringe and head turn fixed.
+
 ## Look closely
 
 In [Silk under light](silk.html), select **Lid** and compare the three renders. Follow the lash edge, the small bright patch on the middle lid and the much quieter shading on the final lid. The arc inside the eye stays in place. Try to keep the gaze legible after removing the lash fringe. Use **Lips** to check the same finish over a different curve.
