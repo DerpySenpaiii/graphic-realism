@@ -54,6 +54,8 @@ Open [Bungie’s Midnight Decay artwork](https://images.contentstack.io/v3/asset
 
 For an original exposed muscle, place both anchors. Fan the strands over the widest part, gather them at the narrow end and let a few highlights separate. At a bend keep the outside taut and compress the inside. In [Shear’s shoulder](tide/shear-face.jpg), compare the black bundles passing under the clamp with the red material folded over them. In [Lure’s legs](tide/lure.jpg), follow the strands under the knee guard. Check the silhouette at [lineup size](tide/lineup.jpg). It should still describe a solid limb.
 
+In [Suture’s portrait](tide/suture-face.jpg), compare the brushed light over the silver hair with the bright edge of the brow inlay. The edges of the cut soften into fine tips. The bar ends abruptly. On [Lure’s knit brow](tide/lure-knit.jpg), the loops continue into the socket shadow.
+
 ## Where a plate begins
 
 Follow a reflection until it breaks. A printed rule borrows the highlight beneath it. A fitted plate can end that highlight, throw a small shadow and pick up a second reflection on its bevel. Look for an anchor and a free edge. A thin deposit, a pad and a separate hard part can all be white.

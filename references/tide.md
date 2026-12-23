@@ -15,6 +15,8 @@ Nine workers keep a coastline running after the sea has gone. This is an origina
 
 ![Nine close-ups showing a different optical construction for each worker](tide/portraits.jpg)
 
+[Compare four head revisions](hair.md#four-revisions) at matched sizes. In the lineup, check how the tiny lozenges on Kick and the hard silver inlays on Suture survive the change in scale. Hush already has a bare brow under the hood. Parallax’s instrument crosses the entire socket. Preserve the differences between them.
+
 ## Hush
 
 [Body](tide/hush.jpg) · [Face](tide/hush-face.jpg) · [Before and after](tide.html#hush-pair) · [Assassin](runners.md#assassin)
@@ -53,13 +55,15 @@ Give another old unit one immaculate part. In a portrait check that its own sens
 
 **Who is following whom?** The first decoy danced above an upturned face. Now a small black instrument flies low under a spread pink hand. The planted front foot, line of the shoulders and low gaze move together. A small lime sensor repeats the sliver of light under each lid. A huge hook print swells over one sleeve and returns in pink under the pocket. The collar bunches above a forearm of parallel fibers.
 
+In the revised body, the upper lid cuts into a narrow lime crescent. The brow is bare. In the [knit version](tide/lure-knit.jpg) the loops continue across the ridge. In the [plate version](tide/lure-plates.jpg) the forehead panel supplies the edge and shadow above the lid.
+
 The first redesign still looked like a person in sportswear. For this Black runner, [Triage](runners.md#triage) suggested treating the face, jaw support and crown as separately made parts. Follow the stepped crown over the temple, then the fine grain below the cheek print and the heavier strands behind the jaw. [Switch between silk, knit and plates](tide.html#materials) on Lure, then compare the courier’s plastic, Hush’s ceramic and Shear’s cords. [Silk under light](silk.html) isolates the lid, cheek, nose and lips. Move the light on the separate swatch to see [how the grain appears](materials.md#the-soft-facial-finish).
 
 ## Suture
 
 [Body](tide/suture.jpg) · [Face](tide/suture-face.jpg) · [Before and after](tide.html#suture-pair) · [Triage](runners.md#triage)
 
-**How can care read through severe geometry?** A long white coat and a vertical reservoir hold still. Only the tweezers and eyes converge on a seahorse. The pale face now has a composed brow, swept silver hair, two green intervals under the lids and a translucent jaw edge. An intermediate coat read like a sheet of pharmacy illustrations. A divided disc, a narrow vertical script and a great arc at the hem restored rank and economy. The last pass removed unreliable numerical graduations from both vessels.
+**How can care read through severe geometry?** A long white coat and a vertical reservoir hold still. Only the tweezers and eyes converge on a seahorse. Stepped ivory fibers leave room for the orange temple marks. A clipped silver inlay follows each brow. Two cuts interrupt the nearer inlay in the portrait. The green light under each lid splits into two narrow lines. An intermediate coat read like a sheet of pharmacy illustrations. A divided disc, a narrow vertical script and a great arc at the hem restored rank and economy. An earlier pass removed unreliable numerical graduations from both vessels. In the [head revision](hair/revisions.jpg) we softened the highlights across the crown to separate silk from metal. The temple stamps appear on opposite sides in the two shots.
 
 On a new precision worker give a patient or specimen the smallest space and the strongest local contrast. Follow the line of sight before adding any glow.
 
@@ -67,7 +71,7 @@ On a new precision worker give a patient or specimen the smallest space and the 
 
 [Body](tide/kick.jpg) · [Face](tide/kick-face.jpg) · [Before and after](tide.html#kick-pair) · [Vandal](runners.md#vandal)
 
-**What stops and what keeps moving?** The skater's planted blade and compressed front knee stop first. A chrome arm, dark bob and silk tapes carry the turn. An earlier shouting design competed with the pose. This comparison starts from the new skating composition. The exposed jaw pivot, burgundy neck tendons, cast cheek and small blue square inside the iris make the face feel manufactured while preserving its beauty. The cheek diamonds recur at wrist, shoulder and skate.
+**What stops and what keeps moving?** The skater's planted blade and compressed front knee stop first. A chrome arm, swept burgundy bob and two printed tapes carry the turn. The close fringe clears the black wing on the temple. Three small lozenges sit at each inner brow. Compare their angle in the [portrait](tide/kick-face.jpg) and [profile](tide/turn.jpg). An earlier shouting design competed with the pose. This comparison starts from the new skating composition. The exposed jaw pivot, burgundy neck tendons, cast cheek and small blue square inside the iris make the face feel manufactured while preserving its beauty. The cheek diamonds recur at wrist, shoulder and skate.
 
 [Switch between layers](tide.html#timing) or [study the action plate](tide/turn.jpg), then [the timed image](tide/timed.jpg) and [the removable timing layer](../assets/tide.svg). The orange graphic near the top passes over hair and open air. A finer passage cuts across metal and cloth without bending. The near diamonds lose focus. One small white station picks up the planted hand. For a different fast figure, follow one point of contact through the graphic layer and reserve the face for the direction of travel.
 

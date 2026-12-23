@@ -8,6 +8,8 @@ Open [After the Tide](../references/tide.html) in a browser from a local copy. P
 
 ![Nine portraits showing differences in gaze, face construction and materials](../references/tide/portraits.jpg)
 
+[Compare the earlier and revised heads](../references/hair/revisions.jpg) for Kick, Suture, Feno’s broadcaster and Lure. The [hair and eyebrow guide](../references/hair.md#four-revisions) explains how the cut, print and shadow change each expression.
+
 [Take apart the skating print](../references/tide.html#timing) to see how a graphic crosses a figure. The [timing marks](../assets/tide.svg) are editable. Compare [nine older studies with their new Field editions](../references/field.html) or read the [notes on symbol density](../references/field.md).
 
 ## Pollen Exchange

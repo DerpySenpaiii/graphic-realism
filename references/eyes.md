@@ -14,7 +14,7 @@ Compare the [rescue face in shadow](shell-study.jpg) with the [signals edition](
 
 Trace the upper lid out to its corner. Then move up to the shadow cast by the brow bone. In [Thief’s portrait](https://help.marathonthegame.com/hc/article_attachments/56351291377684), the black arc above the socket has a clipped inner end. The flick that almost touches the iris moves with the lid. In [Vandal’s Weaponless 017](https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit) the small checks sit well above that edge.
 
-Open the [six eyebrow crops](hair/brows.jpg) or select **Brow** in [Reed’s comparison](hair.html). Start with **Bare**. Add **Ticks** or **Checks** and judge the direction of the glance again. **Band** changes the apparent pressure of the brow even with the same eye opening. **Rim** makes the bridge part of the expression. For a [brow-only edit](hair.md#eyebrows), hold the aperture, lid angle, fringe and head turn fixed.
+Open the [six eyebrow crops](hair/brows.jpg) or select **Brow** in [Reed’s comparison](hair.html). Start with **Bare**. Add **Ticks** or **Checks** and judge the direction of the glance again. **Band** changes the apparent pressure of the brow even with the same eye opening. **Rim** makes the bridge part of the expression. Check the [four portrait revisions](hair/revisions.jpg) for the same decisions on different faces. For a [brow-only edit](hair.md#eyebrows), hold the aperture, lid angle, fringe and head turn fixed.
 
 ## Look closely
 

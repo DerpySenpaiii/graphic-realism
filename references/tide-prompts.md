@@ -1,8 +1,8 @@
 # After the Tide generation prompts
 
-[Hush](#hush) · [Breaker](#breaker) · [Parallax](#parallax) · [Pip](#pip) · [Lure](#lure) · [Suture](#suture) · [Kick](#kick) · [Moor](#moor) · [Shear](#shear)
+[Hush](#hush) · [Breaker](#breaker) · [Parallax](#parallax) · [Pip](#pip) · [Lure](#lure) · [Suture](#suture) · [Kick](#kick) · [Moor](#moor) · [Shear](#shear) · [Hair and eyebrow edits](#hair-and-eyebrow-edits)
 
-Use the [cast notes](tide.md) for what changed and the [gallery](tide.html) for the actual result. These are historical directions for built-in image generation. Choose one section. The gallery keeps an earlier body and the selected one. Edits use the preceding pass unless an input is specified. The notes below record the paths to the selected images. Discarded branches are omitted. Stray template delimiters have been removed from the prompts.
+Use the [cast notes](tide.md) for what changed and the [gallery](tide.html) for the actual result. These are historical directions for built-in image generation. Choose one section. The gallery keeps an earlier body and the selected one. Edits use the preceding pass unless an input is specified. The notes below record the paths to the selected images. The [hair and eyebrow edits](#hair-and-eyebrow-edits) follow the earlier studies. Some unsuccessful attempts are included where they explain the final choice. Stray template delimiters have been removed from the prompts.
 
 For new work, transfer the art decision and change the subject, purpose and forms. A prompt records intent. Inspect the render for the actual gaze, crop, mark counts and deviations.
 
@@ -349,4 +349,137 @@ From body 2. Check the triangular gap under the brow.
 ```text
 Use case: stylized-concept. A spectacular, tightly composed standalone WIDE LANDSCAPE 3:2 intimate action portrait from this one original character. Strict identity reference. Cinematic graphic realism in the art direction of Bungie’s 2026 Marathon, premium AAA physically based 3D key art, precise industrial design, visceral real light, graphic color, tiny fine 35mm grain, hard highlights and subtle soft print texture. SHEAR. The machine is already directly over you. Camera DOWN ON THE FLOOR just behind the planted hand, looking UP sharply into the forward leaning red shell. Extreme foreshortening. Make the faceted folded pointed white face and the foreshortened massive red shoulders dominate the center of the image, mask occupying roughly 65 percent image HEIGHT, clear against black. The pointed tip hangs right above us. SHADOW the underside, a cold highlight on the plate thickness. The downward V at the brow is razor sharp. Only a single TERRIFYINGLY SMALL brilliant red point peering down out of the thin, fully black V slit. NO round socket, NO visible eyeball or lens, NO symmetrical glowing visor. Keep the white stamped metal with its precise half wing red graphic, registration cross and four square marks. Grazing light reveals fine brushed lines, a few exposed metal nicks at one edge, a fastener. Surround with enormous raised scarlet collar printed with lines of tiny precise white geometric pseudo-writing and dotted scales, palpable corded seams. Dominant shoulder at viewer left with dark bound cable muscle, thousands of parallel lustrous black strings curving in tension over a round joint and disappearing into a rigid satin chrome clamp with a very clear shadow gap. A glimpse of the raised shearing blade and taut twisted lemon rope slicing diagonally across the high sky at the very top. Very low horizon. Hard cool light in overcast industrial daylight. Oppressive, powerful, immaculate.
 Foreground print pass in a distinct depth. A cropped oversized red segmented wedge and smoked-black screen dots cross one bottom edge out of focus, another region of fine red technical pseudo-script broken on a diagonal with red registration ticks across metal and the pale sky, a sparse white guide cross in the negative space. Preserve clean mask geometry and deep eye shadow. No logos from real IP, no title, no captions or panels, no interface borders, no lens flare, no second head, no full figure.
+```
+
+## Hair and eyebrow edits
+
+[Four comparisons](hair/revisions.jpg) · [Decisions](hair.md#four-revisions) · [Feno’s broadcast](offers-prompts.md#feno)
+
+These built-in image generation edits start from the earlier finished cast. They supersede the earlier hair, brow and lash directions for the linked pictures. For each edit, use the stated source as the first image. Masks preserve the surrounding frame and lettering. The action print uses the same [timing overlay](../assets/tide.svg). Recheck the original silhouette and gaze at the intended size after compositing.
+
+### Kick · Wing cut
+
+Edit of the preceding portrait. This established the three marks and removed the human part. The streak of sharp, evenly spaced points looked stiff.
+
+```text
+Edit this original mature cinematic CGI portrait of Kick, the synthetic wind skater. Preserve the exact composition, crop, focal length, beautiful feminine sculpted identity, sideways glance toward picture LEFT, silhouette of face, angle, nose, wine lips, jaw hinge, white champagne bone china, direction of light, chromed arm, racing jacket, black wing insignia, red lozenges, all tiny screen print, foreground orange timing display and pale blue background. This is a VERY specific local edit of the hair and brows. Aim for uncanny high-end manufactured humanity, the graphic realism of Bungie's Marathon 2026. A deeply physical object in a photograph.
+The big change is dark black-cherry red SILK HAIR. Replace the ordinary human parting, swirled wavy flyaways and fluffy hairline with a radical factory-cut asymmetric aerodynamic bob. Along her right temple on picture RIGHT stop the hair in a sharp short two-step cut beside the upper ear, a thin black insert over the ear. Across the upper forehead make a short obliquely sliced micro fringe descending toward picture LEFT, holding clear of the existing red forehead bars. On the picture LEFT side retain the extreme horizontal motion. A single dense thick bank of garnet hair blows sharply left in the crosswind, ROOTED AGAINST THE HEAD, arching over the far eyebrow. It separates into a few overlapping weighty sections of VERY unequal thickness with rigidly precise diagonal chopped ends, stepped like the wing motif. Very fine parallel, nearly invisible strands of soft silk, a broad gentle wine-red sheen skimming across the surface and deep black shadow in the cuts, a very few fine tips at the sheared ends. The silhouette stays incredibly clean and clear, no curls or wisps, no scalp, no fabric ribbons or plastic helmet blades. Keep the sense of SPEED.
+Remove both natural human eyebrows entirely. Leave the sculpted plane and its natural shadow. Her new brows are tiny precise dark burgundy prints ONLY at the INNER ends of the brow bone. Each consists of three very small slanted lozenges like staggered cut ink checks over one another in a short diagonal row rising away from the nose, in perspective. A small clean gap between the marks. The full cluster only a quarter of an eye wide. No long eyebrow, no taper, no brow hairs underneath. The outer two thirds of each ridge are clean bare pearl. Keep the existing vertical red bars, black wing at temple and four large cheek tiles. Preserve thick shaped lids, taper the existing eyeliner closer to the top lid and remove individual lashes. Retain the tilted almond openings, darken white of eye to smoked indigo glass, preserve vivid icy blue square apertures in indigo discs under upper lids looking left. Stay strikingly beautiful. Do not change the angle, subject, contrast, lips or scene. No added text.
+```
+
+### Kick · Silk finish
+
+Edit of the wing cut. We kept the firm upper point and let shorter, softer groups overlap below. See the [portrait](tide/kick-face.jpg).
+
+```text
+Very precise cinematic hair material retouch to this same image. Absolutely lock her beautiful fierce face, the two tiny sets of three diamond brow prints, sculpted brow, indigo optics and glance, angle of eyelids, lips and ear, jaw fitting, forehead graphics, temple step, colors, shining arm, lighting, print and background. Keep the wonderful force of the silhouette. Edit only the flowing garnet hair on the picture LEFT of her head. The existing spikes all end in similar sword points. Make the aerodynamic cut more physical and SOFT. Preserve one sharp leading spike and dense, fluted, short swept crown. Change two of the other sharp points into asymmetric blunt diagonal shears with beautifully fine fibrous brush-cut edges, with a much narrower section separating from the lowest one, lifted by the wind just over the timing marks. Overlap the sections unevenly, reveal slightly more shadow in the cuts and give the lower sections a little gravity. Add just a few isolated hairs leaving the outline at the sheared edges like silky filaments. Barely visible. Subdue the bright sharp specular streak on the top-left hair into a soft, broad wine-red sheen on rich nearly black burgundy silk satin. No curling or fluffy human wig hair, no metal, plastic or feathers. Keep a strong, beautiful, fully rendered cinematic 3D CGI photograph and preserve original framing precisely.
+```
+
+### Kick · Figure
+
+The previous full figure was the edit target. The silk finish guided the head only. Compare the [figure](tide/kick.jpg) with the portrait where the tiny diamonds sit over the inner eye.
+
+```text
+EDIT THE FIRST IMAGE ONLY. Use image TWO solely as the continuity guide to her revised cut hair and eyebrows. Deliver one identical 2:3 VERTICAL full-body CGI character photograph from image ONE. Do not zoom. Keep exact full-figure spacing including skates, blade tips, shadows, both hands, camera and the entire racing outfit. The body and print, all proportions and skin colors must remain completely untouched. No added foreground graphics. Only edit on the head in the upper right.
+Match the stunning original synthetic adult woman in image TWO. She is in the original pose from image one, gazing forward. Replace old loose hair with her very precise manufactured deep black cherry asymmetric bob swept hard to picture LEFT in a crosswind. Dense cut crown following the skull, no hair parting or scalp. Very short diagonal micro fringe and stepped champagne skin notch at picture RIGHT beside upper ear like reference 2. On the left a clean sculptural wing of very fine parallel dark garnet silky fibers, in heavy overlapping sections with irregular slanted shear-cut tips, one pointed top fin, small shadowed cuts, dark valleys, very controlled shape. Wide very soft burgundy satin highlights. No stray messy hairs. No change to outline of jaw and face.
+Remove the two long human eyebrows entirely. Each brow is THREE TINY BURGUNDY INK DIAMONDS on bare bone china above the INNER corner only like image two. Keep the existing four large burgundy tiles on the cheek, black wing on the temple and vertical stack of wine colored stamps on high forehead. Darken sclera to smoky slate indigo, with glowing cobalt blue square eye signals beneath the lids. Keep the same beauty, head size, mouth and focus. No lashes or brush brows. Preserve bright ivory and magenta contrast, crisp microprint, blade soles, chrome arm, all other design and background exactly.
+```
+
+### Kick · Turn
+
+The previous action plate supplied the pose and frame. The revised portrait supplied the cut. In this angle the hair streams right.
+
+```text
+Match the head design in image TWO to the skating pose in image ONE. Output ONLY the edited FIRST image, a vertical 2:3 CGI action photograph on white salt, preserving every pose and framing choice. Only edit the hair and eyebrow region at upper left. Image TWO is a guide to the materials and haircut of the same original synthetic woman. No foreground graphics at all. Preserve all fingers and the exact location of her hand touching salt at bottom left, the shadows, the jacket insignia, the flying printed ribbons on the right, chrome arm, all other printed surfaces, body, composition, face angle, eye direction, expression, tilted head, existing markings, cheek tiles and jaw. This shot's crosswind is blowing hard toward picture RIGHT.
+Replace the human part and messy flyaway hair with her new short black-cherry synthetic cut, keeping the impression of speed. A precisely fitted, dark burgundy, fluted silk crown without visible scalp. A very short oblique cropped fringe with a clean step at the near temple above the visible ear. The larger sections continue from the head and stream hard toward picture RIGHT behind her like one heavy swept wing, dividing into a few very unequal overlapping broad sections. One clean pointed upper section and some bluntly sliced staggered diagonal cut ends, dark folds and visible soft tips. Matte silk and fine parallel fibers catching a broad soft red reflection, barely any stray hairs. No curls, feathers, plastic or metallic sheen. It is the same haircut as the second image seen from the opposite angle. No part or visible human hairline. Keep a little air between the new hair and her far outstretched hand.
+Most important, in place of the long dark brushed eyebrow, erase it clean and put THREE TINY BURGUNDY INK DIAMONDS in a compact slanted row just above the inner corner of the eye near the nose exactly like image TWO. Entire outer brow is bare champagne skin except the original high black wing and vertical burgundy bars. Preserve the soft modeled ridge and its shadow and her intense gaze to picture LEFT. No brow hairs, no individual lashes. Dark smoked glass globe with luminous blue square optical iris under the sharply cut lid. Remain beautiful and unforgettably synthetic.
+```
+
+### Kick · Eye in profile
+
+The upper face crop of the turn was the target, with the new portrait as the second image. The square returned but only one group of brow marks survived.
+
+```text
+This is a very detailed trim of a larger original CGI still. Edit image ONE only with exact alignment and crop. Image TWO is just a reference for the same skater's perfect clean synthetic eye and tiny eyebrow print. The optical eye in image ONE must remain turned to the left. Retain the single blue optical iris and upper winged lid exactly, change the blue center point into the tiny electric blue square in the second image and remove individual eyelashes including those on the inside and under the lower lid. A clean cast lid edge. Replace the tiny clump of red diamonds above the inner corner of the eye near the nose with 3 tiny separate wine colored slanted lozenge transfers in one neat short row rising toward the temple just like the second image. No conventional hair eyebrow. Keep EVERYTHING ELSE in the first photo unchanged. Her burgundy crown, cut, white pearl face, all bigger facial ink markings and their placement, white background, ear, nose bridge, precise screen position and angle of face MUST remain as they are in image one.
+```
+
+### Kick · Second brow
+
+A final edit used just the enlarged eye crop. Only the missing group was taken from this result. The [clean photograph](tide/turn.jpg) and [timed print](tide/timed.jpg) use the same finished frame.
+
+```text
+Surgical continuity retouch only. Keep the existing dark red tiny three slash eyebrow over the FAR eye on the left of the photo. The matching eyebrow above the LARGE visible eye on the RIGHT is missing. ADD the missing second matching eyebrow directly above the INNER CORNER of the big bright blue eye near center of the image, in the space just below the big stack of red vertical markings. The added second eyebrow is a short diagonal line of THREE SEPARATE tiny burgundy parallelogram transfers sloping very slightly UPWARD toward the RIGHT temple, fitted in the bare skin above the inner corner of the eye. Just the same scale as the tiny existing three marks, small gaps. They sit in between the upper eyelid and the base of the stack on her forehead. Open gap on either side. Both eyebrows visible and separate, 3 marks on left and 3 on right. Do not join into one line. Keep all other pixels exactly as in this same crop including hair, cheek, tilted lids, lighting, eye aperture, framing and every other mark. No shadows, no actual hairs or brush brows.
+```
+
+### Suture · Silver inlays
+
+The first edit used the earlier portrait. The body edit used the earlier full figure and this first portrait revision. Compare the [final portrait](tide/suture-face.jpg) with the preceding crop in the [comparison sheet](hair/revisions.jpg).
+
+#### Portrait with the first sweep
+
+```text
+Use case: identity-preserve. Edit this exact original 3:2 horizontal CGI portrait of Suture. Retouch only hair, eyebrows and eyelashes. Freeze the composition, camera, entire face sculpture and every other detail.
+Replace ALL brushed eyebrow hairs with one clipped, narrow satin-silver inlay above each eye, flush with the pale bone china. Give each a blunt inner end, a subtle lengthwise score and ONE tiny break before a short outer segment. This severe, restrained pair of bars follows his existing frown exactly, raised at the temples. Foreshorten the far one. Leave a clean strip of shadowed porcelain between brow and eyelid. Keep the brow bone and crease, remove all eyelashes and preserve the beautiful sharp lid edges over the paired green slit lights.
+Rebuild the silver hair as an unmistakably manufactured sweep, close and sculptural. Dense silver-white silk filaments fused into several precisely cut, broad, gently overlapping sections swept straight back. A shallow widow’s peak. A crisp stepped cut traces the hairline behind the six orange stamps, ending in two short squared steps just above the ear. Graphic from a distance, hair-fine parallel grooves up close. One broad soft grazing sheen crosses each section, with dark narrow recesses. No scalp part, combed human waves, flyaways, cables or metal helmet.
+Keep the handsome mature masculine features, exact downward gaze intent on the tiny seahorse, ivory bisque grain, lips, green jaw rim, glancing green caustics, glove with tweezers, soft foreground globe, dense original graphics and all lighting and focus unchanged. No new elements, no reframing.
+```
+
+#### Figure with the first sweep
+
+```text
+Use case: identity-preserve. Image 1 is the exact full-length CGI character plate to edit. Return the same vertical 2:3 studio shot at 1024 × 1536 with the whole figure including his crown and both shoes. Image 2 is ONLY the reference for the revised silver hair and eyebrows of this same mature male surgeon. Keep the tiny size, angle, pose, illumination and placement of the head in image 1.
+Change ONLY the hair and brows on image 1. Match the precise manufactured silver sweep in image 2. A close sculpted crown of broad overlapping sections of densely fused hair-fine silver silk, swept straight back from a shallow widow's peak. A few dark narrow recesses, soft grazing sheen over parallel grooves. Cut the hairline into sharp rectangular steps at the temple above the visible ear behind the orange marks. No scalp part, human waves, flyaways or helmet. Replace both human eyebrows with very slim clipped satin-silver inlay bars, angled along the existing frown with a tiny break near the outer end. Clean lashless lid edges. Keep the same handsome sharp-featured mature face, orange transfers, lowered gaze, glowing mint horizontal slits under jade lids, ivory mouth and translucent green jaw.
+Freeze every other pixel in image 1. Preserve the delicacy of his fingers and tweezers over the tiny white seahorse inside the globe. Preserve the tank, hose, unnumbered graduations, tall slender proportions, white coat, all forest green and orange prints, split clogs, background, margins, cast shadow and light. No new graphics, elements or reframing.
+```
+
+### Suture · Soften the sweep
+
+The first revision made the silver sections look like steel. This edit used the revised portrait and softened the fibers along the stepped temple while keeping the brow metal crisp.
+
+```text
+Very precise material finishing on the silver hair ONLY in this supplied CGI portrait. Keep the distinctive sculptural shape, the exact SQUARE STEPS of the fringe above the ear and those clean orange marks. Resolve the hair as incredibly fine SHEARED WHITE SILK FIBERS. Right now it looks metallic like identical solid steel strips around his head. Make the white fiber sections slightly different widths, closer, much softer, lower contrast. Look at a precision trimmed white fine Japanese calligraphy brush. Thousands of tightly packed parallel ivory hairs with subtle differences in tone. Finely stagger the actual tips at those sharp temple steps. Let a few very fine hairs in the white crop cross the grooves within the hair and lift at its outside edge. Break up the big chrome reflections into broad soft pearly directional light with pockets of warmer shadow. Same precisely manufactured aerodynamic stepped shape, no fluffy flyaways, curly strands or scalp. Keep all other details EXACTLY the same. In particular his silver metal bar eyebrows and two narrow bright green eye intervals under each lid stay sharp, face lighting unchanged, same tight landscape framing. Preserve his gaze, hands, tweezers, white seahorse, typography and color exactly.
+```
+
+### Suture · Crown at figure scale
+
+The first image was a crop of the revised full figure. The softer portrait supplied the material. The final [body](tide/suture.jpg) keeps the hair from this crop and the brow inlays from the first revision. The pairs of eye lights merge at this distance.
+
+```text
+A precision material finish. Edit only the white hair on the head in image ONE. The second image is only a close-up of the same man's white SILK HAIR to guide its material. Return the same 3:2 photograph from image ONE. Do not move or change the head, face, profile, gaze, lighting, neck, ink, collar, green bottle or background. Exact match to framing and registration is key. The current hair looks like steel panels. Turn them into closely spaced masses of dense fine soft swept-back ivory silk fibers. Follow the swept direction and spacing of those broad sections. A very precise fitted shape with overlapping soft cut edges, matte ivory thread sheen with broad gentle reflections, muted dark fine gaps. Preserve the stepped cut corners by the orange blocks and the overall fitted sculptural manufactured silhouette. No fluffy human hairline. No steel reflections or ridges like helmet slats. Keep the two slender SILVER METAL eyebrow bars, green eyes and exact orange marks on the same side as in image ONE. No other change.
+```
+
+### Lure full figure
+
+The [finished portrait](tide/lure-face.jpg) supplied the face design. The first edit cleared the brow but a dark lash still crossed the silhouette. A second pass on that result gave the eyes too much white. For the third and fourth attempts we started again from the original full figure and the same portrait. Asking for the portrait’s whole facial design in the third render brought back the narrow lime crescents, molded lids, bare ridge and soft cool reflection across the temple. The fourth emphasized the little dark tip of the far lid again. We kept the third, where a very small dark tip remains visible under magnification.
+
+The stance, five spread fingertips, hovering decoy and printed hooks hold at thumbnail size. The cheek grid and the surface reflections shifted slightly. The [finished body](tide/lure.jpg) uses the new head area over the original frame.
+
+#### Selected edit · third render
+
+```text
+Use case: compositing. Replace only the face of the CGI character in image 1 with her finished face from image 2. Image 1 is the composition to edit. Image 2 supplies the face, including its precise profile and forehead, brows, lids, eyes and cheeks, from the front edge of the skull cap to the ivory jaw rail. Return the entire full-length vertical 2:3 studio shot from image 1 with its exact framing, pose and scale.
+Transplant the facial design of image 2 faithfully. She is a stunning synthetic Black woman, with a serene, intent sidelong focus toward frame left. Distinctive full lips, broad nose wings, sculpted cheekbones and beautifully bare, smooth brow ridges cast in deep plum satin silk. Replace the old eyes completely. Exactly like image 2 her eyelids are formed from the shell itself, with an uninterrupted, flawless outer face contour from forehead to cheek, zero protrusions. Sleek narrow smoked-black glass eyes, each with a razor-thin, brilliantly luminous lime yellow crescent tucked under the upper lid. Keep them SMALL and just as bright as the sensor on her decoy. Absolutely no eye whites, eyelashes, eyebrows, eyeliner, or makeup of any kind. Retain the thin white under-eye inlay, pink bars and grid of cheek marks.
+Preserve everything else from image 1 exactly, especially the angle and size of the head, skull cap, hook receiver, neck fibers, yellow jacket and graphic marks, fine lettering, five distinct pink fingertips over the twin-fin decoy, stance, boots, cast shadow and light neutral background. No additional graphics, no reframing or enlargement. Head and both feet entirely in frame.
+```
+
+### Lure's knit and plate portraits
+
+Each built-in image edit used the earlier version of its own material study as image 1 and [the finished silk portrait](tide/lure-face.jpg) as image 2. A feathered mask kept the new brow and lid areas and preserved the original material samples across the nose and cheek.
+
+On [the knit face](tide/lure-knit.jpg), follow the loops from the forehead into the shadow above the lid. On [the plated face](tide/lure-plates.jpg), the lower edge of the forehead panel dips toward the bridge and casts a narrow shadow. The far lashes are gone from both silhouettes. At small size the lime crescents still carry the glance.
+
+#### Knit
+
+```text
+Use case: precise-object-edit. Image 1 is the edit target, our finished micro-knit portrait of Lure. Image 2 is a guide only to her clean, bare brow planes, eyelid shape and expression. Keep the intricate texture and raking light of image 1. Only retouch the eyebrows and the lashes.
+Remove both natural eyebrows completely. Bring the very same aubergine micro-knit of the forehead continuously over the two raised brow ridges into the sockets. Fine loops catch the grazing light on the crest, then darken gently under the turn. Shape these ridges through the knit itself. Leave them utterly bare like image 2. No separate dark arches, hairs, cosmetic shading, paint or new symbols. Erase every single eyelash including the long projecting tuft at the far eye against the dark background on the LEFT edge of her face. Give both lids a precise, uninterrupted rounded knit edge, with the same stern pressure over the tiny lime crescents. Keep her gaze, pupil position, aperture and proportions.
+Preserve the beauty and identity of this Black woman, her face shape, nose and lips, fine stitches everywhere, long thread channels below her eye, white slash and other printed symbols, helmet, jacket, yellow edge light, drone and out-of-focus pink foreground exactly as in image 1. Hold the composition, palette, shadows, surface detail and horizontal 3:2 crop.
+```
+
+#### Plates
+
+```text
+Use case: precise-object-edit. Image 1 is our original finished CGI portrait of Lure with brushed aubergine alloy face panels. Edit that image ONLY around her eyes. Image 2 is a guide to her expression and the clean bare eye contours ONLY. Keep all the rich tactile materials, colors and dramatic lighting of image 1.
+Erase the two natural hairy eyebrows completely. Let the beautifully machined, subtly beveled lower edge of the existing forehead plate itself follow the planes above her eyes. A thin glint and its little cast shadow carry all the expression. Leave open space between that one metal edge and each eyelid, a bare dark plum socket like the clean anatomy in image 2. Absolutely no separate dark brow, stripe, residual eyebrow hairs, paint, new marks or additional parts. Remove every eyelash, especially the whole protruding tuft silhouetted against the dark background on the LEFT edge of her face. Both eyelids are clean uninterrupted molded edges cutting across the same tiny lime crescent irises. Preserve their exact position, size, lid angle and firm sidelong gaze.
+Keep the beautiful Black woman’s identity, face shape, nose, lips, cheek plate and all graphic marks exactly as in image 1. Keep fine horizontal brushing, anisotropic highlights, hardware, cream headgear, neck fibers, yellow rim light, costume, distant drone and foreground blur. No other changes. Same horizontal 3:2 crop.
 ```

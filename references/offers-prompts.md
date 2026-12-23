@@ -6,7 +6,7 @@ In [the gallery](offers.html), compare **Campaign**, **Scene** and **Blind test*
 
 ## Making the plates
 
-The built-in image generator made each scene from text. Each revision used only its own first image as input. The six selected scenes are 1536 × 1024 JPEGs. Use the [transparent SVG](../assets/offers.svg) as six overlays in reading order. Its groups carry a copy of the masters from [the matching labels](../assets/factions.svg) for offline rendering. Headings, small terms and invented scripts can change independently of the scenes. The small marks, dates and codes inside the renders are fictional texture. Set real copy and working codes separately.
+The built-in image generator made each scene from text. Each initial revision used its own first image as input. The final Feno retouch used the revised scene. The six selected scenes are 1536 × 1024 JPEGs. Use the [transparent SVG](../assets/offers.svg) as six overlays in reading order. Its groups carry a copy of the masters from [the matching labels](../assets/factions.svg) for offline rendering. Headings, small terms and invented scripts can change independently of the scenes. The small marks, dates and codes inside the renders are fictional texture. Set real copy and working codes separately.
 
 The prompts below are production records. For new work transfer the decision in the short note, develop another setting and write fresh copy. See [the six film readings](presence.md) for the references behind each choice.
 
@@ -75,6 +75,18 @@ The first face read as a photographed person. The second pass repeats the signal
 **Revision prompt**
 
 > Keep this exact frame with the same woman, hair, ethnicity, square white optics, intense gaze, vulnerable lips, pose, people behind, hand pressing a pink broadcast print across the banned-radio sign and buoy microphone. Change the WOMAN'S MATERIAL AND CONSTRUCTION from a photographic woman with pores into a beautiful premium manufactured adult synthetic woman. Her face has to read as exquisitely soft matte warm dark brown silk bound to perfect sculpted anatomy, silky matte sculpted eyelids, nose, cheeks and lips with incredibly subtle microscopic parallel fiber on a small side patch, perfectly diffuse soft shadows. No pores, no wet skin, no freckles, no bright streaks, no brushed metal. Precise thin boundary of a fitted dark violet translucent polymer ear housing attached to the temple. A couple of tiny hot pink square printed accents and the small sound wave sign printed just high on one cheek. Her violet collar is padded technical ripstop with chunky near-black clips, graphic white safety printing across her shoulder and repeated tiny pink stickers. No added titles, keep other imagery stable. Preserve direct challenging gaze, the small luminous square eyes, orange buoy and poster intervention above all else.
+
+**Hair and brows**
+
+The [broadcast close-up](hair/revisions.jpg) pairs the earlier brushed brows with ink wedges on the same face. A feathered mask kept the generated cut and brows while preserving the original eyes, lashes, mouth, microphone, street posters and jacket. Check how the new lavender sections overlap the close temple. The outer tips of the dark wedges still taper.
+
+```text
+Use case: identity-preserve
+Input image 1 is the edit target. Return this same horizontal 3:2 pirate radio campaign still, full frame. Inpaint ONLY the lavender hair and eyebrows of the foreground woman on the right. Every other part should stay identical, including the two other dockworkers. Keep the energy of the original stare.
+Her new short lavender cut is made in a factory for this particular synthetic face. Replace ALL the fluffy human hair with an asymmetric, close sculptural pixie crop made of dense short tufts of finely fluted lavender silk fiber. Sharp chisel-cut ends, broad little facets staggered against one another, strong shadow lines between groups and a soft satin glint that catches thousands of hair-fine parallel fibers. Let a few blunt facets fall lower over the far temple and step up sharply at the near temple to expose a precision-clipped undercut of lavender velvet above the translucent purple ear piece. Leave open forehead toward the eyes. Striking and beautiful, tough street couture. Maintain the lavender hue and short overall head silhouette. Avoid swept locks, wisps, spikes, scalp part, rigid armor, helmet, braids and long hair.
+Fully remove both brushed hair eyebrows and their painted shadows. Print ONE short aggressive matte-black clipped wedge on each inner brow plane, slanted to match her exact furious expression. Both ends are sharply squared off, the outer third of each brow ridge is bare. One tiny oblique cut through each wedge, two very fine parallel scores along the upper edge. Foreshorten the far brow. Leave the natural shadow of the ridge. No eyebrow hairs or full arches. Keep her eyelids and gaze intact.
+Hold all else fixed. Same beautiful warm mocha synthetic face, tiny white square pupils, mouth open speaking, lashes, joints and cheek graphics. Identical hand gripping the orange microphone, same purple jacket and woven tags, stickers, glove, dockworkers, port and ship. Match the original high-end photographic graphic realism, lighting, texture and color. EXACT signage and typography, including “HARBOR AUTHORITY”, “ILLEGAL BROADCASTING PROHIBITED”, “P-47”, “MUNICIPAL DOCKS NO.3” and “PORT REGULATION § 12.4.7”. No new graphics, type, people or changes to framing.
+```
 
 ## Keel
 

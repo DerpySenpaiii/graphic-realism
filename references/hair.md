@@ -1,6 +1,6 @@
 # Hair and eyebrows on a synthetic shell
 
-[Switch between five brows and two long cuts](hair.html) · [Generation prompts](hair-prompts.md) · [Earlier attempts](wake.html)
+[Switch between five brows and two long cuts](hair.html) · [Four revisions](#four-revisions) · [Generation prompts](hair-prompts.md) · [Earlier attempts](wake.html)
 
 Start with the **space between the hair and the eye**. Decide where the fringe stops, how the brow plane turns into shadow and where the upper lid cuts across the eye. An ordinary scalp part, groomed arches and flowing highlights can turn an otherwise unusual shell into a beauty shot. Use human hair sparingly on invented shells. Preserve the requested style, hair texture, cultural details and likeness.
 
@@ -49,7 +49,21 @@ For long synthetic hair, aim for a **silk-like sheen**. Preserve the curl patter
 | A bob or cropped fringe | Cut a readable step around the ear. Compare the burgundy bob in [Kick’s turn](tide/turn.jpg) with the longer printed costume tapes. Trace each back to its attachment. |
 | Waves or tight coils | Keep the radius and spring. Gather neighboring curves into a scalloped outline. Let the sheen break into short arcs on the outer turns with deep color between them. |
 | Braids or locs | Keep the pattern and weight. Place light on the crossing sections of a braid or let a soft, intermittent sheen follow the cylinder of a loc. Preserve individual ends and the requested parting. |
-| A close human crop | Use the requested hairline and flyaways. Compare [Suture’s swept waves](tide/suture-face.jpg) with [Feno’s short tufts](offers/feno.jpg). A precise cut beside a synthetic detail can carry the contrast. |
+| A short synthetic cut | Compare [Suture’s swept sections](tide/suture-face.jpg) with [the broadcaster’s overlapping lavender tips](offers/feno.jpg). Check the direction of each cut against the ear. |
+| A close human crop | Keep the requested hairline, temples and texture. Look at the left column below for irregular tufts and brushed brows. |
+
+## Four revisions
+
+![Earlier and revised eyes, brows and hair for Kick, Suture, the Feno broadcaster and Lure](hair/revisions.jpg)
+
+Read each row from left to right. Cover the eyes first. Check how the new cut, the brow and the printed marks meet. Then cover the forehead. The glance should survive.
+
+1. **Print.** [Kick’s hair](tide/kick-face.jpg) sweeps left while three small lozenges sit above each inner corner. The longer bars belong to the forehead. Find the same three marks again in [profile](tide/turn.jpg). The hair reverses direction, the ink stays on the face.
+2. **Inlay.** [Suture’s stepped hairline](tide/suture-face.jpg) clears the orange stamps. Compare soft ivory fibers with the hard silver edge just above each green light. Two tiny breaks in the near brow disappear in the [full figure](tide/suture.jpg). Its downward tilt carries the expression there.
+3. **Wedge.** On [Feno’s broadcaster](offers/feno.jpg) the short lavender sections overlap the cropped temple. The two dark angular brows point inward. Their fine cuts echo the small breaks in the printed signal. The lashes remain visible.
+4. **Edge.** [Lure’s plate](tide/lure-plates.jpg) casts a narrow shadow above her eye. A separate brushed brow used to fill the gap. Switch to [knit](tide/lure-knit.jpg) and [silk](tide/lure-face.jpg). Follow the continuous surface over the same ridge.
+
+See the [cast edits](tide-prompts.md#hair-and-eyebrow-edits) and [broadcast edit](offers-prompts.md#feno) for the generation steps.
 
 ## What the artists show
 
