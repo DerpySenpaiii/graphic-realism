@@ -8,6 +8,7 @@ Use this for a body, a lineup, an alternate appearance or a design that needs to
 | --- | --- |
 | How can the viewer feel watched with almost no face visible? | [Assassin](#assassin) and [Recon](#recon) |
 | How much of a human can survive a hard change of material? | [Thief](#thief), [Vandal](#vandal) and [Triage](#triage) |
+| How do strands, fabric and rigid shells meet? | [Construction details](materials.md) and [face formation](#inside-the-face) |
 | How do two protectors differ at game distance? | [Destroyer](#destroyer) and [Sentinel](#sentinel) |
 | How can one chassis imply radically different temperaments? | [Rook](#rook) and [Bishop](#bishop) |
 | How can a player tell a cosmetic from a change of state? | [Mallow, three views](#livery-and-state) |
@@ -73,6 +74,8 @@ Original study · [Suture](tide.md#suture) · [Body comparison](tide.html#suture
 Follow the throwing arm to the drone. The white rounded blocks and blue recesses look closely related to the hardware on the body. Compare [Kwan's color and face studies](https://tobiaskwan.artstation.com/projects/yA0Aon), crediting Bloom and Chavez, with [endoFLEX](https://tauceti.gg/db/runners/endoflex-triage). Its bright ribs and blue mouth change the surface dramatically. The scooped collar and straight frontal axis remain.
 
 **Try** a night technician who watches a deployed tool. Give the empty dock and detached unit complementary recesses. Keep the dark lips fully modeled in profile. Bright outlines around every plate can erase both.
+
+For a second transfer see [Lure](tide.md#lure). Thief informs the sleeves and the space between hand and decoy. Triage informs how the skull surrounds a dark, sculpted face. Compare the flush bridge lines and the proud edge around the jaw in Blog 005, then look for the same difference in depth in a new design.
 
 ### Inside the face
 

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feno · Vibrating black</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#16121c;background:#f4f2ee;--ink:#191520;--violet:#5115cc;--lilac:#e6d9ff;--pink:#fd4299;font:17px/1.35 Arial,sans-serif}
+body{margin:auto;max-width:1380px;padding:clamp(16px,3vw,44px)}
+h1,p{margin:0}
+header,footer,.row,.keys{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer,button,label,.index{font:600 14px/1.2 "Liberation Mono",monospace}
+header{padding-bottom:14px;border-bottom:1px solid}
+header svg{width:93px;fill:var(--violet)}
+h1{font-size:clamp(39px,6.2vw,86px);letter-spacing:-.07em;line-height:1}
+.row{margin:22px 0}
+.keys{gap:0}
+button{color:inherit;border:1px solid var(--ink);background:none;min-height:44px;padding:0 clamp(12px,1.8vw,22px);cursor:pointer}
+button:hover{background:var(--lilac)}
+button:disabled, input:disabled{opacity:.55;cursor:default}
+button[aria-pressed=true]{color:white;background:var(--violet);border-color:var(--violet)}
+button+button{border-left:0}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;position:relative}
+figure{margin:0;position:relative;background:var(--lilac);overflow:hidden}
+canvas{display:block;width:100%;height:auto}
+figure svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.controls{display:flex;align-items:center;background:var(--ink);padding:14px 20px;gap:24px;color:var(--lilac)}
+#toggle{background:var(--lilac);color:var(--ink);border:0;min-width:106px}
+#toggle:before{display:inline-block;content:"";margin-right:10px;width:4px;height:10px;border-inline:3px solid}
+#toggle[data-state=paused]:before{width:0;height:0;border:6px solid transparent;border-left:10px solid;border-right:0}
+#toggle:hover{background:white}
+#toggle:focus-visible,input:focus-visible{outline-color:var(--pink)}
+label{display:flex;gap:12px;align-items:center}
+input{cursor:pointer;accent-color:var(--pink);width:clamp(135px,21vw,290px);margin:0;min-height:32px}
+output{min-width:4ch}
+.index{margin-left:auto;font-size:12px;font-weight:400;letter-spacing:.07em}
+aside{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;font-size:clamp(16px,1.45vw,20px);padding:24px 0}
+h2{font-size:clamp(26px,2.7vw,39px);line-height:1.04;letter-spacing:-.05em;margin:0}
+footer{padding-top:14px;border-top:1px solid;flex-wrap:wrap;font-size:13px}
+a{color:var(--violet);text-underline-offset:3px}
+@media(max-width:850px){
+ .row{align-items:flex-start;flex-direction:column;margin:15px 0}
+ .keys{width:100%}
+ .keys button{flex:1}
+ .index{display:none}
+ .controls{justify-content:space-between}
+ input{width:37vw}
+ aside{grid-template-columns:1fr;gap:10px;padding-block:18px}
+}
+@media(max-width:600px){
+ header,footer,button,label{font-size:12px}
+ header svg{width:70px}
+ figure{aspect-ratio:1.32}
+ canvas,figure svg{position:absolute;width:auto;height:100%;left:50%;transform:translateX(-50%)}
+ figure svg{width:173.16%}
+ header span{text-align:right}
+ .controls{padding:10px;gap:12px}
+ #toggle{min-width:82px;padding:0 6px}
+ label{flex:1;gap:6px}
+ input{width:40px;flex:1}
+ .keys button{padding:0 4px}
+}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 235 90" aria-label="Feno" role="img">
+ <path d="M12 86V46H2V31H12V24Q12 1 36 1H51V17H43Q31 17 31 27V31H48V46H31V86ZM112 86V29H130V36Q136 28 148 28Q166 28 166 48V86H147V53Q147 43 139 43Q131 43 131 53V86Z"/>
+ <path fill-rule="evenodd" d="M108 62H68Q71 78 89 68H107C100 97 48 94 48 58C48 17 112 18 108 62ZM68 51H89Q79 32 68 51ZM201 28C160 28 160 88 201 88C243 88 243 28 201 28ZM201 44C186 44 186 73 201 73C216 73 216 44 201 44Z"/>
+ <path d="M215 4H231V20H215Z" fill="#fd4299"/>
+</svg>
+<span>Voice coil / Material study</span>
+</header>
+<main>
+<div class="row"><h1>Vibrating black</h1>
+<div role="group" aria-label="Compare treatments" class="keys">
+<button data-mode="flat" aria-pressed="false">Flat</button>
+<button data-mode="grain" aria-pressed="false">Grain</button>
+<button data-mode="ripple" aria-pressed="true">Resonance</button>
+</div></div>
+<figure>
+<canvas width="1280" height="560" aria-label="Black particles ripple beneath a fixed violet scale.">Use a canvas-capable browser to compare the three surfaces.</canvas>
+<svg viewBox="0 0 1280 560" aria-hidden="true">
+ <defs>
+  <pattern id="ticks" width="100" height="32" patternUnits="userSpaceOnUse"><path fill="#5115cc" d="M0 0h3v25H0ZM50 0h2v15H50ZM10 0h1v8h-1ZM20 0h1v8h-1ZM30 0h1v8h-1ZM40 0h1v8h-1ZM60 0h1v8h-1ZM70 0h1v8h-1ZM80 0h1v8h-1ZM90 0h1v8h-1Z"/></pattern>
+  <path id="scope" d="M-23 0H23M0 -23V23M-8 -8H8V8H-8Z" stroke="currentColor" fill="none" stroke-width="1.5"/>
+  <g id="pulse"><path d="M0 13H7V25H0ZM11 5H18V33H11ZM22 0H29V38H22ZM33 10H40V28H33Z"/><circle cx="67" cy="19" r="15" fill="none" stroke="currentColor" stroke-width="7"/><path d="M63 15h8v8h-8ZM92 3h37v26h-19l-9 9v-9h-9ZM100 13v6h6v-6ZM115 13v6h6v-6Z" fill-rule="evenodd"/></g>
+ </defs>
+ <path d="M0 0H1200V32H0Z" fill="url(#ticks)" transform="translate(40 0)"/>
+ <path fill="#fc2685" d="M629 0H651V22H629ZM630 29H650L640 42Z"/>
+ <g fill="#5115cc" font-family="Liberation Mono,monospace" font-size="16" font-weight="bold">
+  <text x="40" y="58">VC / 04</text><text x="1240" y="58" text-anchor="end">SOUND CHECK</text>
+ </g>
+ <g color="#f4eaff" fill="#f4eaff">
+  <use href="#scope" x="85" y="340"/><use href="#scope" x="1195" y="340"/>
+  <use href="#pulse" transform="translate(40 493) scale(.93)"/>
+  <use href="#pulse" transform="translate(1110 501) scale(.5)"/><use href="#pulse" transform="translate(1183 501) scale(.32)"/>
+  <path d="M588 516H628V518H588ZM652 516H692V518H652ZM639 505H641V529H639Z"/>
+  <circle cx="640" cy="517" r="19" fill="none" stroke="currentColor"/>
+  <path fill="#fd4299" d="M634 511H646V523H634Z"/>
+ </g>
+</svg>
+</figure>
+<div class="controls">
+<button id="toggle" data-state="paused">Play</button>
+<label>Drive <input type="range" min="0" max="100" value="74"><output>74%</output></label>
+<span class="index">SILENT STUDY &nbsp; / &nbsp; 04</span>
+</div>
+<aside aria-live="polite"><h2>Follow the bright edge.</h2><p>Watch one crest rise against the violet scale. The surface moves in waves. Individual grains catch light for much less time. Pause and change Drive to inspect the silhouette.</p></aside>
+</main>
+<footer><span>Procedural study · No audio</span><a href="faction-tags.png">Feno equipment label ↗</a></footer>
+<script>
+const page = s => document.querySelector(s)
+const canvas = page('canvas'), ctx = canvas.getContext('2d',{alpha:false})
+const W = canvas.width, H = canvas.height, image = ctx.createImageData(W,H)
+const pixels = new Uint32Array(image.data.buffer)
+const colors = new Uint32Array(256)
+const littleEndian=new Uint8Array(new Uint32Array([1]).buffer)[0]===1
+function rgba(r,g,b) { return littleEndian ? (255<<24)|(b<<16)|(g<<8)|r : (r<<24)|(g<<16)|(b<<8)|255 }
+for(let v=0;v<256;v++) colors[v]=rgba(v,Math.min(255,v+1),Math.min(255,v+5+(v>>4)))
+const {sin,cos,sqrt,max,min,exp} = Math
+let seed=475
+function random(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+// Two overlapping radial waves. Store phase and attenuation once per sample.
+const pitch=3, cols=Math.ceil(W/pitch)+1, rows=280
+const A=new Float32Array(rows*cols), B=A.slice(), C=A.slice(), D=A.slice()
+const heights=A.slice(), E=A.slice(), F=A.slice()
+for(let z=0,i=0;z<rows;z++)for(let j=0;j<cols;j++,i++){
+  const x=j*pitch-630, y=(z-102)*4.7
+  const r=sqrt(x*x+y*y), r2=sqrt((x-250)**2+(y+130)**2)
+  const p=.028*r+.52*sin(y*.021+x*.016)+.22*cos(.061*x-.015*y)
+  const q=.038*r2+.48*sin(.027*x-.013*y)
+  const a=66*exp(-r*r/580000), b=29*exp(-r2*r2/480000)
+  const micro=.108*r+.86*cos(.052*x+y*.055)+.32*sin(x*.13-y*.083)
+  E[i]=5*sin(micro); F[i]=5*cos(micro)
+  A[i]=a*sin(p); B[i]=a*cos(p); C[i]=b*sin(q); D[i]=b*cos(q)
+}
+// A fixed set of grains. Project the height field back to front so a ridge
+// can hide its far slope. Each facet retains its own small normal offset.
+const count=rows*cols*2
+const offset=new Float32Array(count),facet=offset.slice(),spark=offset.slice(),lift=offset.slice()
+for(let i=0;i<count;i++){
+  offset[i]=random()*3
+  facet[i]=(random()-.5)*.8
+  spark[i]=random()**3
+  lift[i]=-Math.log(max(.00001,random()))*2.7
+}
+const drive=page('input'), toggle=page('#toggle'), reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let time=.6, mode='ripple', running=!reduce.matches, previous=0, request=0
+function draw(){
+  const force=+drive.value*.01, t=time
+  const a=cos(t*3.1), b=sin(t*3.1), c=cos(t*4.2), d=sin(t*4.2)
+  const depth=mode==='ripple'?force:0, e=cos(t*14), f=sin(t*14)
+  for(let i=0;i<A.length;i++){
+    const wave=A[i]*a-B[i]*b+C[i]*c+D[i]*d
+    heights[i]=depth*(wave+.004*wave*wave+(E[i]*e-F[i]*f)*(.72+.006*wave))
+  }
+  pixels.fill(rgba(230,217,255))
+  const tick=Math.floor(time*30)
+  const width=cols-1
+  for(let z=0;z<rows-1;z++){
+    const base=169+z*1.82
+    for(let j=0;j<width;j++){
+      const i=z*cols+j, h=heights[i], y=base-h
+      const slope=(heights[i+cols]-h)*.28
+      const side=(heights[i+1]-h)*.25
+      const light=max(0,(.55+slope-side*.28)/sqrt(1+slope*slope+side*side))
+      const rim=min(1,max(0,(slope+.06)*1.79))
+      const tone=7+light*light*28+rim*rim*35
+      const col=colors[tone|0]
+      let pos=(y|0)*W+j*pitch
+      const n=Math.ceil(max(2,2.82+h-heights[i+cols]))
+      for(let k=0;k<n&&pos<W*H;k++,pos+=W){
+        pixels[pos]=pixels[pos+1]=col
+        if(j<width-1) pixels[pos+2]=col
+      }
+      if(mode==='flat'||force===0||y>H+30) continue
+      for(let k=i*2;k<i*2+2;k++){
+        const s=spark[k], rise=lift[k]
+        const drift=sin(time*14+facet[k]*18+z*.13+j*.03)
+        const sy=mode==='grain'?((y+offset[k])|0):((y-offset[k]-depth*rise*(1.3+drift))|0)
+        if(sy<1||sy>=H)continue
+        pos=sy*W+min(W-2,(j*pitch+offset[k])|0)
+        const shine=max(0,1-Math.abs(.96-light-facet[k]-drift*.23))
+        const spec=shine**4*(.15+s)*290+rim*(s*170-14)
+        const l=mode==='grain'?15+force*((Math.imul(k^Math.imul(tick,374761393),2246822519)>>>24)*s):max(6,tone*(1+facet[k]*1.3)+spec*min(1,force*4))
+        pixels[pos]=colors[min(255,l)|0]
+        if(s>.66) pixels[pos+1]=colors[min(255,l*.65)|0]
+      }
+    }
+  }
+  ctx.putImageData(image,0,0)
+}
+const copy={
+  ripple:[page('h2').textContent,page('aside p').textContent],
+  flat:['Start with a fixed edge.','The black bed is still. Use the center triangle and the cross below it as anchors when you compare treatments.'],
+  grain:['The grains change in place.','The flecks change brightness independently. Turn up Drive and watch the straight upper edge. Even the brightest flecks leave it intact.']
+}
+function frame(now){
+  if(now-previous>=32){
+    if(previous)time+=min(.08,(now-previous)/1000)
+    previous=now;draw()
+  }
+  request=requestAnimationFrame(frame)
+}
+function update(){
+  cancelAnimationFrame(request)
+  previous=0
+  const play=running&&mode!=='flat'&&+drive.value>0
+  toggle.dataset.state=play?'playing':'paused'
+  toggle.textContent=mode==='flat'?'Still':play?'Pause':'Play'
+  drive.disabled=mode==='flat'
+  toggle.disabled=drive.disabled||+drive.value===0
+  draw()
+  if(play&&!document.hidden)request=requestAnimationFrame(frame)
+}
+const buttons=document.querySelectorAll('[data-mode]')
+for(const button of buttons)button.onclick=()=>{
+  mode=button.dataset.mode
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+  page('h2').textContent=copy[mode][0]
+  page('aside p').textContent=copy[mode][1]
+  update()
+}
+drive.oninput=()=>{page('output').value=drive.value+'%';update()}
+toggle.onclick=()=>{running=!running;update()}
+document.addEventListener('visibilitychange',update)
+reduce.onchange=()=>{if(reduce.matches){running=false;update()}}
+update()
+</script>
+</body></html>

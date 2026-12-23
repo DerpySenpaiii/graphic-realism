@@ -26,6 +26,8 @@ Choose a saturated solid, a two-color construction or a quieter treatment based 
 
 Color can be loud or restrained. Keep paint distinct from emitted light. A mark under shadow should still read as paint. In a night scene an illuminated inspection slot can replace a broad daylight color field. Test against the source exposure.
 
+Two blacks can separate through motion. Compare [a smooth cable against a trembling mantle](traxus.md#vibrating-black). Preserve the cable's continuous highlight. Break the mantle's edge into shifting silver ridges, keeping its broad shadows intact.
+
 ## One world, distinct companies
 
 Design related companies as separate commissions. Decide what each organization does, which people encounter it and how its sign would be made. A freight cooperative might stamp interlocking load-bearing forms into crates. A tissue laboratory might use a delicate name above repeated cell divisions on glass. Use different lettering, joints and proportions to express those different roles. Neither example prescribes a palette.

@@ -18,6 +18,10 @@ The color studies are original examples. Keep their names and visual assets out 
 
 For roster marks, compare what is printed on the product with what the host interface needs to express. Show how a user distinguishes focus, hover and persistent selection, even after an item changes state. See [Factions](identities.md) for a representative and [Supply chains](identities-supply.md) for co-branding.
 
+## When the client should feel dominant
+
+Decide what the organization controls. Try cutting its emblem out of the picture plane and let one detail of the controlled resource complete the shape. Give the audience a moment to recognize the relationship before showing the flat signature. Compare [Traxus and Vulcan](traxus.md) with [Orra’s three views](custody.html). A billboard-sized logo alone proves the client bought space.
+
 ## Give each client a vocabulary
 
 In the [editable study](../assets/factions.svg) each maker has a signature, three smaller signs and a short run of invented writing made from those signs. Follow the groups `keel`, `keel-1` through `keel-3`, `keel-run`, `card-keel` and `keel-tag`. Use the PNG proofs for fixed typography. The vector keeps live supporting text in Liberation Sans, Serif and Mono.

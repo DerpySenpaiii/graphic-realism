@@ -2,7 +2,7 @@
 
 Nine workers keep a coastline running after the sea has gone. This is an original cast. Each study takes a different design question from [one Runner](runners.md) and gives it a new body, profession and graphic identity.
 
-[Open the gallery](tide.html) to switch between early renders, finished bodies and portraits. Select a character and use **Pair** to compare, or the arrow keys to keep a view and change character. Choose **Lineup** to check recognition at small size. For an image prompt start with one entry below and open its individual files. [Generation prompts](tide-prompts.md) document the actual iterations.
+[Open the gallery](tide.html) to switch between earlier renders, finished bodies and portraits. Select a character and use **Pair** to compare, or the arrow keys to keep a view and change character. Choose **Lineup** to check recognition at small size. **Before** shows the previous design for Lure, Moor and Shear and the first comparison render for the other six. For an image prompt start with one entry below and open its individual files. [Generation prompts](tide-prompts.md) document the iterations.
 
 ![Hush, Breaker, Parallax, Pip, Lure, Suture, Kick, Moor and Shear in reading order](tide/lineup.jpg)
 
@@ -51,9 +51,9 @@ Give another old unit one immaculate part. In a portrait check that its own sens
 
 [Body](tide/lure.jpg) · [Face](tide/lure-face.jpg) · [Before and after](tide.html#lure-pair) · [Thief](runners.md#thief)
 
-**What connects a huge soft sleeve to a tiny hard finger?** Trapped air stretches printed hooks around each arm. Braided loops echo the air chambers. The finger supports a fishing decoy with a pink optic like its handler's. Pink rings slide high under the lids. A restrained smile lifts the smooth cheek. The first cloth legs lost the sudden change of material below the waist. The exposed pink knee and tension rods carry the same precision down to a single toe.
+**Who is following whom?** The first decoy danced above an upturned face. Now a small black instrument flies low under a spread pink hand. The planted front foot, line of the shoulders and low gaze move together. A small lime sensor repeats the sliver of light under each lid. A huge hook print swells over one sleeve and returns in pink under the pocket. The collar bunches above a forearm of parallel fibers.
 
-Try a handler and an animal that briefly attend to each other. Match one detail across both. Make the empty space between them active.
+The first redesign still looked like a person in sportswear. For this Black runner, [Triage](runners.md#triage) suggested treating the face, jaw support and crown as separately made parts. Follow the stepped crown over the temple, then the fine grain on the matte lips and the heavier strands behind the jaw. [Switch between silk, knit and plates](tide.html#materials) on the same features. [Silk under light](silk.html) isolates the lid, cheek and lips and includes a movable light. See [the material study](materials.md) for what changes with distance.
 
 ## Suture
 
@@ -75,17 +75,17 @@ On a new precision worker give a patient or specimen the smallest space and the 
 
 [Body](tide/moor.jpg) · [Face](tide/moor-face.jpg) · [Before and after](tide.html#moor-pair) · [Sentinel](runners.md#sentinel)
 
-**Can a protector claim space while remaining still?** The broad bell of the hips is made of separate flotation cells. Two short aqua intervals in brass, a raised lacquered chin and the slant of the hat make a level gaze. The first beacon touched the boot. Moving it outside the stance gave the tether a direction. A fine chart on the center float disappeared at small sizes, so a navy wave returned. A map can be much larger in the portrait.
+**Can a protector claim space while remaining still?** A continuous flotation skirt hid the bend at the hips. Separate white pressure cases now hang from a belt, leaving open space between the legs. Follow the yellow hose from one case to the beacon. The first revision let its antenna run into the far boot. A gap of pale ground now puts the device out in front.
 
-For another guardian show what the stance protects. Check the relationship between the farthest device and the nearest extremity with all color removed.
+The blue visor projects past the chest. A tiny yellow bar holds steady above a black fringe under the glass. Two reflected lights tell us what the guard faces. Compare the compressed seals, scuffed frame and wet convex surface. For another guardian choose one place to show [vibration](resonance.html) and leave a rigid reference beside it.
 
 ## Shear
 
 [Body](tide/shear.jpg) · [Face](tide/shear-face.jpg) · [Before and after](tide.html#shear-pair) · [Bishop](runners.md#bishop)
 
-**Where is the stored energy?** One silver hand carries weight between legs folded almost past the head. A red rotary iris looks out through a faceted beak. White script runs up a scarlet textile collar, much tighter than the wave cut into the shin graphic. The open blades first made a strong but ambiguous diagonal. One yellow line and a few frayed fibers at the hinge supplied a job and an instant.
+**How small can a threatening eye be?** The exposed rotary lens used to fill the center of the face. Now two planes of pale sheet metal meet above a point of red light. The low camera enlarges the planted hand and lets the brow look down on us. Cover the light. The machine should still feel in control.
 
-For a coiled machine choose the moment just before a change. Check the contacts and the spaces between moving parts. A plausible still cannot prove mechanical clearance through an entire movement.
+Compare the black strands pulling through a silver brace, the red weave crushed into a fold and the yellow rope fraying between the blades. Each bundle is doing something different. For another coiled machine show the instant before a change, then check contacts and clearance in a second pose.
 
 ## Compare with care
 

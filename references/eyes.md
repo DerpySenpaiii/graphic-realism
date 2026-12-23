@@ -4,11 +4,15 @@ Start with [the matched crops](eyes.jpg) or [switch treatments at the same scale
 
 In reading order, the first crop has a natural pupil and a hard studio reflection. The black globe and cyan dash in the second lose direction at a small size. The third restores the glance with a dark disc around a flat square. In the [final portrait](backlook.jpg) an inset bright center and a thin circular groove restore depth. The lid cuts the disc, with more of the square exposed than intended. Inspect the mask as well. Successive image edits also increased its fine surface pattern. For a strict local correction isolate the eye region.
 
-For a broader comparison open [nine original portraits](tide/portraits.jpg). Cover the body and name the direction of attention in each. Compare the lower arc under [Hush’s lids](tide/hush-face.jpg), the reflected shell inside [Pip’s lens](tide/pip-face.jpg) and the long brass strip across [Moor’s face](tide/moor-face.jpg). In the last case the raised chin and even light intervals carry the expression. Vary how the viewer finds the gaze before assigning another iris color.
+For a broader comparison open [nine original portraits](tide/portraits.jpg). Cover the body and name the direction of attention in each. Compare the lower arc under [Hush’s lids](tide/hush-face.jpg), the reflected shell inside [Pip’s lens](tide/pip-face.jpg) and the offset yellow dash on [Moor’s visor](tide/moor-face.jpg). On Moor, the tilt of the shield and the reflected lights help locate the horizon.
+
+Compare [Shear’s two heads](tide.html#shear-pair). The old round iris made the machine seem curious. A thin black V now supplies the direction, and a tiny red point gives it a target. Reduce the image until the point disappears. Can you still feel the machine looking down at you? For a human-shaped eye, see how [Lure’s lid](tide/lure-face.jpg) clips a bright arc while the surrounding [surface](materials.md) turns over the cheek.
 
 Compare the [rescue face in shadow](shell-study.jpg) with the [signals edition](shell-field.jpg). At the same height, the hollow orange diamond has to suggest an eye before it reads as the distant harbor sign. The outer blue disc and lid overlap anchor it in the head. Some lash detail shifted in this edit. For a locked portrait check those edges against the original.
 
 ## Look closely
+
+In [Silk under light](silk.html), select **Lid** and compare the three renders. Follow the lash edge, the small bright patch on the middle lid and the much quieter shading on the final lid. The arc inside the eye stays in place. Try to keep the gaze legible after removing the lash fringe. Use **Lips** to check the same finish over a different curve.
 
 These observations describe individual frames. They do not specify game shaders, literal electronics or every cosmetic. Keep the distinctions between art, development, promotional portrait and play.
 

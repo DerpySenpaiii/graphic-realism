@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orra · Custody study</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#2c1111;background:#f4efe6;font:16px/1.35 "Liberation Sans",Arial,sans-serif}
+body{max-width:1310px;margin:auto;padding:clamp(14px,3vw,48px)}
+header,nav,footer,.index{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer,.index,button,.over{font:600 14px/1.3 "Liberation Mono",monospace}
+header{padding-bottom:12px;border-bottom:2px solid;text-transform:uppercase}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{color:#ac260c}
+header svg{height:28px;fill:#d32c14}
+.index{gap:9px}
+h1,p{margin:0}
+nav{margin:19px 0}
+h1{font:normal clamp(38px,5vw,70px)/.95 "Liberation Serif",Georgia,serif;letter-spacing:-.05em}
+.controls{display:flex}
+button{color:inherit;background:transparent;min-height:44px;padding:0 clamp(10px,1.8vw,28px);border:1px solid;cursor:pointer}
+button + button{border-left:none}
+button:hover{background:#e5dacf}
+button[aria-pressed=true]{color:white;border-color:#371111;background:#371111}
+button[aria-pressed=true]::before{content:"";display:inline-block;background:#ff4c29;border-radius:100%;width:8px;height:8px;margin-right:8px}
+:focus-visible{outline:3px solid #0451ef;outline-offset:3px;position:relative}
+#stage{aspect-ratio:2/1;background:#340d13;position:relative;overflow:hidden}
+#stage>svg{display:block;width:100%;height:100%}
+#stage [data-scene]{display:none}
+#stage[data-layer=case] [data-scene=case],#stage[data-layer=frame] [data-scene=frame],#stage[data-layer=terms] [data-scene=terms]{display:block}
+#copy{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;padding:22px 0 28px}
+.over{color:#9e230e;text-transform:uppercase;display:block;margin-bottom:8px}
+h2{font:normal clamp(28px,3vw,41px)/1.04 "Liberation Serif",Georgia,serif;letter-spacing:-.035em;margin:0}
+p{font-size:clamp(16px,1.5vw,20px);line-height:1.43;max-width:54ch}
+footer{padding-top:16px;border-top:1px solid;flex-wrap:wrap}
+@media(max-width:720px){
+  nav{align-items:flex-start;flex-direction:column}
+  .controls{width:100%}
+  button{flex:1;padding:0 3px}
+  header,.index,footer,button{font-size:12px}
+  header svg{height:20px}
+  #copy{grid-template-columns:1fr;gap:10px;padding-block:16px}
+  .over{font-size:12px}
+
+}
+</style>
+</head>
+<body>
+<header><div class="index"><svg viewBox="0 0 98 76" aria-hidden="true"><use href="#seeds"/></svg>Orra / 07</div><span>Identity study</span></header>
+<main>
+<nav aria-label="Compare the three treatments">
+<h1>In whose care?</h1>
+<div role="group" aria-label="View" class="controls">
+<button aria-pressed="false" data-layer="case">Case</button>
+<button aria-pressed="true" data-layer="frame">Aperture</button>
+<button aria-pressed="false" data-layer="terms">Terms</button>
+</div>
+</nav>
+<div id="stage" data-layer="frame">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" aria-labelledby="picture" role="img">
+<title id="picture">A fern seen only through the narrow overlap of two vermilion seeds.</title>
+<defs>
+<!-- The two overlapping seeds are shared with the Orra drawing in assets/factions.svg. -->
+<path id="seeds" fill-rule="evenodd" d="M49 4C20 -16 -12 42 4 63Q22 86 49 60Q76 86 94 63C110 42 78 -16 49 4ZM49 4Q76 28 49 60Q22 31 49 4Z"/>
+<g id="name"><path fill-rule="evenodd" d="M136 10C99 10 99 64 136 64C174 64 174 10 136 10ZM135 12C111 12 111 62 137 62C161 62 161 12 135 12Z"/>
+ <path id="letter-r" d="M166 63V61Q172 61 172 57V38Q172 33 166 33V31L178 28V36C184 25 194 26 194 31C194 36 190 36 187 33Q183 30 179 39V57Q179 61 186 61V63Z"/>
+ <use href="#letter-r" x="30"/>
+ <path fill-rule="evenodd" d="M226 39C227 23 252 25 252 38V54Q252 63 258 58L259 59Q252 69 246 58C232 73 215 58 230 48Q236 45 245 42V37C245 28 233 28 232 37Q232 43 226 39ZM245 44C224 50 235 68 245 55Z"/></g>
+<path id="lens" d="M49 4Q76 28 49 60Q22 31 49 4Z"/>
+<clipPath id="window"><use href="#lens" transform="translate(159 -3) scale(9)"/></clipPath>
+<g id="caliper" stroke="currentColor" fill="none">
+  <path d="M0 0H120M8 -5V5M112 -5V5M50 0l10 -7 10 7 -10 7Z"/>
+  <circle cx="60" cy="0" r="13"/>
+</g>
+<g id="key">
+  <path d="M0 9Q6 10 7 0Q17 2 7 15ZM17 0H22V14H17ZM26 0H37L26 14ZM40 7L48 0V14ZM52 0H66L59 7 66 14H52Z"/>
+  <use href="#seeds" transform="translate(70 0) scale(.19)"/>
+</g>
+<g id="axis" fill="#f3e3c9" color="#f3e3c9">
+  <use href="#caliper" x="30" y="300"/>
+  <use href="#key" transform="translate(42 332) scale(.8)"/>
+  <use href="#seeds" transform="translate(50 212) scale(.7)"/>
+</g>
+</defs>
+<g data-scene="case">
+  <image href="orra-field.jpg" width="1200" height="800" y="-89"/>
+</g>
+<g data-scene="frame">
+  <rect width="1200" height="600" fill="#310d16"/>
+  <g clip-path="url(#window)">
+    <image href="orra-field.jpg" x="-1485" y="-756" width="2580" height="1720" transform="rotate(-11 600 285)"/>
+  </g>
+  <use href="#seeds" transform="translate(159 -3) scale(9)" fill="#fa391c"/>
+  <use href="#axis"/>
+  <use href="#axis" transform="rotate(180 600 300)"/>
+  <g font-family="Liberation Mono,monospace" font-size="16" fill="#ffead5" letter-spacing="2">
+    <text x="34" y="46">CULTIVAR</text><text x="34" y="68">07 / A</text>
+    <text text-anchor="end" x="1166" y="542">KEEP</text><text text-anchor="end" x="1166" y="564">PAIRED</text>
+  </g>
+  <path stroke="#ffead5" fill="none" stroke-width="2" d="M31 543v26h26m1086 -538h26v26M200 292v16m-8 -8h16m784 0h16m-8 -8v16"/>
+</g>
+<g data-scene="terms">
+  <rect width="1200" height="600" fill="#f8e6c6"/>
+  <path d="M0 0H1200V600H0Z M2 2V598H1198V2Z" fill="#371111" fill-rule="evenodd"/>
+  <g font-family="Liberation Mono,monospace" fill="#57191b" font-size="22" letter-spacing="2">
+    <text x="48" y="64">ORRA / 07</text>
+    <text text-anchor="end" x="1152" y="64">CULTIVATION LEASE</text>
+    <use href="#key" transform="translate(536 39) scale(1.45)"/>
+  </g>
+  <path d="M48 94H1152M48 440H1152" stroke="#57191b" stroke-width="2"/>
+  <use href="#seeds" transform="translate(84 148) scale(3.2)" fill="#d82c16"/>
+  <use href="#name" transform="translate(84 148) scale(3.2)" fill="#481317"/>
+  <use href="#caliper" x="1026" y="264" color="#57191b"/>
+  <g fill="#481317" font-family="Liberation Serif,Georgia,serif" font-size="39">
+    <text x="48" y="498">The first harvest is yours.</text>
+    <text x="48" y="548">All new growth belongs to Orra.</text>
+  </g>
+  <g fill="#d82c16"><use href="#seeds" transform="translate(1025 503) scale(.55)"/><use href="#seeds" transform="translate(1095 503) scale(.55)"/></g>
+</g>
+</svg>
+</div>
+<div id="copy" aria-live="polite">
+<div><span class="over" id="step">02 / 03</span><h2>The mark controls the view.</h2></div>
+<p>The two seeds grow until their overlap is the only opening. The printing on the case disappears. The fern inside the vial fills the gap in the emblem.</p>
+</div>
+</main>
+<footer><a href="field.html#orra">Compare packages ↗</a><a href="orra-field.jpg">Source image ↗</a><a href="faction-tags.png">Six clients ↗</a></footer>
+<script>
+const views = {
+  case: ['01','The mark names the maker.','Two seeds share a narrow opening. Find them on the case, the paper seal and the vial. The fern is still one detail among many.','A cream case, printed fern and two vials. One holds a specimen.'],
+  frame: ['02',document.querySelector('h2').textContent,document.querySelector('#copy p').textContent,document.querySelector('#picture').textContent],
+  terms: ['03','The mark claims the harvest.','“The first harvest is yours. All new growth belongs to Orra.” The overlap goes blank again. This fictional lease explains why the supplier kept the plant in sight.','The gap between two scarlet seeds on a cultivation lease goes blank.']
+}
+const buttons = [...document.querySelectorAll('button')]
+function show(layer) {
+  const [index, title, caption, alt] = views[layer]
+  document.querySelector('#stage').dataset.layer = layer
+  document.querySelector('#picture').textContent = alt
+  document.querySelector('#step').textContent = index+' / 03'
+  document.querySelector('h2').textContent = title
+  document.querySelector('#copy p').textContent = caption
+  buttons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.layer===layer)))
+}
+buttons.forEach((b,i) => {
+  b.onclick = () => show(b.dataset.layer)
+  b.onkeydown = event => {
+    if (!['ArrowRight','ArrowLeft'].includes(event.key)) return
+    event.preventDefault()
+    const next = buttons[(i+(event.key==='ArrowRight' ? 1 : 2))%3]
+    next.focus()
+    next.click()
+  }
+})
+</script>
+</body></html>

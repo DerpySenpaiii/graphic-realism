@@ -14,11 +14,11 @@ Start with the deliverable. Add a subject study only where it changes a decision
 
 | Deliverable | Start here | For a specific problem |
 | --- | --- | --- |
-| Humanoid, face, costume or lineup | [Nine original bodies and faces](references/tide.md) · [Shells](references/shells.md) | [Eyes and gaze](references/eyes.md) · [Runner studies](references/runners.md) |
+| Humanoid, face, costume or lineup | [Nine original bodies and faces](references/tide.md) · [Shells](references/shells.md) | [Strands, weave and plates](references/materials.md) · [Eyes and gaze](references/eyes.md) · [Runner studies](references/runners.md) |
 | Location, landscape, interior | [Zones and variations](references/zones.md) | [Camera and stills](references/stills.md) · [Narrative, NPCs and AI](references/world.md) |
 | Product, vehicle, weapon, robot or creature | [Industrial design](references/objects.md) | [Enemies and movement](references/encounters.md) |
 | Other artwork, cinematography, edits | [Stills](references/stills.md) | [Framing and type across media](references/direction.md) |
-| Company mark, even inside a game | [Logos](references/logos.md) | [Factions and representatives](references/identities.md) · [Manufacturers and packaging](references/identities-supply.md) |
+| Corporate identity, logo or faction | [Logos](references/logos.md) · [Factions and representatives](references/identities.md) | [Corporate power and framing](references/traxus.md) · [Manufacturers and packaging](references/identities-supply.md) |
 | Poster, cover, campaign, print | [Posters](references/posters.md) | [Symbols, decals, microtype and nonsense text](references/marks.md) in any medium |
 | Website, app or playable game | [Public site](references/web.md) · [Task interface](references/ui.md) · [Game, menu or HUD](references/game.md) | [Campaign vs play](references/direction.md) · [Live examples](references/preview.html) |
 
@@ -28,6 +28,7 @@ Start with the deliverable. Add a subject study only where it changes a decision
 - For original work, transfer that relationship to a new action, arrangement and identity. Describe it in words if conditioning on the image would copy the design. Keep reference characters, marks and layouts out of the result. For revisions, hold approved choices fixed.
 - Make [rich symbolism](references/marks.md) visible from the first pass. Give the largest mark real weight. Carry distinct secondary signs across several parts and pack runs of tiny type, invented script and pictograms into selected areas. For key art add a separate layer of cropped graphics crossing the frame. Compare [nine quiet and densely marked pairs](references/field.md). Let the eye, gesture or action breathe. Respect quiet briefs, exact copy and real controls.
 - Choose who made the thing, who uses it and what has changed. Check the beauty of the underlying form before piling on effects. For a cast, compare [silhouettes](references/tide/lineup.jpg) and [faces](references/tide/portraits.jpg) separately. Give each a distinct build, temperament, gaze, wardrobe and fabrication process.
+- Vary [how each shell is made](references/materials.md). For the silky string texture on a face, keep the form smooth. Use diffuse matte shading over the lids, nose, cheeks and lips. Let faint parallel lines emerge in a small midtone patch and disappear with distance. Bright streaks read as polished metal. [Move the light](references/silk.html) and [compare silk, knit and plates](references/tide.html#materials). Exposed cords gather at anchors. A rigid plate casts a thin edge shadow. Use ceramic only where its particular finish matters.
 - For a difficult match see [visual principles](references/style.md). For connected examples see [the pollen exchange](references/exchange.md) or its [interactive studies](references/exchange.html). [Production sources](references/sources.md) distinguish evidence from interpretation. Local guidance works offline.
 
 ## Compare and refine

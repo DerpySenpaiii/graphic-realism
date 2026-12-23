@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lure · Silk under light</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#221a26;--paper:#f6f5f0;--accent:#d8ff2f;--pink:#e40067;--line:#c8c0c6;--mono:600 13px/1.3 "Liberation Mono",monospace;font:17px/1.38 Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+body{max-width:1450px;padding:clamp(16px,3vw,46px);margin:auto}
+p,h1,h2,figure{margin:0}
+header,footer,.row,.keys{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer,.index,.keys,label,button,.link{font:var(--mono)}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:#a30050}
+header,footer{padding-block:12px;border-block:1px solid}
+header{padding-top:0;border-top:0}
+header span,.index{display:flex;align-items:center;gap:12px}
+header svg{width:37px;height:40px}
+h1{font-size:clamp(44px,6.6vw,92px);line-height:.96;letter-spacing:-.07em}
+h2{font-size:clamp(30px,3.8vw,58px);letter-spacing:-.06em;line-height:1}
+.intro{margin:clamp(22px,3vw,42px) 0}
+.intro p{max-width:39ch;text-wrap:pretty}
+.study{display:grid;grid-template-columns:1.75fr minmax(320px,1fr);gap:clamp(20px,3vw,48px);align-items:center}
+figure{aspect-ratio:3/2;overflow:hidden;background:var(--ink);position:relative}
+figure img{width:100%;height:auto;display:block;position:absolute;inset:0;transform-origin:0 0}
+figure img[hidden]{display:none}
+aside{display:grid;gap:clamp(14px,1.9vw,28px)}
+aside p{max-width:39ch;text-wrap:pretty}
+.index{color:#7b405d}
+.index:before{content:"";width:20px;height:12px;transform:skew(-22deg);background:repeating-linear-gradient(90deg,var(--pink) 0 4px,transparent 4px 7px)}
+.keys{justify-content:start;flex-wrap:nowrap;gap:0}
+button{color:inherit;min-height:44px;background:transparent;border:1px solid;padding:0 clamp(10px,1.2vw,20px);cursor:pointer}
+button:hover{background:#e2ded9}
+button[aria-pressed=true]{color:var(--accent);border-color:var(--ink);background:var(--ink)}
+button+button{border-left:0}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;position:relative;z-index:3}
+.link{text-underline-offset:3px}
+#caption{min-height:5.7em}
+#caption strong{font-weight:700}
+.rule{margin-top:clamp(24px,4vw,56px);border-top:1px solid;padding-block:22px}
+.rule p{max-width:48ch}
+.demo{background:var(--ink);color:var(--paper)}
+canvas{display:block;width:100%;aspect-ratio:2.45;height:auto}
+.controls{display:grid;align-items:center;grid-template-columns:1fr 1fr auto;gap:24px;padding:18px 22px}
+label{display:flex;align-items:center;gap:12px}
+input{flex:1;min-width:0;width:100%;height:34px;accent-color:var(--accent);cursor:pointer}
+output{color:var(--accent);min-width:4ch;text-align:right}
+#reset:hover{background:#4b3b4d}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,44px);margin:28px 0}
+.notes strong{display:block;margin-bottom:6px}
+footer{border-bottom:0}
+@media(max-width:850px){
+ .study{grid-template-columns:1fr}
+ aside{gap:15px}
+ aside p,.intro p,.rule p{max-width:58ch}
+ #caption{min-height:0}
+ .controls{grid-template-columns:1fr;gap:5px;padding:15px}
+ .controls label{display:grid;grid-template-columns:9ch minmax(0,1fr) 4ch}
+ .controls button{justify-self:start}
+ .notes{grid-template-columns:1fr}
+ .intro{align-items:flex-start}
+}
+@media(max-width:460px){
+ :root{font-size:16px;--mono:600 12px/1.3 "Liberation Mono",monospace}
+ .keys button{padding-inline:7px;flex:1}
+ #caption{min-height:6.9em}
+ body{padding:14px}
+}
+@media(forced-colors:active){button[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-4px}}
+</style>
+</head>
+<body>
+<header>
+  <span><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M18 1V39M18 14C9 21 3 19 4 9L1 13M18 14C27 21 33 19 32 9L35 13M18 28C9 35 3 33 4 23L1 27M18 28C27 35 33 33 32 23L35 27" fill="none" stroke="currentColor" stroke-width="3"/><path d="M0 0H10L0 9Z" fill="#e40067"/></svg>AFTER THE TIDE &nbsp; / &nbsp; 05</span>
+  <a href="tide.html#materials">Face materials ↗</a>
+</header>
+<main>
+<div class="intro row">
+  <h1>Silk under light</h1>
+  <p>Look at Lure from a distance, then move in. The face stays smooth. A patch of fine lines appears where the cheek turns into shadow.</p>
+</div>
+<section class="study" aria-label="Compare the two portraits">
+  <figure>
+    <img id="finished" src="tide/lure-face.jpg" width="1536" height="1024" alt="Lure in profile with a matte plum eyelid, luminous lime arcs and a pale cheek slash">
+    <img id="early" src="tide/lure-lid.jpg" width="1536" height="1024" alt="Earlier render with a lash edge and sharper vertical lines on the lip" hidden>
+    <img id="glare" src="tide/lure-glare.jpg" width="1536" height="1024" alt="A trial with a bright patch on the lid and streaks across the cheek" hidden>
+  </figure>
+  <aside>
+    <span class="index">01 / PORTRAIT</span>
+    <div class="keys" role="group" aria-label="Inspect a feature">
+      <button data-spot="face" aria-pressed="true">Face</button>
+      <button data-spot="lid" aria-pressed="false">Lid</button>
+      <button data-spot="cheek" aria-pressed="false">Cheek</button>
+      <button data-spot="lip" aria-pressed="false">Lips</button>
+    </div>
+    <p id="caption" aria-live="polite">Try Earlier, Glare and Silk. The first face still has lashes. The second catches sharp streaks of light. On the last, more of the face falls into soft, even color.</p>
+    <div class="row">
+      <div class="keys" role="group" aria-label="Portrait version">
+        <button data-version="early" aria-pressed="false">Earlier</button>
+        <button data-version="glare" aria-pressed="false">Glare</button>
+        <button data-version="finished" aria-pressed="true">Silk</button>
+      </div>
+      <a id="open" class="link" href="tide/lure-face.jpg" target="_blank" rel="noopener">Full size ↗</a>
+    </div>
+  </aside>
+</section>
+<section aria-labelledby="sample-title">
+  <div class="rule row">
+    <h2 id="sample-title">Move the light</h2>
+    <p>This separate, simulated swatch shows one way to get the effect. Move the light across the form. Look for a small patch of regular lines near the edge of the light. Pull back until it disappears.</p>
+  </div>
+  <div class="demo">
+    <canvas aria-label="A plum satin surface with a directional sheen. The controls change light angle and viewing distance." width="1225" height="500"></canvas>
+    <div class="controls">
+      <label>Light <input id="angle" type="range" min="-65" max="65" value="-6"><output for="angle">−6°</output></label>
+      <label>Distance <input id="distance" type="range" min="0" max="100" value="6"><output for="distance">6%</output></label>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+  <div class="notes">
+    <p><strong>Follow the form</strong>Turn the grain as the surface curves. On a lid it has very little room. The cheek can carry a longer, quieter run.</p>
+    <p><strong>Soften the light</strong>Let light spread across the surface. Keep the fine lines close in value to the surrounding color. Bright individual glints give the impression of polished metal.</p>
+    <p><strong>Check the small view</strong>Let the fine pattern fade before it flickers or forms stripes. Keep the edges of the eye and the printed marks crisp.</p>
+  </div>
+</section>
+</main>
+<footer><span>Original renders · Simulated material</span><a href="tide.html#lure">Lure, full figure ↗</a></footer>
+<script>
+function paintSilk(canvas, angle, distance) {
+  const box = canvas.getBoundingClientRect()
+  if (!box.width || !box.height) return
+  const dpr = Math.min(window.devicePixelRatio || 1, 1350 / box.width)
+  const w = Math.max(1, Math.round(box.width * dpr)), h = Math.max(1, Math.round(box.height * dpr))
+  if (canvas.width !== w || canvas.height !== h) {
+    canvas.width = w
+    canvas.height = h
+  }
+  const ctx = canvas.getContext('2d')
+  const image = ctx.createImageData(w, h), rgb = image.data
+  // Fixed camera, diffuse light rotating around the side of one curved surface.
+  const rad = (angle - 27) * Math.PI / 180
+  const lx = .955 * Math.cos(rad), ly = .955 * Math.sin(rad)
+  const clamp = x => Math.max(0, Math.min(1, x))
+  const smooth = x => x * x * (3 - 2 * x)
+  const spacing = 3.28 / (1 + distance * .012)
+  const grain = 17 * smooth(clamp((spacing * Math.min(1, dpr) - 1.53) / 1.54))
+  const freq = 2 * Math.PI * box.height / spacing
+  let i = 0
+  for (let j = 0; j < h; ++j) {
+    const y = (j + .5) / h - .64
+    for (let k = 0; k < w; ++k) {
+      const x = (k + .5 - w * .415) / h - .23 * y
+      const u = x / 1.15, v = y / 1.02
+      const edge = 1 - u * u - v * v
+      const z = Math.sqrt(Math.max(0, edge))
+      const cover = smooth(clamp(.5 + 65 * edge))
+      const roll = Math.exp(-15 * (x + .42 * y - .3) ** 2)
+      const light = lx * u + ly * v + .296 * z + roll * .105
+      const shade = smooth(clamp((light + .21) / 1.25))
+      // Keep the fine grain inside the half-tone. No raised ridges or glints.
+      const along = .53 * x + .85 * y, across = .8 * x - .56 * y
+      const field = Math.exp(-10 * (along - .07) ** 2 - 23 * (across - .34) ** 2 - 18 * (light - .695) ** 2)
+      const phase = freq * (across + .05 * x * y + .09 * y * y)
+      const lines = grain * field * Math.sin(phase)
+      rgb[i++] = 7 + cover * (125 * shade * shade + 12 * shade + lines)
+      rgb[i++] = 13 + cover * (160 * shade + lines)
+      rgb[i++] = 22 + cover * (168 * shade - 35 * shade * shade + lines)
+      rgb[i++] = 255
+    }
+  }
+  ctx.putImageData(image, 0, 0)
+}
+
+const select = selector => document.querySelector(selector)
+const shots = {
+  face: [1, 0.5, 0.5, select('#caption').textContent],
+  lid: [3.8, 0.411, 0.305, 'Watch the area just above the lime arc. The earlier lid has a hard fold and separate lashes. Glare removes them but puts a bright spot on the lid. Silk lets the light spread out along the curve.'],
+  cheek: [3.25, 0.425, 0.441, 'The cheek is the easiest place to see direction. Glare makes the lines flash like scratches. In Silk, look for a quiet patch of darker lines where the lit plane begins to turn away.'],
+  lip: [3.7, 0.348, 0.632, 'Follow the lower lip into shadow. Earlier shows individual ridges. Glare groups them into a reflection. In Silk the shape comes from the two planes of the mouth and the dark gap between them.']
+}
+function bindGroup(key, change) {
+  const buttons = Array.from(document.querySelectorAll('[data-' + key + ']'))
+  buttons.forEach(button => button.onclick = () => {
+    for (const other of buttons) other.setAttribute('aria-pressed',String(other === button))
+    change(button.dataset[key])
+  })
+}
+const portraits = document.querySelectorAll('figure img')
+bindGroup('spot', key => {
+  const [scale, x, y, caption] = shots[key]
+  for (const image of portraits) {
+    image.style.transform = 'translate(' + 100*(0.5-scale*x) + '%, ' + 100*(0.5-scale*y) + '%) scale(' + scale + ')'
+  }
+  select('#caption').textContent = caption
+})
+bindGroup('version', id => {
+  for (const image of portraits) image.hidden = image.id !== id
+  select('#open').href = select('#' + id).src
+})
+const sample = select('canvas')
+const angle = select('#angle')
+const distance = select('#distance')
+let pending
+function update() {
+  cancelAnimationFrame(pending)
+  pending = requestAnimationFrame(() => {
+    select('[for=angle]').textContent = angle.value + '°'
+    select('[for=distance]').textContent = distance.value + '%'
+    paintSilk(sample, Number(angle.value), Number(distance.value))
+  })
+}
+angle.oninput = distance.oninput = update
+select('#reset').onclick = () => {
+  angle.value = angle.defaultValue
+  distance.value = distance.defaultValue
+  update()
+}
+new ResizeObserver(update).observe(sample)
+update()
+</script>
+</body>
+</html>

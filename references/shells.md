@@ -4,18 +4,24 @@ When the brief calls for a face like a human sculpture, preserve the anatomy and
 
 For character requests open the [original cast](tide.md) first. Pick a body by weight and movement, then a different close-up by the emotion needed. In a new cast, design the profiles together before polishing individual faces. Separate at least the head shape, joint placement, silhouette of the clothes, optical construction and center of weight. Make each figure appealing even when the graphics are hidden.
 
+## Choose the construction
+
+Open [silk, strands, weave and plates](materials.md) before choosing a surface. For the soft string texture on a face, study [Lure’s cheek and lips](tide/lure-face.jpg). Let a few very fine, nearly parallel lines emerge where the cheek turns into shadow, then melt back into a smooth plane. Reserve distinct cords for exposed structure. [Compare the same portrait](tide.html#materials) with a fine knit and overlapping plates. Keep the person's particular proportions and expression through a change of material. In the [Triage study](runners.md#triage), the chin support, crown and side block tell us how the head fits together even in profile.
+
 ## Read the expression
+
+For a soft manufactured face, [inspect the lid and lips separately](silk.html). Keep the lid thick enough to cast a small shadow on the globe. Carry the cheek finish over the lower lip, using diffuse shading to reveal the turn. Check the far lid against the background for stray lashes and the lip for deep vertical lines.
 
 Identify the instant. What just drew their attention? Where do the eyes focus relative to the head turn? Check the tilt of the upper lids, the light under the nose, the opening between the lips and the angle from cheek to chin. These small relationships carry the emotion even when the surface has no skin detail.
 
 - **Eyes.** For a close-up open [the eye study](eyes.md) and [matched crops](eyes.jpg). Preserve orbital depth, the turn of the globe and the upper lid crossing the iris. Decide whether the viewer sees a pupil, reflection, embedded geometric aperture or an eye hidden by equipment. A thin dark accent can sharpen its outer corner. Keep both eyes aimed at the same target. For a sleeping or unassembled face, a tapering curve follows the volume of each closed lid.
 - **Profile.** Let the brow flow into a shaped bridge, a rounded tip and a delicate nostril wing. Keep the small change of plane above the upper lip. Give both lips volume and let the expression determine the gap. A glimpse of color inside that gap can imply a synthetic interior.
-- **Surface.** Choose a fabrication process. An opaque matte cast takes broad shadow. A pigmented satin face admits a narrow reflected edge. A thin flexible membrane may reveal a supporting rib. Simplify pores, lashes, wrinkles, blush and lip texture while keeping the modelling of the cheeks and mouth. Let a temple stamp rhyme with a much larger garment graphic. Try a broken constellation across a cheek, a second mark cut by the jaw flange and minute paired glyphs at a knuckle. Leave enough plain surface to read the cast.
+- **Surface.** Choose a fabrication process. For soft silk, keep the full shape matte and the directional grain local. A glint on each line reads as brushed metal. An opaque matte cast takes broad shadow. A pigmented satin face admits a narrow reflected edge. A thin flexible membrane may reveal a supporting rib. Simplify pores, lashes, wrinkles, blush and lip texture while keeping the modelling of the cheeks and mouth. Let a temple stamp rhyme with a much larger garment graphic. Try a broken constellation across a cheek, a second mark cut by the jaw flange and minute paired glyphs at a knuckle. Leave enough plain surface to read the cast.
 - **Light and framing.** Cast a directional shadow across part of the face. Let bounced light reveal the far eye. A dark textile under the jaw, a hard projecting brim or a colored collar can carry the engineering. Keep the equipment subordinate to the expression. On a detached mask, a thin cut edge or mounting tabs can do that job.
 
 ## Dress the whole pose
 
-Treat the character as a moving graphic composition. Give signs to the head, extremities, a major fold and a working part. Repeat a shape at very different sizes and reverse the ink where the material changes. Compare [Kick](tide/kick.jpg) from ribbon tip to skate and [Lure](tide/lure.jpg) from the circular braids to the hinge at the knee. For an editorial close-up let [a second set of signs](tide/shear-face.jpg) float in a different plane of focus. See [the placement guide](marks.md).
+Treat the character as a moving graphic composition. Give signs to the head, extremities, a major fold and a working part. Repeat a shape at very different sizes and reverse the ink where the material changes. Compare [Kick](tide/kick.jpg) from ribbon tip to skate and [Lure](tide/lure.jpg) from the hooked mark at the temple to the print on the swollen sleeve. For an editorial close-up let [a second set of signs](tide/shear-face.jpg) float in a different plane of focus. See [the placement guide](marks.md).
 
 ## Correct the right layer
 
