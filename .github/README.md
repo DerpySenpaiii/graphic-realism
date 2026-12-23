@@ -38,6 +38,7 @@ The skill opens the relevant local guide for each task. It treats shapes, letter
 | --- | --- |
 | Make the cast recognizable at a distance | [Nine finished figures](../references/tide.md) and [the comparison gallery](../references/tide.html) |
 | Give a manufactured face an expression | [Eyes](../references/eyes.md) and [nine Runner silhouettes](../references/runners.md) |
+| Make long synthetic hair feel like silk | [Hair guide](../references/hair.md) · [Wake turning and at rest](../references/hair.html) · [Four prompts](../references/hair-prompts.md) |
 | Vary the construction of a synthetic body | [Silk under light](../references/silk.html), [six visual examples](../references/tide.html#materials) and [skin, plastic, ceramic and plates](../references/materials.md) |
 | Make a place change how someone moves | [Locations and variants](../references/zones.md) and [encounters](../references/encounters.md) |
 | Give two organizations different voices | [Six factions](../references/presence.md), [representatives](../references/identities.md), [packaging and manufacturers](../references/identities-supply.md), [people and AI](../references/world.md) |

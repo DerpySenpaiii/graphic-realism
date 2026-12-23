@@ -9,6 +9,7 @@ Use this for a body, a lineup, an alternate appearance or a design that needs to
 | How can the viewer feel watched with almost no face visible? | [Assassin](#assassin) and [Recon](#recon) |
 | How much of a human can survive a hard change of material? | [Thief](#thief), [Vandal](#vandal) and [Triage](#triage) |
 | How do strands, fabric and rigid shells meet? | [Construction details](materials.md) and [face formation](#inside-the-face) |
+| How can a cut look manufactured and still move? | [Hair](hair.md) · [Thief](#thief) and [Vandal](#vandal) · [Wake in two poses](hair.html) |
 | How do two protectors differ at game distance? | [Destroyer](#destroyer) and [Sentinel](#sentinel) |
 | How can one chassis imply radically different temperaments? | [Rook](#rook) and [Bishop](#bishop) |
 | How can a player tell a cosmetic from a change of state? | [Mallow, three views](#livery-and-state) |

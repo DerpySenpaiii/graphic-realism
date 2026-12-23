@@ -8,6 +8,10 @@ For character requests open the [original cast](tide.md) first. Pick a body by w
 
 Open [the surface guide](materials.md#choose-a-surface) and [compare six examples](tide.html#materials). First draw a blink and a half-smile. What stays rigid? Where does the surface flex, overlap or disappear behind a rim? A ceramic cheek plate could sit above a soft mouth. A molded plastic mask might hold a fixed expression while the eyes move inside. In the [Triage study](runners.md#triage), the chin support, crown and side block explain how the head fits together even in profile.
 
+## Frame the head
+
+When hair is visible, [choose its cut and material](hair.md) with the ear, eye and collar in view. For long synthetic hair, group fine silk-like fibers into locks that catch light together. Check where they rest on the shoulder and what lifts on a turn. In [Wake’s profile](hair/rest.jpg), the stepped cheek lock stays short while most of the length falls behind the ear. A hood or hard crown can carry the silhouette when the brief leaves the hair covered.
+
 ## Read the expression
 
 For silk or “string” skin, [inspect the lid, cheek, nose and lips separately](silk.html). Let fine parallel grain emerge on the upper lid and cheek, then fade over the nose. Keep the lid thick enough to cast a small shadow on the globe. Carry the cheek finish over the lip bow. One dim reflection can describe the lower lip. Check the far lid against the background for stray lashes and the lip for deep vertical lines.

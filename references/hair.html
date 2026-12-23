@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wake · Synthetic hair</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#101722;--paper:#f6f5ee;--orange:#ff5b12;--mono:700 13px/1.2 "Liberation Mono",monospace;font:17px/1.35 "Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink)}
+body{max-width:1540px;margin:auto;padding:clamp(14px,2.4vw,36px)}
+header,footer,.controls,.headline,.keys,.brand,figcaption{display:flex;align-items:center}
+header,footer,.controls,.headline,figcaption{justify-content:space-between;gap:12px}
+header,footer,.controls,.headline{flex-wrap:wrap}
+header,footer,button,figcaption,.number{font:var(--mono)}
+a{color:inherit;text-underline-offset:3px}
+a:hover{color:#ae3300}
+header{padding-bottom:13px;border-bottom:2px solid}
+.brand{gap:12px;letter-spacing:.04em}
+svg{width:42px;height:34px}
+h1,p,figure{margin:0}
+.headline{margin:clamp(16px,1.8vw,28px) 0}
+h1{font-size:clamp(42px,6.8vw,94px);line-height:.96;letter-spacing:-.07em}
+.headline p{max-width:41ch;text-wrap:pretty}
+button{color:inherit;background:transparent;min-height:44px;padding:0 clamp(10px,1.4vw,23px);border:1px solid;cursor:pointer}
+button+button{border-left:0}
+button:hover{background:#e5e3d8}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+button[aria-pressed=true]::before{content:"";display:inline-block;width:.58em;height:.58em;background:var(--orange);margin-right:.5em}
+:focus-visible{outline:2px solid white;box-shadow:0 0 0 5px #003aea;position:relative;z-index:2}
+.pair{display:grid;grid-template-columns:9fr 4fr;gap:clamp(6px,1.2vw,20px);margin-top:14px}
+.frame{display:block;position:relative;overflow:hidden;aspect-ratio:3/2;background:#c6d1de;cursor:zoom-in}
+#still{aspect-ratio:2/3}
+img{display:block;position:absolute;inset:0;width:100%;height:auto;transform-origin:0 0}
+[hidden]{display:none}
+figcaption{padding:9px 0;border-bottom:2px solid}
+figcaption a{white-space:nowrap}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,4vw,64px);padding:16px 0 20px;min-height:8em}
+.number{display:block;margin-bottom:8px;letter-spacing:.06em}
+.number:before{content:"";display:inline-block;width:25px;height:10px;transform:skew(-22deg);margin:0 10px 0 3px;background:repeating-linear-gradient(90deg,var(--orange) 0 5px,transparent 5px 9px)}
+footer{padding-top:12px;border-top:1px solid}
+@media(min-width:1000px){
+ body{max-width:clamp(990px,calc(218vh - 762px),1540px);padding-block:18px}
+ h1{font-size:clamp(54px,7.8vh,94px)}
+ .headline{margin:14px 0}
+ .notes{font-size:16px;gap:28px}
+}
+@media(max-width:850px){
+ :root{font-size:16px}
+ .headline p{max-width:62ch}
+ .notes{min-height:11em}
+}
+@media(max-width:680px){
+ :root{--mono:700 12px/1.2 "Liberation Mono",monospace}
+ .controls{gap:6px}
+ .keys{width:100%}
+ button{flex:1;padding-inline:4px}
+ .pair{margin-top:10px}
+ figcaption{font-size:11px;gap:4px;flex-direction:column;align-items:start}
+ figcaption a{padding:5px 0}
+ .notes{grid-template-columns:1fr;padding-block:16px;gap:14px;min-height:15em}
+ .number{margin-bottom:5px}
+ .brand{gap:5px}
+ svg{width:33px}
+}
+@media(forced-colors:active){button[aria-pressed=true]{outline:3px solid Highlight;outline-offset:-4px}}
+</style>
+</head>
+<body>
+<header>
+ <span class="brand"><svg aria-hidden="true" viewBox="0 0 42 34" fill="none" stroke="currentColor" stroke-width="6">
+ <path d="M25 5A18 13 -25 0 0 4 20M5 24A18 13 -25 0 0 27 27M31 25A18 13 -25 0 0 38 11M36 8L30 5"/>
+ </svg>WAKE / HAIR</span>
+ <a href="silk.html">Skin under light ↗</a>
+</header>
+<main>
+ <div class="headline">
+   <h1>Silk in motion</h1>
+   <p>Compare three versions of a turn against a fixed portrait at rest. Follow the short cut by the ear into the longer fall over the jacket.</p>
+ </div>
+ <div class="controls">
+   <div class="keys" role="group" aria-label="Version of the turn">
+     <button data-pass="loose" aria-pressed="false">Loose</button>
+     <button data-pass="ribbed" aria-pressed="false">Ribbed</button>
+     <button data-pass="turn" aria-pressed="true">Silk</button>
+   </div>
+   <div class="keys" role="group" aria-label="Compare details">
+     <button data-crop="whole" aria-pressed="true">Whole</button>
+     <button data-crop="root" aria-pressed="false">Roots</button>
+     <button data-crop="bend" aria-pressed="false">Bend</button>
+     <button data-crop="end" aria-pressed="false">Ends</button>
+   </div>
+ </div>
+ <div class="pair">
+   <figure>
+     <a id="moving" class="frame" href="hair/turn.jpg" target="_blank" rel="noopener">
+       <img id="loose" src="hair/loose.jpg" width="1536" height="1024" alt="Wake with a visible scalp part, tapered locks and small weights" hidden>
+       <img id="ribbed" src="hair/ribbed.jpg" width="1536" height="1024" alt="A stepped cut at the ear and three stiff fluted lengths flying to the right" hidden>
+       <img id="turn" src="hair/turn.jpg" width="1536" height="1024" alt="Blue-black hair lifting behind Wake with a fine lock crossing her chartreuse collar">
+     </a>
+     <figcaption><span id="label">03 / Silk</span><a id="full" href="hair/turn.jpg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+   </figure>
+   <figure>
+     <a id="still" class="frame" href="hair/rest.jpg" target="_blank" rel="noopener">
+       <img src="hair/rest.jpg" width="1024" height="1536" alt="At rest, the same blue hair hangs over an interrupted circle printed on the back of a jacket">
+     </a>
+     <figcaption><span>04 / At rest</span><a href="hair/rest.jpg" target="_blank" rel="noopener">Full size ↗</a></figcaption>
+   </figure>
+ </div>
+ <div class="notes" aria-live="polite" aria-atomic="true">
+   <div><span class="number">THE TURN</span><p id="decision">The fine upper lock lifts clear. The heavier fall catches on the collar. Look for an even thinner lock crossing it in the foreground.</p></div>
+   <div><span class="number">AT REST</span><p id="comparison">The hair covers part of the printed circle. A narrow section comes over the shoulder. The rest falls nearly straight after clearing the hood.</p></div>
+ </div>
+</main>
+<footer><span>Four separate still renders</span><a href="tide/turn.jpg">Kick’s bob and printed tapes ↗</a><a href="tide.html#materials">Face materials ↗</a></footer>
+<script>
+const $ = id => document.getElementById(id)
+const versions = {
+ loose: ['01 / Loose', 'The long curves share a sheen, but the scalp part and flyaways feel familiar. Cover the metal weights and inspect the cut alone.',
+ 'A strip of exposed scalp divides the crown. Wisps point in several directions where the hair passes the eye.',
+ 'The upper locks overlap. Follow the broad, soft reflection from one to the next. Keep that softness when changing the cut.',
+ 'Loose points and metal weights compete for attention. Trace which strands actually carry a weight.'],
+ ribbed: ['02 / Ribbed', 'The stepped cut clears the ear. The long locks look stiff because the slots of sky repeat and the ridges run at a constant pitch.',
+ 'Three orange ticks mark the part. Two short panels end at the ear and meet the diagonal cheek stripe. The lock behind the ear starts separately.',
+ 'The middle lock resembles a ribbed strip. The wide gap exposes its nearly parallel edges. Look at how little the thickness changes.',
+ 'The three tips line up like blades. Each cut works in isolation, but together they repeat the same weight and angle.'],
+ turn: ['03 / Silk', $('decision').textContent,
+ 'The short stepped lock stays close to the temple. The orange comb gathers only a small section. The rest can move underneath.',
+ 'A soft band of light crosses the flowing fibers. It shifts along each bend. A finer lock rolls across the lowest section above the jacket.',
+ 'The top lock becomes almost transparent first. The wider one holds together farther into its curve. Individual fibers break the last edge.']
+}
+const crops = {
+ whole: [1, .5, .5, 1, .5, .5, $('comparison').textContent],
+ root: [2.4, .293, .211, 2.45, .559, .239, 'Find the same part, cheek step and comb in profile. The front cut holds its position above the orange cheek mark.'],
+ bend: [2.16, .64, .48, 2.4, .669, .408, 'Here the main bend comes from the hood underneath. Follow the shadow cast by the smaller lock on the near shoulder.'],
+ end: [1.94, .74, .576, 2.75, .719, .678, 'The lowest fibers end along a soft diagonal near the waist. The yellow jacket shows through the tips. Compare the edge with the printed marks below it.']
+}
+function frame(img, scale, x, y) {
+ img.style.transform = 'translate(' + 100*(.5-scale*x) + '%, ' + 100*(.5-scale*y) + '%) scale(' + scale + ')'
+}
+function render(){
+ const id = document.querySelector('[data-pass][aria-pressed=true]').dataset.pass
+ const crop = document.querySelector('[data-crop][aria-pressed=true]').dataset.crop
+ const [a,x,y,b,u,v,message] = crops[crop]
+ for (const img of $('moving').querySelectorAll('img')) img.hidden = img.id !== id
+ frame($(id),a,x,y)
+ frame($('still').querySelector('img'),b,u,v)
+ $('moving').href = $('full').href = $(id).src
+ $('label').textContent = versions[id][0]
+ $('decision').textContent = versions[id][1+Object.keys(crops).indexOf(crop)]
+ $('comparison').textContent = message
+}
+for(const group of document.querySelectorAll('.keys')){
+ const keys = [...group.querySelectorAll('button')]
+ for(const button of keys){
+   button.onclick = () => {
+     for(const key of keys) key.setAttribute('aria-pressed',String(key===button))
+     render()
+   }
+   button.onkeydown = event => {
+     if (!['ArrowLeft','ArrowRight'].includes(event.key) || event.altKey || event.metaKey || event.ctrlKey) return
+     event.preventDefault()
+     const step = event.key==='ArrowRight' ? 1 : -1
+     const next = keys[(keys.indexOf(button)+step+keys.length)%keys.length]
+     next.focus()
+     next.click()
+   }
+ }
+}
+</script>
+</body>
+</html>

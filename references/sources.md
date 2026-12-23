@@ -21,6 +21,7 @@ The reference window runs through **23 December 2026**. For later requests about
 | Compare | Look for | Local application |
 | --- | --- | --- |
 | [Bungie roster](https://help.marathonthegame.com/hc/en-us/articles/56349189257492--4-Runner-Shells) and [Runner development gallery](https://press.bungie.com/Runner-Shell-Dev-Insight-press-kit) | Unarmed turn, action silhouette, expression and cosmetics | [Runners](runners.md) |
+| [Beatriz Orellana, cinematic grooming](https://bomofink.artstation.com/projects/gRQy1G), [Patrick Bloom, Vandal](https://patrickbloom.artstation.com/projects/xdA3er) and [Matthew Hjellen, Thief](https://matthewhjellen.artstation.com/projects/vbNNEv) | Cut edges, tied masses and the space between hair and headgear | [Hair on a synthetic shell](hair.md) |
 | [Midnight Decay, Bungie](https://images.contentstack.io/v3/assets/blte410e3b15535c144/blt0ea3049145321315/696ad725f949960008bfa242/Marathon_Midnight_Decay_Composite.jpg) and [Glacial Impact, Bungie](https://images.contentstack.io/v3/assets/blte410e3b15535c144/bltf985756e86a05205/6a0389626e09720ffd810e38/MAR_S1_Ranked_Rewards_Destroyer_V1_3840x2160.jpg) | Loops on the nose and lids, banding across the chin, plates over a flexible glove | [Strands, weave and plates](materials.md) |
 | [Jeremy Hanna](https://conceptartworld.com/news/marathon-key-art-by-jeremy-hanna/), [Josh Childers](https://josh-childers.squarespace.com/marathon-trailer-neon-horror/) | Lid against aperture, assembly under the surface | [Eyes](eyes.md) |
 | [Bungie zones](https://help.marathonthegame.com/hc/en-us/articles/56350837409300--8-Zones), [Karakter](https://karakter.de/marathon_new/), [Brian Vinton on Symbiosis](https://news.xbox.com/en-us/2026/12/01/marathon-the-art-of-symbiosis/) | Structure in plan, changing ecology and playable route | [Zones](zones.md) |
@@ -34,6 +35,8 @@ The reference window runs through **23 December 2026**. For later requests about
 The subject guides give more specific links and credit scopes. Source descriptions and analysis refer to selected examples. A further reading link or a portfolio credit does not imply a visual inspection of every asset. Concept sheets can include unused work. For a final appearance prefer a dated shipping capture over an early pitch. For historical credits retain the name and role used by the source.
 
 ## Local provenance
+
+[Wake](hair.html) is an original hair study. Built-in image generation produced a first portrait, two successive edits and a separate pose using the selected edit. The [four prompts](hair-prompts.md) document the sequence. No third-party images were used as generation inputs or packaged with it.
 
 [Six offers](offers.html) extends the [Harbor Exchange clients](../assets/factions.svg) into six fictional campaigns. Built-in image generation produced the six scenes. The [prompt set](offers-prompts.md) includes the revisions. The [transparent ink sheet](../assets/offers.svg) contains the original client marks, additional vector drawings and live campaign type. The [contact sheet](offers/sheet.jpg) preserves the intended typography. Suggested cuts in the gallery are directions for motion. No frames from the linked films are packaged.
 
