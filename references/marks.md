@@ -6,6 +6,8 @@ Compare [nine pairs](field.md) for density on different materials, [six equipmen
 
 ## Follow the hand
 
+Ask who gets to repeat the mark. In [Orra’s rite](arachne.md) the two hands have to act together. In [Feno’s broadcast](offers.html#feno) anyone with a stack of stickers can join. In [Vector Grid](offers.html#vector) a machine keeps writing after the person walks away. Derive the spacing, alignment and surface from that difference.
+
 [Switch the layers on and off](tide.html#timing) or open [Kick in the turn](tide/turn.jpg) beside [the timing print](tide/timed.jpg). Find all the marks that change direction as the cloth stretches. Then follow the ones that travel straight across the frame. Toggle these groups in the [editable timing layer](../assets/tide.svg) over the first image at 1024 × 1536.
 
 - **On the body.** Four cheek tiles introduce the cut. Larger shapes bend over the jacket. Smaller ones catch the wrist and disappear into the moving ribbons. Let the material decide which edges stretch, shine or break.

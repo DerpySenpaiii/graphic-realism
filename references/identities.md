@@ -1,16 +1,16 @@
 # Factions and their representatives
 
-For an original company, start with the [local packaging study](identities-study.png) and the [construction guide](logos.md). For institutions, manufacturers or a scene with multiple owners, use [the supply chain](identities-supply.md). For a portrait, find the relevant character below. Each study pairs visible evidence with a way to invent something different.
+For a company, order or movement, start with [how six films establish a faction’s presence](presence.md). Then decide who speaks for it. Use the portraits below to direct the gaze, gesture and setting. Carry those decisions into the [mark](logos.md) and [packaging](identities-study.png). For a scene with multiple owners, trace [the supply chain](identities-supply.md).
 
 ## Give the organization a body
 
-Decide who is paying, what they promise and what they need from the customer. Choose where the viewer can see the tension between the two. A company can speak through a person, a recording, the equipment itself or a conspicuous absence.
+A representative can be a person, a recording, a piece of equipment or a conspicuous absence. Compare each pair of films, then look for the same relationship in the [original studies](offers.html).
 
-| If the client depends on… | Compare | Decide |
+| Compare the films | What does the portrait tell you? | Original studies |
 | --- | --- | --- |
-| Access to information | CyberAcme and NuCaloric | Which features stay sharp? Who gets to see whom? |
-| Authority | Traxus and Arachne | Does power come from the weight behind a figure or the coordinated behavior of many bodies? |
-| Transformation | MIDA and Sekiguchi | Does the change happen to a public image or to the body beneath it? |
+| [CyberAcme](presence.md#cyberacme-knows-you) and [NuCaloric](presence.md#nucaloric-provides-for-everyone) | Who recognizes you? Who keeps their own face hidden? | [Vector Grid](offers.html#vector) and [Rill](offers.html#rill) |
+| [Traxus](presence.md#traxus-takes-command) and [Arachne](presence.md#arachne-makes-violence-sacred) | Who makes you wait? Whose gesture are you invited to repeat? | [Axle](offers.html#axle) and [Orra](offers.html#orra) |
+| [MIDA](presence.md#mida-interrupts-you) and [Sekiguchi](presence.md#sekiguchi-makes-you) | Does the change happen to a public image or to the body beneath it? | [Feno](offers.html#feno) and [Keel](offers.html#keel) |
 
 **Look at the same six screens twice.** First compare [portraits without menus, captured by Dot Esports](https://dotesports.com/marathon/news/marathon-factions-explained). Then compare [Will Sawyer's guide with Bungie screens](https://www.gamesradar.com/games/fps/marathon-factions/). The rank panel gives every client a flat ground and a black mark, the name above the biography takes the client's color, the selected tab stays acid yellow-green. Notice the common serif display names, matter-of-fact body copy and the wildly different picture in the middle. Preserve the separation between speaker and navigation. In a new roster, test changing the selected tab with all the pictures covered.
 
@@ -44,9 +44,11 @@ Decide who is paying, what they promise and what they need from the customer. Ch
 
 ## Arachne · Charter
 
+[Follow the rite from blade to portrait](arachne.md). Watch how the hands teach the viewer a posture before the speaker names the price of belonging.
+
 - **System.** [Dima Goryainov's brand and character sheets](https://dgoryainov.artstation.com/projects/wrDRbg) show red serif capitals, looped ligatures, paired eye-like devices and a hooked unit repeated along a bar or around a ring. Count the hooks in the menu and again on [the full graphic](https://x.com/d_goryainov/status/2084386899976978708). The unit matters more than a fixed count. In [Bungie's short](https://x.com/MarathonTheGame/status/2013745388151304675), cupped hands, vertical strings and a red looping emblem occupy the same centered space in sequence.
 - **Portrait.** An elevated face under a translucent red block sits within a brilliant circular array. Raised and outstretched arms, taut fine lines and dipping cloth establish different kinds of tension. Compare the long white shapes on red with the much smaller inscriptions on the hanging panels. The silhouette is closer to an altar than a standing armored figure. Mechanical supports at the outer edges suggest how this impossible costume is held up.
-- **Try** a community of archivists who fold a black paper tab every time someone is forgotten. Give the speaker a pleated train held open by assistants. Repeat the fold in the spacing of a seal. If the result feels like miscellaneous occult decoration, retain the folds and remove unrelated glyphs.
+- **Try** a choir that gives its voices to the dying. At each bedside a cantor gently lifts a singer’s chin. As the patient begins to speak, the singer’s lips seal. Embroider an open oval on every collar. Let it close to a single line on those who have already given their voices.
 
 ## Sekiguchi Genetics · Nona
 

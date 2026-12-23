@@ -16,7 +16,7 @@ A single palette cannot describe all layers of this work. Choose a job for each 
 
 | Setting | Useful starting relationship | Diagnostic |
 | --- | --- | --- |
-| Company identity | Use the brand palette. Let a dominant hue own the silhouette or pick out an important joint. | Can you spot the mark in context and still recognize its outline in one ink? |
+| Company identity | Choose [the viewer’s role](presence.md). Give the brand hue to what the client controls. | Does the relationship survive without color? Does the mark work in one ink? |
 | Terminal | Ink #090B10, bone #EFF0E8, slate #29324F, signal #C2FE0C | Can a user find selection and focus without hue? |
 | Campaign | A whole plane of high chroma against printed black or a photographed subject | Does the headline relate to the shape in the crop? |
 | Product or outfit | Neutral shell, dark flex points, one colored component or livery | Can someone say which part moves, protects or opens? |

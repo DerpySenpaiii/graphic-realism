@@ -1,6 +1,6 @@
 # Who made this and who put it here?
 
-Use with [the faction portraits](identities.md), [logos](logos.md), [places](zones.md) or [a game menu](game.md). A supplier, a regulator and the last person on shift may leave three very different marks. First ask which of them could actually reach that surface. Let their access determine scale, position, permanence and wording.
+Use with [the faction portraits](identities.md), [logos](logos.md), [places](zones.md) or [a game menu](game.md). A supplier, a regulator and the last person on shift may leave three very different marks. First ask which of them could actually reach that surface. Let their access determine scale, position, permanence and wording. Then ask [what changes for the person who handles it](presence.md). Opening a packet can start the clock on a worker’s pay.
 
 ## Public authority at four sizes
 
@@ -36,11 +36,15 @@ Now compare [Goryainov's reusable memorial markers](https://x.com/d_goryainov/st
 
 [View the illustration](identities-study.png) or inspect the [editable SVG](identities-study.svg). For fixed positioning use the PNG. The vector keeps live supporting type and draws the main name by hand. It can be rendered with `rsvg-convert identities-study.svg -o proof.png` from this directory. The proof used Liberation Sans, Mono and Serif.
 
-> A factory offers night workers a 90-second holiday in a scent patch. Design its poster and two sealed sachets, Tide and Pine. A union member has attached a small demand for paid breaks. Keep both versions identifiable without reading their names. Make it clear who printed what.
+> A factory offers night workers a 90-second holiday in a scent patch. The moment a worker tears the seal, the factory clocks them out. Show Tide sealed and Pine just opened. Keep both scents identifiable without reading their names. A union member has attached a small demand for paid breaks. Make it clear who printed what.
 
-**Compare the decisions.** A first pass put the same symbol in blue and green on both wrappers. At small size the products merged. The retained pair keeps the split horizon and changes what cuts through it. The wave and tree survive a grayscale thumbnail. A clock drawn with ninety divisions in groups of fifteen belongs on the advertisement. Cropping the dial made the composition more dynamic but lost the measured interval and pushed a tick into the shift label. The full dial won.
+**Follow the clock.** The poster’s sun promises a day away. Its ninety ticks in six groups of fifteen measure the actual allowance. Find the same dial on the orange strip. On Tide, it bridges the perforation. On Pine, the worker’s one irreversible action has split it. At the bottom the punched shapes run from the terms of the break to the order to return to work. A yellow sticker interrupts that record. Compare [Rill dispensing relief](offers.html#rill) and [Feno taking over a sign](offers.html#feno). Here the factory and the protest share one surface.
 
-At reading size the pack needs its own evidence. The side seam takes light differently from the inflated center. The tear line starts at a notch. A generic down arrow looked like a download control. A collar with a spot on the lapel explains what to do with the patch. The yellow sticker borrows a timecard's punches and uses a slanted, angular S and compact serifs. Its shadow crosses the campaign border. A second party has spoken, even before the text resolves.
+**Compare the passes.** The two sealed packets distinguished the scents but gave no evidence of what the factory controlled. The torn strip gave time a physical cost. Moving the sticker over the shift record made the union’s objection land on the factory’s rules. Leave the unpaid interval readable. At thumbnail size, the gap beside Pine and the interruption of the black line should survive. At full size match the ragged edges of the two halves. In the vector, inspect `body`, `tab`, `dial` and `shift-union`.
+
+**Keep the product legible.** The first symbols differed only in color. The retained pair keeps the split horizon and changes what cuts through it. The wave and tree survive a grayscale thumbnail. The crimp takes light differently from the inflated center. The dotted tear line starts at a notch. A collar with a spot on the lapel shows where to apply the patch. The union borrows a timecard’s punches but uses a slanted, angular S and compact serifs.
+
+**Try another client.** A hotel promises a quiet night, then bills for every hour the door stays shut. Give a sleeping moon on the key sleeve a second job on the latch. Show the empty sleeve alongside the first charge. If the charge could have come from any hotel, change how the lock prints the receipt.
 
 **Transfer test.** Extend the line to a third scent, *Hail*. [Compare the six one-ink silhouettes](identities-hail.png) at full size and with the strip reduced to 180 px across. The first three are the parent and two original products. Read the next three as alternatives.
 

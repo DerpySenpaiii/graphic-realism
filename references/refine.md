@@ -12,6 +12,7 @@ Use this for difficult matches or explicit hill climbing. Review actual artifact
 
 | What failed | Test | Keep the trial if |
 | --- | --- | --- |
+| The clients feel like divisions of one brand | Give both the [same job](offers.html). Hide the signatures, remove color and trade the two invitations. Restage which party takes the risk. | A viewer can tell who is being recruited, fed or kept waiting, and the swapped promises feel wrong. |
 | The poster feels like an ordinary catalogue ad | Hide the copy. Change a passive pose into an action that proves the claim. | The promise is visible without a caption. |
 | More symbols only made the page busier | Compare identical plates with small marks alone, then with one large recurring shape and tight groups of smaller marks. | The rhythm is visible from afar, the action is still first and the small group explains something. |
 | A synthetic face reads as skin | Inspect the eyes, mouth and profile without the surface graphics. Reduce skin detail under the same light. | The expression survives and the material reads as synthetic. |

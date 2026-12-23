@@ -40,7 +40,7 @@ The skill opens the relevant local guide for each task. It treats shapes, letter
 | Give a manufactured face an expression | [Eyes](../references/eyes.md) and [nine Runner silhouettes](../references/runners.md) |
 | Vary the construction of a synthetic body | [Silk under light](../references/silk.html) and [strands, weave and plates](../references/materials.md) |
 | Make a place change how someone moves | [Locations and variants](../references/zones.md) and [encounters](../references/encounters.md) |
-| Give two organizations different voices | [Factions](../references/identities.md), [packaging and manufacturers](../references/identities-supply.md), [people and AI](../references/world.md) |
+| Give two organizations different voices | [Six factions](../references/presence.md), [representatives](../references/identities.md), [packaging and manufacturers](../references/identities-supply.md), [people and AI](../references/world.md) |
 | Show what a mechanism does | [Products and vehicles](../references/objects.md) |
 | Combine actual type, symbols and illegible writing | [The decal sheet](../references/marks.md) and [cinematic, editorial and gameplay framing](../references/direction.md) |
 
@@ -50,9 +50,13 @@ The [source guide](../references/sources.md) and individual studies link to the 
 
 ## Studies
 
+![Six fictional clients ask for the return of a signal buoy](../references/offers/sheet.jpg)
+
+Open [Six offers](../references/offers.html) locally. Switch from **Campaign** to **Blind test** and compare what each client wants from you with the names and color removed. Read [the six film studies](../references/presence.md), compare [Traxus’s dominance](../references/traxus.md) with [Arachne’s ritual](../references/arachne.md), or inspect [the editable graphics](../assets/offers.svg) and [scene prompts](../references/offers-prompts.md).
+
 ![Six equipment labels with individual pictograms and invented scripts](../references/faction-tags.png)
 
-See how [six signatures](../references/identity-color.png) become [equipment labels](../assets/factions.svg) and [a contract menu](../references/faction-menu.png). Open [the identity guide](../references/logos.md) for the construction of each system.
+Follow [six signatures](../references/identity-color.png) from the [equipment labels](../assets/factions.svg) to the [contract menu](../references/faction-menu.png). The same jaws that grip Axle’s drive pin close around its emblem on the exchange. See [the identity guide](../references/logos.md) for all six. Compare [Orra’s lease and rite](../references/custody.html) or find out what tearing a seal costs a worker in [Recess](../references/identities-supply.md#original-study--recess).
 
 ![First Touch before and after the symbol pass, and the assembly graphics of One to One](../references/print-study.jpg)
 

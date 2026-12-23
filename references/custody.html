@@ -28,13 +28,13 @@ button[aria-pressed=true]::before{content:"";display:inline-block;background:#ff
 #stage{aspect-ratio:2/1;background:#340d13;position:relative;overflow:hidden}
 #stage>svg{display:block;width:100%;height:100%}
 #stage [data-scene]{display:none}
-#stage[data-layer=case] [data-scene=case],#stage[data-layer=frame] [data-scene=frame],#stage[data-layer=terms] [data-scene=terms]{display:block}
+#stage[data-layer=case] [data-scene=case],#stage[data-layer=frame] [data-scene=frame],#stage[data-layer=terms] [data-scene=terms],#stage[data-layer=rite] [data-scene=rite]{display:block}
 #copy{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;padding:22px 0 28px}
 .over{color:#9e230e;text-transform:uppercase;display:block;margin-bottom:8px}
 h2{font:normal clamp(28px,3vw,41px)/1.04 "Liberation Serif",Georgia,serif;letter-spacing:-.035em;margin:0}
 p{font-size:clamp(16px,1.5vw,20px);line-height:1.43;max-width:54ch}
 footer{padding-top:16px;border-top:1px solid;flex-wrap:wrap}
-@media(max-width:720px){
+@media(max-width:800px){
   nav{align-items:flex-start;flex-direction:column}
   .controls{width:100%}
   button{flex:1;padding:0 3px}
@@ -49,12 +49,13 @@ footer{padding-top:16px;border-top:1px solid;flex-wrap:wrap}
 <body>
 <header><div class="index"><svg viewBox="0 0 98 76" aria-hidden="true"><use href="#seeds"/></svg>Orra / 07</div><span>Identity study</span></header>
 <main>
-<nav aria-label="Compare the three treatments">
+<nav aria-label="Compare the four treatments">
 <h1>In whose care?</h1>
 <div role="group" aria-label="View" class="controls">
 <button aria-pressed="false" data-layer="case">Case</button>
 <button aria-pressed="true" data-layer="frame">Aperture</button>
 <button aria-pressed="false" data-layer="terms">Terms</button>
+<button aria-pressed="false" data-layer="rite" id="rite">Rite</button>
 </div>
 </nav>
 <div id="stage" data-layer="frame">
@@ -81,6 +82,27 @@ footer{padding-top:16px;border-top:1px solid;flex-wrap:wrap}
   <use href="#caliper" x="30" y="300"/>
   <use href="#key" transform="translate(42 332) scale(.8)"/>
   <use href="#seeds" transform="translate(50 212) scale(.7)"/>
+</g>
+<!-- Two new seals. The case's almond becomes the space between fingers and a vessel for a frond. -->
+<g id="pinch">
+  <path d="M0 41H10C24 41 25 6 55 6S98 36 102 46H84C78 32 68 23 55 23C36 23 30 55 10 55H0Z"/>
+  <path d="M0 66H100C97 88 64 91 0 91Z"/>
+  <path d="M60 56H132M106 52V60M118 52V60" stroke="currentColor" stroke-width="2"/>
+  <use href="#lens" transform="translate(40 43) scale(.43)"/>
+</g>
+<g id="inherit">
+  <use href="#lens" transform="translate(-28 -8) scale(1.6)"/>
+  <path d="M50 104C11 73 13 34 39 5C-3 32 -2 82 50 104ZM50 104C89 73 87 34 61 5C103 32 102 82 50 104Z"/>
+  <path fill="#430311" d="M49 89V66Q36 65 34 50Q45 50 49 61V46Q41 44 39 32Q47 33 49 40V24H52V50Q54 41 64 40Q63 52 52 55V70Q56 61 65 61Q65 72 52 76V89Z"/>
+</g>
+<g id="verse">
+  <path d="M18 18H132M18 22H132M18 575H132M18 580H132" stroke="currentColor"/>
+  <use href="#key" transform="translate(31 40)"/>
+  <use href="#key" transform="translate(31 544)"/>
+  <use href="#seeds" transform="translate(51 89) scale(.49)"/>
+  <use href="#caliper" transform="translate(30 201) scale(.75)"/>
+  <use href="#caliper" transform="translate(30 378) scale(.75)"/>
+  <path d="M75 132V188M75 388V424" fill="none" stroke="currentColor"/>
 </g>
 </defs>
 <g data-scene="case">
@@ -118,26 +140,41 @@ footer{padding-top:16px;border-top:1px solid;flex-wrap:wrap}
   </g>
   <g fill="#d82c16"><use href="#seeds" transform="translate(1025 503) scale(.55)"/><use href="#seeds" transform="translate(1095 503) scale(.55)"/></g>
 </g>
+<g data-scene="rite">
+  <rect width="1200" height="600" fill="#430311"/>
+  <image href="offers/orra.jpg" x="150" width="900" height="600"/>
+  <g fill="#fe4131" color="#fe4131">
+    <use href="#verse"/>
+    <use href="#verse" x="1050"/>
+  </g>
+  <g fill="#ffe5c7" color="#ffe5c7" font-family="Liberation Serif,Georgia,serif" font-size="27" text-anchor="middle">
+    <use href="#pinch" transform="translate(18 226)"/>
+    <use href="#inherit" transform="translate(1075 231)"/>
+    <text x="75" y="458">Erase</text><text x="75" y="488" font-style="italic">the voice.</text>
+    <text x="1125" y="458">Sow</text><text x="1125" y="488" font-style="italic">the name.</text>
+  </g>
+</g>
 </svg>
 </div>
 <div id="copy" aria-live="polite">
-<div><span class="over" id="step">02 / 03</span><h2>The mark controls the view.</h2></div>
+<div><span class="over" id="step">02 / 04</span><h2>The mark controls the view.</h2></div>
 <p>The two seeds grow until their overlap is the only opening. The printing on the case disappears. The fern inside the vial fills the gap in the emblem.</p>
 </div>
 </main>
-<footer><a href="field.html#orra">Compare packages ↗</a><a href="orra-field.jpg">Source image ↗</a><a href="faction-tags.png">Six clients ↗</a></footer>
+<footer><a href="field.html#orra">Compare packages ↗</a><a href="orra-field.jpg">Case image ↗</a><a href="offers.html#orra">Ritual campaign ↗</a><a href="faction-tags.png">Six clients ↗</a></footer>
 <script>
 const views = {
   case: ['01','The mark names the maker.','Two seeds share a narrow opening. Find them on the case, the paper seal and the vial. The fern is still one detail among many.','A cream case, printed fern and two vials. One holds a specimen.'],
   frame: ['02',document.querySelector('h2').textContent,document.querySelector('#copy p').textContent,document.querySelector('#picture').textContent],
-  terms: ['03','The mark claims the harvest.','“The first harvest is yours. All new growth belongs to Orra.” The overlap goes blank again. This fictional lease explains why the supplier kept the plant in sight.','The gap between two scarlet seeds on a cultivation lease goes blank.']
+  terms: ['03','The mark claims the harvest.','“The first harvest is yours. All new growth belongs to Orra.” The overlap goes blank again. This fictional lease explains why the supplier kept the plant in sight.','The gap between two scarlet seeds on a cultivation lease goes blank.'],
+  rite: ['04','The mark teaches a gesture.','Two witnesses pull a wick. As the drop falls, the last recording of a lost crew is erased and a seed inherits their call sign. On the left, the gap between the seeds fits a pinch. On the right, it holds the fern from the case.','Two gloved hands pull a wick above a dish of seeds. Paired seals show a pinch and a fern. The vow reads “Erase the voice. Sow the name.”']
 }
 const buttons = [...document.querySelectorAll('button')]
 function show(layer) {
   const [index, title, caption, alt] = views[layer]
   document.querySelector('#stage').dataset.layer = layer
   document.querySelector('#picture').textContent = alt
-  document.querySelector('#step').textContent = index+' / 03'
+  document.querySelector('#step').textContent = index+' / 04'
   document.querySelector('h2').textContent = title
   document.querySelector('#copy p').textContent = caption
   buttons.forEach(b => b.setAttribute('aria-pressed',String(b.dataset.layer===layer)))
@@ -147,10 +184,11 @@ buttons.forEach((b,i) => {
   b.onkeydown = event => {
     if (!['ArrowRight','ArrowLeft'].includes(event.key)) return
     event.preventDefault()
-    const next = buttons[(i+(event.key==='ArrowRight' ? 1 : 2))%3]
+    const next = buttons[(i+(event.key==='ArrowRight' ? 1 : -1)+buttons.length)%buttons.length]
     next.focus()
     next.click()
   }
 })
+if (location.hash==='#rite') show('rite')
 </script>
 </body></html>

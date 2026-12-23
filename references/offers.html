@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six offers · Harbor Exchange</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f6f7ee;--bg:#101215;--soft:#b6bcc0;--rule:#44484a;--pick:#d4fc41;--mono:"Liberation Mono",monospace}
+body{background:var(--bg);color:var(--ink);font:16px/1.35 "Liberation Sans",Arial,sans-serif;margin:0}
+main,header,footer{width:min(96%,1640px);margin:auto}
+header,footer,.bar,.switch,.index,.arrows,.line,header b{display:flex;align-items:center}
+header,footer,.bar,.line{justify-content:space-between;gap:12px}
+header,footer,button,.index,.kicker,nav span{font:700 13px/1.2 var(--mono);letter-spacing:.03em;text-transform:uppercase}
+header{height:58px;border-bottom:1px solid var(--rule)}
+header b{gap:.9em;font-size:16px}
+header svg{fill:var(--pick);width:32px}
+header span,footer,.kicker{color:var(--soft)}
+a{color:inherit;text-underline-offset:.2em}
+button{color:inherit;background:transparent;cursor:pointer;min-height:44px;min-width:44px;border:1px solid #6b6f70;padding:0 16px}
+button+button{border-left:0}
+button:hover,a:hover{color:var(--pick)}
+button:focus-visible,a:focus-visible{outline:3px solid #7ddcff;outline-offset:3px;position:relative;z-index:2}
+button[aria-pressed=true]{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+.bar{margin:18px 0}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(34px,4vw,70px);letter-spacing:-.055em;line-height:.98}
+.layout{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(330px,1fr);gap:clamp(18px,2.25vw,42px)}
+figure,.tile{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:3/2;background:#090909}
+figure img,nav img{display:block;width:100%;height:auto}
+figure{align-self:start}
+#ink{width:200%;position:absolute;left:0;top:0;pointer-events:none}
+[hidden]{display:none!important}
+body[data-mode=blind] img{filter:grayscale(1)}
+body[data-mode=blind] .name,body[data-mode=blind] #study,body[data-mode=blind] #sources{display:none}
+body:not([data-mode=blind]) #question{display:none}
+aside{display:flex;flex-direction:column;min-width:0}
+.line{border-top:5px solid var(--pick);padding:11px 0}
+.index{color:var(--pick);font-size:15px}
+.arrows button{font:400 25px/1 Arial,sans-serif;padding:0;width:54px}
+h2{font-size:clamp(34px,3.8vw,60px);letter-spacing:-.055em;line-height:1.04;margin-bottom:12px}
+p{max-width:48ch;color:#dbdddf;font-size:clamp(16px,1.22vw,20px)}
+#study p+p,.note{margin-top:12px;color:var(--soft)}
+#question button{color:var(--pick);margin-top:16px}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:auto;padding-top:24px}
+nav button{padding:0;text-align:left;background:#212428;border:0;position:relative}
+nav span{display:block;white-space:nowrap;letter-spacing:0;font-size:clamp(11px,.94vw,14px)}
+nav .label{padding:8px}
+nav button[aria-current=true]{background:var(--pick);color:var(--bg)}
+nav button[aria-current=true]::after{content:"✓";position:absolute;top:0;right:0;font:700 18px/1.35 Arial,sans-serif;background:var(--pick);color:var(--bg);width:26px;text-align:center}
+nav button:hover .tile,nav button[aria-current=true] .tile{outline:3px solid var(--pick);outline-offset:-3px}
+nav button[aria-current=true] img{position:relative;z-index:-1}
+footer{border-top:1px solid var(--rule);margin:18px auto;padding:16px 0;flex-wrap:wrap}
+footer div{display:flex;gap:20px;flex-wrap:wrap}
+@media(min-width:1000px) and (max-height:850px){
+ main,header,footer{max-width:max(960px,calc(218vh - 270px))}
+ header{height:48px}.bar{margin:13px 0}
+ nav{padding-top:14px;gap:7px}.line{padding:8px 0}h2{font-size:40px;margin-bottom:8px}p{font-size:16px}
+ footer{margin:12px auto;padding:12px 0}
+}
+@media(max-width:940px){
+ main,header,footer{width:94%}.layout{grid-template-columns:1fr;gap:14px}
+ .line{padding-top:8px;border-top-width:2px}
+ nav{grid-template-columns:repeat(6,minmax(0,1fr))}nav span{font-size:11px}nav .label{padding:6px 3px}
+ p{max-width:65ch}#study p+p{margin-top:6px}
+}
+@media(max-width:690px){
+ header span{font-size:11px}header b{font-size:13px;gap:7px}header svg{width:24px}
+ header{height:50px}.bar{align-items:stretch;flex-direction:column;margin:15px 0 12px}
+ .switch button{flex:1;padding:0 4px;font-size:12px}
+ nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ h2{font-size:33px}.index{font-size:13px}footer{font-size:11px}
+}
+@media(max-width:370px){header span{display:none}.arrows button{width:44px}nav span{font-size:10px}}
+</style>
+</head>
+<body data-mode="campaign">
+<div hidden><span id="axle"></span><span id="orra"></span><span id="vector"></span><span id="rill"></span><span id="feno"></span><span id="keel"></span></div>
+<header><b><svg viewBox="0 0 54 48" aria-hidden="true"><path d="M0 0H15L27 12 39 0H54L27 27ZM0 21H13L27 35 41 21H54L27 48Z"/></svg>Harbor Exchange</b><span>South Quay &nbsp; / &nbsp; Pier 04</span></header>
+<main>
+ <div class="bar">
+  <h1>Six offers</h1>
+  <div class="switch" role="group" aria-label="View">
+   <button data-view="campaign" aria-pressed="true">Campaign</button><button data-view="scene" aria-pressed="false">Scene</button><button data-view="blind" aria-pressed="false">Blind test</button>
+  </div>
+ </div>
+ <div class="layout">
+  <figure>
+   <img id="photo" src="offers/axle.jpg" alt="A buoy hangs between the jaws of a lock below a still figure.">
+   <img id="ink" src="../assets/offers.svg" alt="We set the tide.">
+  </figure>
+  <aside>
+   <div class="line"><span class="index" id="position">01 / 06</span><div class="arrows"><button aria-label="Previous offer" id="previous">←</button><button aria-label="Next offer" id="next">→</button></div></div>
+   <div id="study" aria-live="polite">
+    <h2 id="company">Axle</h2><p id="reading"></p><p id="cut"></p>
+   </div>
+   <div id="question">
+    <h2>Who’s asking?</h2>
+    <p>Every client wants the buoy back. What can this one offer or take away? Find the gesture that tells you.</p>
+    <button id="answer">Reveal campaign</button>
+   </div>
+   <nav aria-label="Six clients">
+    <button data-key="axle"><span class="tile"><img src="offers/axle.jpg" alt=""></span><span class="label">01<span class="name">Axle</span></span></button>
+    <button data-key="orra"><span class="tile"><img src="offers/orra.jpg" alt=""></span><span class="label">02<span class="name">Orra</span></span></button>
+    <button data-key="vector"><span class="tile"><img src="offers/vector.jpg" alt=""></span><span class="label">03<span class="name">Vector Grid</span></span></button>
+    <button data-key="rill"><span class="tile"><img src="offers/rill.jpg" alt=""></span><span class="label">04<span class="name">Rill</span></span></button>
+    <button data-key="feno"><span class="tile"><img src="offers/feno.jpg" alt=""></span><span class="label">05<span class="name">Feno</span></span></button>
+    <button data-key="keel"><span class="tile"><img src="offers/keel.jpg" alt=""></span><span class="label">06<span class="name">Keel</span></span></button>
+   </nav>
+  </aside>
+ </div>
+ <noscript><p>Open the <a href="offers/sheet.jpg">six campaigns</a> together or enable JavaScript to switch layers.</p></noscript>
+</main>
+<footer><span>Recover the signal buoy before the tide turns.</span><div id="sources"><a id="raw" href="offers/axle.jpg">Full scene</a><a href="../assets/offers.svg">Ink sheet</a><a href="faction-tags.png">Labels</a><a href="faction-menu.png">Contracts</a><a href="offers/sheet.jpg">All six</a></div></footer>
+<script>
+const byId=id=>document.getElementById(id);
+const clients=[...document.querySelectorAll('nav button')], views=[...document.querySelectorAll('[data-view]')];
+const notes={
+ axle:['A buoy hangs between enormous orange jaws below a still figure. A worker waits by the water.',
+ 'We set the tide. All passage subject to release. Title transfers at the gate.',
+ 'The official stays still. You wait beneath the jaws. Find the worker at water level, then the same square on a cheek and a pivot.',
+ 'Cut to a receipt. The buoy has changed hands. The gate stays shut.'],
+ orra:['Two white gloves pull a red wick taut. A dark drop hangs over a dish of seeds between two faceless attendants.',
+ 'One voice for one seed. Erase the last call. Sow their name.',
+ 'A seed inherits a lost crew’s call sign. Both witnesses must pull. Their printed fingers repeat the lines of the wet pleats.',
+ 'Let the drop touch the seeds. At that instant the last recording falls silent.'],
+ vector:['Cameras face a walker on a branching line. Timed outlines trace the path taken.',
+ 'Welcome back. We kept your way home. Trip 017. Route saved.',
+ 'The guide already knows the way back. Follow the line in reverse and the reassurance becomes a record of every step.',
+ 'Cut to an empty floor. Keep the last outline lit until the next visitor arrives.'],
+ rill:['One hand inserts a buoy into a socket. A packet of water drops into another hand under a wall of identical portions.',
+ 'Drink’s on us. One return equals one ration.',
+ 'The packet looks cold enough to drink. Two hands and three arrows make the price clear. The same blue stripes belong to a pouch, the machine and a sleeve.',
+ 'Pull back. Every berth has the same dispenser and exactly one place for a return.'],
+ feno:['A dockworker speaks into a buoy while a gloved hand pastes a broadcast symbol over a radio ban.',
+ 'Pass it on. Take the frequency.',
+ 'The sign forbids broadcasting. You can still read the ban under a stack of cheap prints. The speaker looks straight at the next person who could break it.',
+ 'Cut on the microphone changing hands. Keep the stare level as the speaker changes.'],
+ keel:['Wet translucent folds of a marked palm grow around an orange beacon. A fine line leads inside the wrist.',
+ 'It will know you. Palmar fit K–044. Your grip will remember the signal.',
+ 'The hull maker offers you a perfect fit. Follow the split in the palm down to the little run of writing under the skin. Which one has been fitted to which?',
+ 'Lift the buoy out. Leave its exact profile in the hand as the fingers close.']
+};
+let current=0;
+function update(){
+ const selected=clients[current],key=selected.dataset.key,mode=document.body.dataset.mode;
+ const [alt,copy,reading,cut]=notes[key];
+ clients.forEach((b,i)=>b.setAttribute('aria-current',String(i===current)));
+ views.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===mode)));
+ byId('position').textContent=String(current+1).padStart(2,'0')+' / 06  ·  '+(mode==='blind'?'GRAYSCALE':mode.toUpperCase());
+ byId('photo').src=byId('raw').href=selected.querySelector('img').src;
+ byId('photo').alt=alt;
+ const ink=byId('ink');
+ ink.hidden=mode!=='campaign';
+ ink.alt=copy;
+ ink.style.left=-(current%2)*100+'%';
+ ink.style.top=-Math.floor(current/2)*100+'%';
+ byId('company').textContent=selected.querySelector('.name').textContent;
+ byId('reading').textContent=reading;
+ byId('cut').textContent=cut;
+}
+function choose(i){
+ current=(i+clients.length)%clients.length;
+ history.replaceState(null,'','#'+clients[current].dataset.key);
+ update();
+}
+function readHash(){
+ current=Math.max(0,clients.findIndex(b=>b.dataset.key===location.hash.slice(1)));
+ update();
+}
+clients.forEach((button,i)=>button.onclick=()=>choose(i));
+views.forEach(button=>button.onclick=()=>{document.body.dataset.mode=button.dataset.view;update()});
+byId('answer').onclick=()=>{views[0].click();views[0].focus({preventScroll:true})};
+byId('previous').onclick=()=>choose(current-1);
+byId('next').onclick=()=>choose(current+1);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();
+ choose(current+(e.key==='ArrowLeft'?-1:1));
+ if(document.activeElement.closest('nav'))clients[current].focus();
+});
+window.addEventListener('hashchange',readHash);
+readHash();
+</script>
+</body>
+</html>

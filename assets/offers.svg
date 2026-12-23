@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3072" height="3072" viewBox="0 0 3072 3072" fill="#fff9e6" font-family="Liberation Sans, Arial, sans-serif">
+<title>Harbor Exchange · Six transparent campaign layers</title>
+<desc>Each panel is 1536 by 1024. The rows pair Axle and Orra, Vector Grid and Rill, Feno and Keel. Named groups contain editable typography and a local copy of the mark masters from factions.svg for offline use.</desc>
+<defs>
+<g id="rill">
+ <path fill="#FF631A" d="M0 0H17V17H0Z"/>
+ <path d="M0 22H16V72Q16 90 27 93H17Q0 93 0 73ZM21 22H37V72Q37 90 49 93H39Q21 93 21 73ZM42 22H59V68Q59 81 70 81H76V93H65Q42 93 42 73Z"/>
+ <path fill-rule="evenodd" d="M84 22H115Q134 22 134 41Q134 53 123 57L137 76H119L108 60H99V76H84ZM99 35V47H113Q119 47 119 41Q119 35 113 35ZM140 22H155V76H140ZM161 22H176V63H202V76H161ZM205 22H220V63H246V76H205Z"/>
+</g>
+<g id="vector">
+ <path d="M0 0H48V21H25V37L0 62ZM58 0H120V48H99V25H83ZM120 58V120H72V99H95V83ZM62 120H0V72H21V95H37Z"/>
+ <path fill="#FF8626" d="M28 67 67 28V51H92L53 90V67Z"/>
+</g>
+<g id="orra">
+ <path fill-rule="evenodd" d="M49 4C20 -16 -12 42 4 63Q22 86 49 60Q76 86 94 63C110 42 78 -16 49 4ZM49 4Q27 22 49 60Q71 22 49 4Z"/>
+ <path fill-rule="evenodd" d="M136 10C99 10 99 64 136 64C174 64 174 10 136 10ZM135 12C111 12 111 62 137 62C161 62 161 12 135 12Z"/>
+ <path id="letter-r" d="M166 63V61Q172 61 172 57V38Q172 33 166 33V31L178 28V36C184 25 194 26 194 31C194 36 190 36 187 33Q183 30 179 39V57Q179 61 186 61V63Z"/>
+ <use href="#letter-r" x="30"/>
+ <path fill-rule="evenodd" d="M226 39C227 23 252 25 252 38V54Q252 63 258 58L259 59Q252 69 246 58C232 73 215 58 230 48Q236 45 245 42V37C245 28 233 28 232 37Q232 43 226 39ZM245 44C224 50 235 68 245 55Z"/>
+</g>
+<g id="keel">
+ <path d="M0 0H148L124 20H24ZM0 12L70 48V80L25 57ZM148 12L78 48V80L123 57Z"/>
+ <path d="M2 97H8V109L18 97H26L14 111L26 126H18L8 114V126H2ZM45 97H65V102H51V109H62V114H51V121H65V126H45ZM86 97H106V102H92V109H103V114H92V121H106V126H86ZM128 97H134V121H148V126H128Z"/>
+</g>
+<g id="feno">
+ <path d="M12 86V46H2V31H12V24Q12 1 36 1H51V17H43Q31 17 31 27V31H48V46H31V86ZM112 86V29H130V36Q136 28 148 28Q166 28 166 48V86H147V53Q147 43 139 43Q131 43 131 53V86Z"/>
+ <path fill-rule="evenodd" d="M108 62H68Q71 78 89 68H107C100 97 48 94 48 58C48 17 112 18 108 62ZM68 51H89Q79 32 68 51ZM201 28C160 28 160 88 201 88C243 88 243 28 201 28ZM201 44C186 44 186 73 201 73C216 73 216 44 201 44Z"/>
+ <path d="M215 4H231V20H215Z" fill="#FF429B"/>
+</g>
+<g id="axle">
+ <path fill-rule="evenodd" d="M48 0H72V23L85 10H107V22L80 48H120V72H97L110 85V107H98L72 80V120H48V97L35 110H13V98L40 72H0V48H23L10 35V13H22L48 40ZM55 55H65V65H55Z"/>
+</g>
+<g id="cross"><path d="M-9 -1H-1V-9H1V-1H9V1H1V9H-1V1H-9Z"/></g>
+<g id="harbor"><path d="M0 0H15L27 12 39 0H54L27 27ZM0 21H13L27 35 41 21H54L27 48Z"/></g>
+<g id="cursor"><path fill="#fff" stroke="#11141a" stroke-width="2" d="M0 0 26 19 14 20 21 34 15 37 8 23 0 31Z"/></g>
+<path id="rill-1" fill-rule="evenodd" d="M0 4H10V25Q10 38 24 38H46V48H24Q0 48 0 25ZM16 4H26V21Q26 23 29 23H46V32H29Q16 32 16 21Z"/>
+<path id="rill-2" fill-rule="evenodd" d="M0 20H14V0H21V48H14V28H0ZM27 0H34V20H48V28H34V48H27Z"/>
+<path id="rill-3" fill-rule="evenodd" d="M0 21H8V41H40V21H48V48H0ZM10 15L24 0 38 15H29V34H19V15Z"/>
+<g id="rill-run">
+<use href="#rill-1" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#rill-2" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#rill-2" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#rill-1" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#rill-3" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#rill-2" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="vector-1" fill-rule="evenodd" d="M0 0H48L33 15H15V33L0 48ZM48 20V48H20Z"/>
+<path id="vector-2" fill-rule="evenodd" d="M0 0H15L33 18V0H48V48H33L15 30V48H0Z"/>
+<path id="vector-3" fill-rule="evenodd" d="M0 0H26L0 26ZM48 48H22L48 22ZM0 36 36 0H48V12L12 48H0Z"/>
+<g id="vector-run">
+<use href="#vector-2" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#vector-1" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#vector-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#vector-1" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#vector-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#vector-3" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="orra-1" fill-rule="evenodd" d="M23 46V23Q19 2 0 1Q0 22 21 24V46ZM25 46V17Q29 4 48 4Q46 18 28 19V46ZM27 37Q29 24 47 21Q46 36 27 39Z"/>
+<path id="orra-2" fill-rule="evenodd" d="M0 20Q0 0 20 0Q20 20 0 20ZM27 0Q48 0 48 20Q27 20 27 0ZM0 28Q20 28 20 48Q0 48 0 28ZM27 48Q27 28 48 28Q48 48 27 48ZM24 16Q12 24 24 32Q36 24 24 16Z"/>
+<path id="orra-3" fill-rule="evenodd" d="M24 0C11 12 -5 39 24 48C53 39 37 12 24 0ZM24 12C29 20 34 33 24 40Z"/>
+<g id="orra-run">
+<use href="#orra-1" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#orra-3" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#orra-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#orra-2" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#orra-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#orra-2" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="keel-1" fill-rule="evenodd" d="M0 0H48L37 9H11ZM0 14H48L37 23H11ZM0 28L24 36 48 28 38 42 24 48 10 42Z"/>
+<path id="keel-2" fill-rule="evenodd" d="M0 36L24 0V36ZM28 12L48 36H28ZM0 40H48L38 48H10Z"/>
+<path id="keel-3" fill-rule="evenodd" d="M15 0H33L29 8H19ZM19 12H29L34 29H14ZM0 32H48L40 40H8ZM7 44H41V48H7Z"/>
+<g id="keel-run">
+<use href="#keel-3" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#keel-2" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#keel-2" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#keel-1" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#keel-2" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#keel-1" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="feno-1" fill-rule="evenodd" d="M0 18H9V30H0ZM13 7H22V41H13ZM26 0H35V48H26ZM39 13H48V35H39Z"/>
+<path id="feno-2" fill-rule="evenodd" d="M0 24A24 24 0 1 0 48 24A24 24 0 1 0 0 24ZM12 24A12 12 0 1 0 36 24A12 12 0 1 0 12 24ZM20 20H28V28H20Z"/>
+<path id="feno-3" fill-rule="evenodd" d="M0 12Q0 0 12 0H38Q48 0 48 12V24Q48 36 38 36H24L12 48V36Q0 36 0 24ZM10 13V23H19V13ZM28 13V23H37V13Z"/>
+<g id="feno-run">
+<use href="#feno-2" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#feno-2" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#feno-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#feno-3" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#feno-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#feno-3" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<path id="axle-1" fill-rule="evenodd" d="M0 14 14 0H34L48 14V34L34 48H14L0 34ZM14 14V34H34V14Z"/>
+<path id="axle-2" fill-rule="evenodd" d="M0 16H13V0H35V16H48V32H35V48H13V32H0ZM20 19V29H28V19Z"/>
+<path id="axle-3" fill-rule="evenodd" d="M0 12H10V0H16V12H22V0H28V12H34V0H40V12H48V36H40V48H34V36H28V48H22V36H16V48H10V36H0Z"/>
+<g id="axle-run">
+<use href="#axle-2" transform="translate(0 0) scale(.2 .29)"/>
+<use href="#axle-1" transform="translate(12 0) scale(.18 .20)"/>
+<rect x="12" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#axle-3" transform="translate(28 0) scale(.2 .29)"/>
+<use href="#axle-2" transform="translate(40 0) scale(.18 .20)"/>
+<rect x="40" y="11" width="8" height="3" fill="currentColor"/>
+<use href="#axle-1" transform="translate(52 0) scale(.2 .29)"/>
+<use href="#axle-1" transform="translate(64 0) scale(.18 .20)"/>
+<rect x="64" y="11" width="8" height="3" fill="currentColor"/>
+</g>
+<clipPath id="trim"><rect width="1536" height="1024"/></clipPath>
+<linearGradient id="veil" x2="0" y2="1">
+ <stop stop-color="#130002" stop-opacity="0"/>
+ <stop offset="1" stop-color="#130002" stop-opacity=".96"/>
+</linearGradient>
+<pattern id="screen" patternUnits="userSpaceOnUse" width="5" height="5"><circle cx="2" cy="2" r="1" fill="#270257"/></pattern>
+<g id="dial">
+ <use href="#axle-1" transform="translate(-13 -13) scale(.54)"/>
+ <path d="M-1 -60H1V-22H-1ZM-1 22H1V60H-1ZM-60 -1H-22V1H-60ZM22 -1H60V1H22Z"/>
+</g>
+<g id="verse">
+ <use href="#orra-run"/>
+ <use href="#orra-run" x="85"/>
+ <use href="#orra-run" x="170"/>
+</g>
+<g id="wing">
+ <path fill="none" stroke="currentColor" stroke-width="1.5" d="M-35 0H-5L0 6 5 0H35M-20 6H-6L0 12 6 6H20"/>
+ <use href="#keel-1" transform="translate(-6 15) scale(.25)"/>
+</g>
+</defs>
+<!-- A pair of stops aligned with the mechanical vise. -->
+<g id="axle-print" clip-path="url(#trim)">
+ <path fill="#0c0c10" d="M0 0H366V146L315 197H0ZM1536 0H1170V146L1221 197H1536Z"/>
+ <path fill="#ff611b" d="M0 193H315L366 142V151L319 198H0ZM1536 193H1221L1170 142V151L1217 198H1536Z"/>
+ <g fill="#ff611b" color="#ff611b">
+  <use href="#axle" transform="translate(46 44) scale(.97)"/>
+  <text x="184" y="115" font-weight="bold" font-size="48" letter-spacing="3">AXLE</text>
+  <use href="#axle-run" transform="translate(186 132) scale(1.7 .94)"/>
+  <g transform="translate(1400 100)">
+   <use href="#dial"/><use href="#dial" transform="rotate(45) scale(.74)"/>
+   <text x="-82" y="7" text-anchor="end" font-family="Liberation Mono, monospace" font-size="19">SLUICE   /   04</text>
+  </g>
+ </g>
+ <path d="M0 568H33V596H224V612H33V640H0ZM1536 568H1503V596H1312V612H1503V640H1536Z" fill="#fffdec"/>
+ <path d="M0 793H492V1024H0ZM1044 793H1536V1024H1044Z" fill="url(#veil)"/>
+ <g font-size="100" font-weight="bold" letter-spacing="-5">
+  <text x="37" y="948">WE SET</text><text x="1490" y="948" text-anchor="end">THE TIDE.</text>
+ </g>
+ <g font-family="Liberation Mono, monospace" font-size="18" letter-spacing="1.8">
+  <text x="46" y="986">ALL PASSAGE SUBJECT TO RELEASE</text>
+  <text x="1494" y="986" text-anchor="end">TITLE TRANSFERS AT THE GATE</text>
+ </g>
+</g>
+<!-- Two witnesses. The center stays open all the way down to the dish. -->
+<g transform="translate(1536 0)">
+<g id="orra-print" clip-path="url(#trim)" color="#ffede0" fill="#ffede0">
+ <path d="M0 754H565V1024H0ZM971 754H1536V1024H971Z" fill="url(#veil)"/>
+ <use href="#orra" transform="translate(44 43) scale(.91)"/>
+ <use href="#verse" transform="translate(1252 43)"/>
+ <use href="#verse" transform="translate(1252 69)"/>
+ <use href="#verse" transform="translate(1252 94)"/>
+ <g fill="#ff2d23" color="#ff2d23">
+  <use href="#orra-3" transform="translate(565 114) scale(1.6)"/>
+  <use href="#orra-3" transform="translate(894 114) scale(1.6)"/>
+  <use href="#verse" transform="translate(593 205) rotate(90) scale(.75)"/>
+  <use href="#verse" transform="translate(953 205) rotate(90) scale(.75)"/>
+ </g>
+ <g font-family="Liberation Serif, Times New Roman, serif" font-size="90" letter-spacing="-4">
+  <text x="44" y="949">One voice</text><text x="1490" y="949" text-anchor="end" textLength="367" lengthAdjust="spacingAndGlyphs">for one seed.</text>
+ </g>
+ <g font-family="Liberation Serif, Times New Roman, serif" font-size="20" letter-spacing="3">
+  <text x="50" y="991">I  ·  ERASE THE LAST CALL</text><text x="1487" y="991" text-anchor="end">II  ·  SOW THEIR NAME</text>
+ </g>
+</g>
+</g>
+<!-- The offer of a safe route becomes a stored record. -->
+<g transform="translate(0 1024)">
+<g id="vector-print" clip-path="url(#trim)" fill="#fff431" color="#fff431" font-family="Liberation Mono, monospace">
+ <path d="M0 0H395L338 57H144V149H0Z" fill="#141112"/>
+ <use href="#vector" transform="translate(26 23) scale(.85)"/>
+ <text x="157" y="39" font-size="23" font-weight="bold">VECTOR GRID</text>
+ <g font-size="14" font-weight="bold">
+  <path fill="#141112" d="M0 822h78v25H0ZM84 785h76v25H84ZM193 742h82v25H193ZM316 701h84v25H316ZM449 653h86v25H449ZM591 615h89v25H591ZM747 560h85v25H747Z"/>
+  <text x="5" y="840">23.47.10</text><text x="89" y="803">23.47.12</text>
+  <text x="200" y="760">23.47.14</text><text x="324" y="719">23.47.16</text>
+  <text x="457" y="671">23.47.18</text><text x="601" y="633">23.47.20</text>
+  <text x="756" y="578">23.47.22</text>
+ </g>
+ <path d="M873 323V265H931M1041 265H1101V323M1101 442V500H1044M930 500H873V442" stroke="#fff431" stroke-width="4" fill="none"/>
+ <use href="#vector-run" transform="translate(946 251) scale(1.32 1.05)"/>
+ <path d="M1101 265L1198 168H1536M1101 500L1226 625V731" fill="none" stroke="#fff431" stroke-width="2"/>
+ <rect x="1197" y="130" width="339" height="39"/>
+ <text x="1212" y="158" fill="#181518" font-size="25" font-weight="bold">04  /  SAFE RETURN ↗</text>
+ <g transform="translate(648 724)">
+  <rect x="0" y="0" width="888" height="300" fill="#151416" opacity=".92"/>
+  <path d="M0 0H888V5H0Z"/>
+  <use href="#vector-1" transform="translate(42 35) scale(.76)"/>
+  <use href="#vector-2" transform="translate(84 35) scale(.76)"/>
+  <use href="#vector-3" transform="translate(126 35) scale(.76)"/>
+  <text x="828" y="63" text-anchor="end" font-size="25">TRIP 017  /  ROUTE SAVED</text>
+  <text x="33" y="187" font-family="Liberation Sans, Arial, sans-serif" font-weight="bold" font-size="109" letter-spacing="-5">Welcome back.</text>
+  <use href="#vector-run" transform="translate(42 232) scale(1.32)"/>
+  <use href="#vector-run" transform="translate(160 232) scale(1.32)"/>
+  <text x="828" y="249" text-anchor="end" font-size="24" letter-spacing=".7">WE KEPT YOUR WAY HOME.</text>
+ </g>
+</g>
+</g>
+<!-- A strip of packaging opens into a public promise. -->
+<g transform="translate(1536 1024)">
+<g id="rill-print" clip-path="url(#trim)" color="#fffced" fill="#fffced">
+ <path d="M0 0H830V165Q830 332 663 332H0Z" fill="#1539d0"/>
+ <use href="#rill" transform="translate(41 37) scale(.92)"/>
+ <use href="#rill-run" transform="translate(504 54) scale(1.43)"/>
+ <use href="#rill-run" transform="translate(632 54) scale(1.43)"/>
+ <text x="498" y="106" font-family="Liberation Mono, monospace" font-size="21">01 RETURN = 01 RATION</text>
+ <text x="55" y="255" transform="rotate(-4 47 228)" font-weight="bold" font-style="italic" font-size="110" letter-spacing="-6">Drink’s on us.</text>
+ <g fill="#163bd3" transform="translate(1428 0)">
+  <rect x="-58" width="166" height="307" fill="#ff611c"/>
+  <use href="#rill-3" x="0" y="26"/>
+  <use href="#rill-2" x="0" y="94"/>
+  <use href="#rill-1" x="0" y="165"/>
+  <path d="M-58 231H108V267H-58ZM-58 276H108V286H-58ZM-58 296H108V302H-58Z"/>
+ </g>
+</g>
+</g>
+<!-- A pasted interruption. Leave the ban and the broadcaster's eye intact. -->
+<g transform="translate(0 2048)">
+<g id="feno-print" clip-path="url(#trim)" color="#ff39ad" fill="#ff39ad">
+ <g transform="translate(422 654) rotate(-13)">
+  <path fill="#270257" d="M0 0H439V163L411 180H0Z"/>
+  <text x="17" y="143" font-weight="bold" font-size="169" letter-spacing="-10">PASS</text>
+  <g transform="translate(69 162) rotate(5)">
+   <path d="M0 0H448L459 21V192H0Z"/>
+   <path d="M0 0H448L459 21V192H0Z" fill="url(#screen)"/>
+   <text x="17" y="145" font-weight="bold" font-size="157" fill="#160434" letter-spacing="-12">IT ON.</text>
+   <use href="#feno-run" transform="translate(24 164) scale(1.32 .96)" fill="#160434" color="#160434"/>
+   <text x="140" y="177" fill="#160434" font-family="Liberation Mono, monospace" font-weight="bold" font-size="18">04 / TAKE THE FREQUENCY</text>
+  </g>
+ </g>
+ <g transform="translate(1213 864) rotate(4)">
+  <rect x="-20" y="-25" width="366" height="188" fill="#26054b"/>
+  <use href="#feno" fill="#ffefe5"/>
+  <use href="#feno-1" transform="translate(248 36)"/>
+  <use href="#feno-run" transform="translate(4 107) scale(1.3 .86)"/>
+  <use href="#feno-run" transform="translate(112 107) scale(1.3 .86)"/>
+ </g>
+</g>
+</g>
+<!-- The fork appears in two densities, from skin markings to the fitting diagram. -->
+<g transform="translate(1536 2048)">
+<g id="keel-print" clip-path="url(#trim)" fill="#d2ffed" color="#d2ffed">
+ <use href="#keel" transform="translate(52 49) scale(.88)"/>
+ <g font-family="Liberation Serif, Times New Roman, serif" font-size="91" letter-spacing="-4">
+  <text x="45" y="274">It will</text>
+  <text x="45" y="354" font-style="italic">know</text>
+  <text x="45" y="434" font-style="italic">you.</text>
+ </g>
+ <g transform="translate(1492 785) rotate(180)" fill="none" stroke="#90ffda" stroke-width="2">
+  <path d="M-78 20H195Q310 20 430 166L504 240M-78 34H195Q310 34 430 180L504 254M-78 48H195Q310 48 430 194L504 268"/>
+ </g>
+ <use href="#wing" transform="translate(1175 785) scale(2.2)"/>
+ <use href="#wing" transform="translate(1368 785) scale(2.2)"/>
+ <text x="1480" y="917" text-anchor="end" font-family="Liberation Mono, monospace" font-size="24">PALMAR FIT   /   K–044</text>
+ <text x="1480" y="958" text-anchor="end" font-size="27">Your grip will remember the signal.</text>
+ <use href="#keel-run" transform="translate(1272 981) scale(1.25 .86)"/>
+ <use href="#keel-run" transform="translate(1386 981) scale(1.25 .86)"/>
+</g>
+</g>
+</svg>

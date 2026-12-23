@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="960" viewBox="0 0 1600 960">
   <title>Recess. A day away in 90 seconds.</title>
-  <desc>A scent patch campaign with two variants, Tide and Pine, and a rival labor movement sticker.</desc>
+  <desc>A night shift scent patch ad with a ninety-second sun dial. The Tide packet is sealed. A strip torn off Pine splits the sun and clocks a worker out. A union sticker demands paid breaks.</desc>
   <defs>
     <!-- Custom arcs and terminals. Lowercase x-height 100. -->
     <path id="e" fill-rule="evenodd" d="M101 58H29Q32 78 53 78Q67 78 71 69H99Q91 101 52 101C21 101 0 81 0 50S22 -1 52 -1Q102 -1 101 58ZM29 40H72Q70 22 51 22Q34 22 29 40Z"/>
@@ -50,9 +50,27 @@
     <filter id="penumbra" x="-.2" y="-.3" width="1.4" height="1.6"><feGaussianBlur stdDeviation="13"/></filter>
     <filter id="contact" x="-.2" y="-.3" width="1.4" height="1.6"><feGaussianBlur stdDeviation="2.8"/></filter>
     <path id="pack" d="M7 0H560L568 10L576 0H633Q640 0 640 7V319Q640 326 633 326H576L568 316L560 326H7Q0 326 0 319V7Q0 0 7 0Z"/>
-    <g id="pouch">
+    <!-- A strip of possible shift codes. All three units come from the clock. -->
+    <path id="shift" d="M0 5A5 5 0 0 1 10 5H6A1 1 0 0 0 4 5ZM0 7H10V10H0ZM13 0H23V3H13ZM13 5H17A1 1 0 0 0 19 5H23A5 5 0 0 1 13 5ZM26 0H29V4H35V7H29V10H26ZM38 0H42V4H48V7H38ZM38 8H48V10H38Z"/>
+    <g id="roster">
+      <use xlink:href="#shift"/>
+      <use xlink:href="#shift" x="55"/>
+      <use xlink:href="#shift" x="110"/>
+    </g>
+    <g id="dial" fill="none" stroke="#21131d">
+      <circle r="224" stroke-width="14" stroke-dasharray="3.25 12.38815" stroke-dashoffset="1.625"/>
+      <circle r="228" stroke-width="26" stroke-dasharray="6 232.76104" stroke-dashoffset="3"/>
+    </g>
+    <g id="intact-shadow">
       <use xlink:href="#pack" transform="translate(12 22)" fill="#2a1412" opacity=".34" filter="url(#penumbra)"/>
       <use xlink:href="#pack" transform="translate(1 5)" fill="#301606" opacity=".7" filter="url(#contact)"/>
+    </g>
+    <!-- Matching contours keep the little fibers on opposite sides of the break. -->
+    <path id="body" d="M7 0H560L568 10L566 35L568 57L565 61L568 63L570 110L567 115L568 153L565 162L569 166L570 195L566 202L569 205L566 247L563 253L567 264L568 316L560 326H7Q0 326 0 319V7Q0 0 7 0Z"/>
+    <path id="tab" d="M576 0H633Q640 0 640 7V319Q640 326 633 326H576L568 316L567 264L563 253L566 247L569 205L566 202L570 195L569 166L565 162L568 153L567 115L570 110L568 63L565 61L568 57L566 35L568 10Z"/>
+    <clipPath id="body-cut"><use xlink:href="#body"/></clipPath>
+    <clipPath id="tab-cut"><use xlink:href="#tab"/></clipPath>
+    <g id="pouch">
       <use xlink:href="#pack" transform="translate(0 1.5)" fill="#605957"/>
       <use xlink:href="#pack" fill="url(#foil)"/>
       <use xlink:href="#pack" fill="url(#crush)" opacity=".7"/>
@@ -60,7 +78,15 @@
       <path d="M41 2L83 11L43 9M46 305L82 300L45 309M566 12L600 50L600 39M506 317L556 312L600 286L584 293" fill="#653d23" opacity=".1"/>
       <path fill="url(#crimp)" d="M4 3H40V323H4ZM600 3H636V323H600Z"/>
       <use xlink:href="#name" transform="translate(67 32) scale(.247)"/>
-      <path fill="none" stroke="#151218" stroke-dasharray="4 5" d="M568 10V316"/>
+      <use xlink:href="#roster" transform="translate(68 73) scale(.86 .8)"/>
+      <!-- Clock seal across the perforation. At the kiosk a break starts when a seal splits. -->
+      <path fill="#ff4628" d="M578 2H600V324H578Z"/>
+      <g transform="translate(568 165)">
+        <circle r="32" fill="#ff4628"/>
+        <use xlink:href="#sun" transform="scale(.214)" fill="#21131d"/>
+        <use xlink:href="#dial" transform="scale(.124) rotate(-90)"/>
+      </g>
+      <path fill="none" stroke="#151218" stroke-dasharray="4 5" d="M568 10V133M568 198V316"/>
       <path d="M561 16h14l-7 12Z"/>
       <!-- A collar with the scent patch on the lapel. -->
       <g transform="translate(284 259)">
@@ -70,7 +96,12 @@
       <g font-family="Liberation Mono, monospace" font-size="15" font-weight="normal" fill="#151218" letter-spacing="0">
         <text x="68" y="253">90 s / 1 SCENT PATCH</text>
         <text x="68" y="274">APPLY TO COLLAR</text>
-        <text transform="translate(586 257) rotate(-90)" text-anchor="middle" font-size="13">TEAR</text>
+        <g fill="#21131d" text-anchor="middle" font-weight="bold" font-size="14">
+          <text transform="translate(594 70) rotate(-90)">TEAR HERE</text>
+          <text transform="translate(594 257) rotate(-90)">CLOCK OUT</text>
+        </g>
+        <path d="M68 217H299" fill="none" stroke="#21131d"/>
+        <text x="68" y="299" font-size="12" font-weight="bold">TIME STARTS ON TEAR</text>
       </g>
     </g>
   </defs>
@@ -84,29 +115,50 @@
     </g>
     <use xlink:href="#sun" transform="translate(354 476) scale(1.95)"/>
     <!-- 90 seconds, six groups of 15. -->
-    <g transform="translate(354 476) rotate(-90)" stroke="#21131d" fill="none">
-      <circle r="224" stroke-width="14" stroke-dasharray="3.25 12.38815" stroke-dashoffset="1.625"/>
-      <circle r="228" stroke-width="26" stroke-dasharray="6 232.76104" stroke-dashoffset="3"/>
-    </g>
+    <use xlink:href="#dial" transform="translate(354 476) rotate(-90)"/>
+    <use xlink:href="#roster" transform="translate(275 193)"/>
     <g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" letter-spacing="-4" font-size="76">
       <text x="57" y="810">A day away</text>
       <text x="57" y="887">in 90 seconds.</text>
     </g>
   </g>
+  <!-- The clock-out record runs under the union's demand. -->
+  <g id="shift-record" font-family="Liberation Mono, monospace" font-size="18">
+    <path fill="#21131d" d="M0 908H1600V960H0Z"/>
+    <g fill="#ff563b">
+      <text x="57" y="941">01 PER SHIFT</text>
+      <text x="247" y="941" font-weight="bold">90 SECONDS UNPAID</text>
+      <use xlink:href="#roster" transform="translate(494 929)"/>
+      <use xlink:href="#roster" transform="translate(659 929)"/>
+      <use xlink:href="#roster" transform="translate(824 929)"/>
+      <text x="1026" y="941">CLOCK OUT</text>
+      <path d="M1155 932H1237V926L1249 934L1237 942V936H1155Z"/>
+      <text x="1279" y="941">RETURN TO LINE</text>
+      <use xlink:href="#sun" transform="translate(1520 934) scale(.15)"/>
+    </g>
+  </g>
   <g font-family="Arial, Liberation Sans, sans-serif" font-size="100" font-weight="bold" letter-spacing="-4">
     <g transform="translate(776 192) rotate(-10)" fill="#1e48ee">
+      <use xlink:href="#intact-shadow"/>
       <use xlink:href="#pouch"/>
-      <use xlink:href="#tide" transform="translate(430 164) scale(1.12)"/>
+      <use xlink:href="#tide" transform="translate(415 164) scale(1.04)"/>
       <text x="65" y="201">Tide</text>
     </g>
-    <g transform="translate(895 465) rotate(7)" fill="#1c553b">
-      <use xlink:href="#pouch"/>
-      <use xlink:href="#pine" transform="translate(430 164) scale(1.12)"/>
+    <g transform="translate(862 478) rotate(7)" fill="#1c553b">
+      <use xlink:href="#body" transform="translate(12 22)" fill="#2a1412" opacity=".34" filter="url(#penumbra)"/>
+      <use xlink:href="#body" transform="translate(1 5)" fill="#301606" opacity=".7" filter="url(#contact)"/>
+      <use xlink:href="#pouch" clip-path="url(#body-cut)"/>
+      <use xlink:href="#pine" transform="translate(415 164) scale(1.04)"/>
       <text x="65" y="201">Pine</text>
+      <g transform="translate(60 -9) rotate(-14 600 163)">
+        <use xlink:href="#tab" transform="translate(7 11)" fill="#2a1412" opacity=".3" filter="url(#penumbra)"/>
+        <use xlink:href="#tab" transform="translate(1 3)" fill="#301606" opacity=".6" filter="url(#contact)"/>
+        <use xlink:href="#pouch" clip-path="url(#tab-cut)"/>
+      </g>
     </g>
   </g>
   <!-- Different printing, different speaker. -->
-  <g transform="translate(556 792) rotate(-17)">
+  <g id="shift-union" transform="translate(547 843) rotate(-7)">
     <defs>
       <path id="label" d="M0 0H212L219 3L228 1H247V40L244 45V62L247 70V110H172L170 108L167 110H0L-1 67L2 52L0 47Z"/>
       <path id="corner" d="M0 17V0H17M230 0H247V17M247 93V110H230M17 110H0V93" stroke-width="4" fill="none"/>
